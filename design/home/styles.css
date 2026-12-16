@@ -1,0 +1,429 @@
+/* Frituur De Ketel · homepage-ontwerp
+   Richting B "Stempel en ketel" met de energie van A (zie research/design-inspiratie.md).
+   Elke sectie verwijst naar een referentiesectie: zie BRONNEN.md. */
+
+@font-face {
+  font-family: "Big Shoulders Display";
+  src: url("fonts/big-shoulders-display.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("fonts/archivo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --inkt: #16130f;
+  --papier: #f3ede2;
+  --papier-2: #e6dccb;
+  --geel: #f5c518;
+  --rood: #b3261e;
+  --lijn: 2px solid var(--inkt);
+  --display: "Big Shoulders Display", "Arial Narrow", sans-serif;
+  --tekst: "Archivo", system-ui, sans-serif;
+  --kop-h: 64px;
+  --pad: clamp(16px, 4vw, 56px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--inkt);
+  font: 400 1.0625rem/1.55 var(--tekst);
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+p { margin: 0; }
+.sr {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+.skip {
+  position: absolute; left: 8px; top: -60px; z-index: 50;
+  background: var(--geel); color: var(--inkt); padding: 12px 16px; font-weight: 700;
+}
+.skip:focus { top: 8px; }
+:focus-visible { outline: 3px solid var(--geel); outline-offset: 2px; box-shadow: 0 0 0 6px var(--inkt); }
+
+/* ---------- Knoppen ---------- */
+.knop {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 52px; padding: 0 26px;
+  font: 800 1.35rem/1 var(--display); text-transform: uppercase; letter-spacing: .02em;
+  text-decoration: none; border: var(--lijn);
+}
+.knop--inkt { background: var(--inkt); color: var(--papier); }
+.knop--inkt:hover { background: var(--rood); border-color: var(--rood); }
+.knop--lijn { background: transparent; color: var(--inkt); }
+.knop--lijn:hover { background: var(--inkt); color: var(--papier); }
+
+/* =========================================================
+   KOP · The One. Burger Bcn: een balk van blokken met harde lijnen,
+   bestellen als eerste blok, het merk als gekleurd blok rechts.
+   ========================================================= */
+.kop {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: stretch;
+  height: var(--kop-h);
+  background: var(--papier);
+  border-bottom: var(--lijn);
+}
+.kop__status {
+  flex: 1; display: none; align-items: center;
+  padding: 0 var(--pad);
+  font-weight: 500; font-size: .95rem;
+}
+.kop__status::before {
+  content: ""; width: 10px; height: 10px; border-radius: 50%;
+  background: currentColor; margin-right: 10px; flex: none;
+}
+.kop__status[data-open="ja"]::before { background: #2f8a3c; }
+.kop__status[data-open="nee"]::before { background: var(--rood); }
+.kop__nav { display: flex; flex: 1; }
+.kop__cel {
+  display: flex; align-items: center; justify-content: center;
+  flex: 1; min-width: 44px; padding: 0 10px;
+  border-left: var(--lijn);
+  font: 800 1.2rem/1 var(--display); text-transform: uppercase; letter-spacing: .02em;
+  text-decoration: none; white-space: nowrap;
+}
+.kop__cel:first-child { border-left: 0; }
+.kop__cel:hover { background: var(--inkt); color: var(--papier); }
+.kop__cel--bestel { display: none; background: var(--geel); }
+.kop__cel--logo { flex: 0 0 var(--kop-h); background: var(--rood); padding: 0; }
+.kop__cel--logo:hover { background: var(--inkt); }
+.kop__cel--logo img { width: 46px; height: 46px; }
+
+@media (min-width: 900px) {
+  .kop__status { display: flex; }
+  .kop__nav { flex: none; }
+  .kop__cel { flex: none; padding: 0 28px; font-size: 1.35rem; }
+  .kop__cel:first-child { border-left: var(--lijn); }
+  .kop__cel--bestel { display: flex; }
+  .kop__cel--bestel:hover { background: var(--inkt); color: var(--geel); }
+  .kop__cel--logo { flex: 0 0 120px; }
+}
+
+/* =========================================================
+   HERO · TÒPAS: reuzenwoordmerk over de breedte, het eten er middenin,
+   tekst linksonder, uren van vandaag rechtsonder.
+   + The One. Burger Bcn: actiebalk in cellen onderaan.
+   ========================================================= */
+.hero {
+  position: relative;
+  background: var(--inkt); color: var(--papier);
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "titel"
+    "uren"
+    "foto"
+    "tekst"
+    "acties";
+  overflow: hidden;
+}
+.hero__titel {
+  grid-area: titel; margin: 0;
+  padding: 18px var(--pad) 0;
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: "l r" "w w";
+  font-weight: 400;
+}
+.hero__kicker {
+  font: 800 1.15rem/1 var(--display); text-transform: uppercase; letter-spacing: .08em;
+}
+.hero__kicker--l { grid-area: l; }
+.hero__kicker--r { grid-area: r; }
+.hero__woordmerk {
+  grid-area: w;
+  font: 900 26.5vw/.82 var(--display); text-transform: uppercase;
+  letter-spacing: -.01em; white-space: nowrap; text-align: center;
+  margin: .06em 0 0 -.02em;
+}
+.hero__foto {
+  grid-area: foto; margin: 0 auto; z-index: 2;
+  width: min(68vw, 300px);
+  transform: rotate(-4deg);
+  border: 8px solid var(--papier);
+  box-shadow: 0 18px 40px rgba(0,0,0,.45);
+}
+.hero__tekst {
+  grid-area: tekst;
+  padding: 22px var(--pad) 22px;
+  font: 800 1.6rem/1.02 var(--display); text-transform: uppercase; letter-spacing: .01em;
+  max-width: 22ch;
+}
+.hero__uren { grid-area: uren; padding: 10px var(--pad) 18px; }
+.hero__week { font-size: .9rem; font-weight: 500; opacity: .9; }
+.hero__vandaag {
+  font: 900 1.6rem/1 var(--display); text-transform: uppercase; color: var(--geel);
+  margin-top: 8px;
+}
+.hero__nu { font: 800 1.6rem/1.05 var(--display); text-transform: uppercase; }
+
+.actiebalk {
+  grid-area: acties;
+  display: grid; grid-template-columns: 1fr 1fr;
+  border-top: 2px solid var(--papier);
+  background: var(--papier); color: var(--inkt);
+  gap: 2px;
+}
+.actiebalk__cel {
+  display: flex; flex-direction: column; justify-content: center; gap: 4px;
+  min-height: 72px; padding: 14px var(--pad);
+  background: var(--papier);
+  outline-offset: -6px;
+  text-decoration: none;
+  border-top: var(--lijn);
+}
+.actiebalk__cel:first-child { border-top: 0; }
+.actiebalk__cel:nth-child(2) { border-right: var(--lijn); }
+.actiebalk__cel--bestel { grid-column: 1 / -1; background: var(--geel); }
+.actiebalk__groot { font: 900 1.7rem/1 var(--display); text-transform: uppercase; }
+.actiebalk__klein { font-size: .9rem; line-height: 1.35; }
+.actiebalk__cel:hover .actiebalk__groot { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+
+@media (min-width: 900px) {
+  .hero {
+    min-height: calc(100svh - var(--kop-h));
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr auto auto;
+    grid-template-areas:
+      "titel titel"
+      ".     ."
+      "tekst uren"
+      "acties acties";
+  }
+  .hero__titel { padding-top: 26px; }
+  .hero__kicker { font-size: 1.5rem; }
+  .hero__woordmerk { font-size: 27.5vw; }
+  .hero__foto {
+    position: absolute; left: 50%; top: 36%;
+    width: clamp(260px, 27vw, 420px);
+    transform: translate(-50%, -18%) rotate(-4deg);
+    border-width: 10px;
+  }
+  .hero__tekst { font-size: clamp(1.9rem, 2.6vw, 2.6rem); align-self: end; padding-bottom: 32px; }
+  .hero__uren { text-align: right; align-self: end; padding-bottom: 32px; }
+  .hero__week { font-size: 1rem; }
+  .hero__vandaag { font-size: clamp(2rem, 2.8vw, 2.8rem); }
+  .hero__nu { font-size: clamp(1.9rem, 2.6vw, 2.6rem); }
+  .actiebalk { grid-template-columns: 1.2fr 1fr 1fr; border-top: 0; }
+  .actiebalk__cel { min-height: 112px; border-top: 0; border-left: var(--lijn); }
+  .actiebalk__cel:first-child { border-left: 0; }
+  .actiebalk__cel:nth-child(2) { border-right: 0; }
+  .actiebalk__cel--bestel { grid-column: auto; }
+  .actiebalk__groot { font-size: clamp(2rem, 2.6vw, 2.6rem); }
+}
+
+/* =========================================================
+   TROEVEN · Pizza Amici: brede, licht schuine banden over de volle breedte,
+   elk met één hard feit in smalle kapitalen.
+   ========================================================= */
+.troeven { padding: clamp(56px, 8vw, 120px) 0 clamp(48px, 7vw, 96px); overflow: hidden; }
+.troeven__titel {
+  margin: 0 var(--pad) 28px;
+  font: 800 1.15rem/1 var(--display); text-transform: uppercase; letter-spacing: .1em;
+}
+.banden { list-style: none; margin: 0; padding: 0; }
+.band {
+  position: relative;
+  width: 112%; margin-left: -6%;
+  padding: .32em 6%;
+  border-top: var(--lijn); border-bottom: var(--lijn);
+  box-shadow: inset 0 6px 0 -4px currentColor, inset 0 -6px 0 -4px currentColor;
+  text-align: center;
+  font: 900 clamp(1.7rem, 6.4vw, 5.6rem)/1 var(--display); text-transform: uppercase; letter-spacing: .005em;
+}
+.band + .band { margin-top: -2px; }
+.band i { font-style: normal; display: inline-block; margin: 0 .25em; }
+.band--licht { background: var(--papier-2); transform: rotate(-1.6deg); }
+.band--geel  { background: var(--geel); transform: rotate(1.1deg); z-index: 1; }
+.band--rood  { background: var(--rood); color: var(--papier); transform: rotate(-.8deg); border-color: var(--inkt); }
+.band--inkt  { background: var(--inkt); color: var(--papier); transform: rotate(1.4deg); }
+.troeven__tekst {
+  max-width: 62ch; margin: 44px var(--pad) 0;
+  font-size: 1.125rem;
+}
+@media (min-width: 900px) {
+  .troeven__tekst { margin-left: auto; margin-right: auto; text-align: center; }
+  .troeven__titel { text-align: center; }
+}
+
+/* =========================================================
+   NAAR DE KAART · Stack Shack: één groot blok, links een kleurvlak met
+   een reuzentitel, één zin en een knop, rechts één productfoto.
+   ========================================================= */
+.kaartblok {
+  display: grid; grid-template-columns: 1fr;
+  margin: 0 var(--pad) clamp(56px, 8vw, 120px);
+  border: var(--lijn); border-radius: 14px; overflow: hidden;
+  max-width: 1240px;
+}
+.kaartblok__vlak {
+  background: var(--geel);
+  padding: clamp(36px, 6vw, 80px) clamp(24px, 5vw, 64px);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; gap: 18px;
+}
+.kaartblok__titel {
+  margin: 0;
+  font: 900 clamp(4rem, 11vw, 8.5rem)/.85 var(--display); text-transform: uppercase;
+}
+.kaartblok__vlak p { max-width: 34ch; font-size: 1.125rem; font-weight: 500; }
+.kaartblok__foto { margin: 0; border-top: var(--lijn); background: var(--inkt); }
+.kaartblok__foto img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (min-width: 900px) {
+  .kaartblok { grid-template-columns: 1fr 1fr; margin-left: auto; margin-right: auto; width: calc(100% - 2 * var(--pad)); }
+  .kaartblok__foto { border-top: 0; border-left: var(--lijn); }
+  .kaartblok__foto img { aspect-ratio: auto; min-height: 520px; }
+}
+
+/* =========================================================
+   PRAKTISCH · TÒPAS: "Horaires" met reuzencijfers en een sticker op de rij
+   van vandaag, daarnaast het adres groot met Route en telefoon als knop.
+   + Tacos Aquí: de gevel als zwart-witfoto in plaats van een kaart.
+   ========================================================= */
+.praktisch {
+  background: var(--geel);
+  border-top: var(--lijn);
+  display: grid; grid-template-columns: 1fr; gap: 56px;
+  padding: clamp(56px, 8vw, 112px) var(--pad);
+}
+.praktisch__kicker {
+  font: 800 1.1rem/1 var(--display); text-transform: uppercase; letter-spacing: .1em; color: var(--rood);
+  margin-bottom: 10px;
+}
+.praktisch__titel {
+  margin: 0 0 28px;
+  font: 900 clamp(3.4rem, 10vw, 8rem)/.85 var(--display); text-transform: uppercase; color: var(--rood);
+}
+.uren { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.uren__rij {
+  position: relative;
+  display: grid; gap: 2px;
+  padding: 14px 18px;
+  border-radius: 10px;
+}
+.uren__dag { font: 800 1.2rem/1 var(--display); text-transform: uppercase; letter-spacing: .03em; }
+.uren__tijd { font: 900 clamp(2.6rem, 8vw, 4.6rem)/.95 var(--display); text-transform: uppercase; }
+.uren__rij--dicht .uren__tijd { color: var(--rood); }
+.pijl { font-family: var(--tekst); font-weight: 400; margin: 0 .2em; }
+.uren__rij[data-vandaag] { background: var(--inkt); color: var(--papier); }
+.uren__rij[data-vandaag] .uren__tijd { color: var(--papier); }
+.uren__vandaag {
+  position: absolute; right: -6px; top: -12px;
+  background: var(--rood); color: var(--papier);
+  font: 900 1.1rem/1 var(--display); text-transform: uppercase; letter-spacing: .04em;
+  padding: 7px 10px 6px; border-radius: 4px; transform: rotate(5deg);
+}
+.praktisch__status { margin-top: 22px; font: 800 1.5rem/1.1 var(--display); text-transform: uppercase; }
+
+.adres { font: 900 clamp(2.6rem, 7.5vw, 5rem)/.92 var(--display); text-transform: uppercase; }
+.praktisch__buurt { margin-top: 16px; max-width: 42ch; font-weight: 500; }
+.praktisch__knoppen { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.praktisch__allergie { margin-top: 18px; max-width: 42ch; }
+.praktisch__gevel {
+  margin: 32px 0 0; border: var(--lijn); border-radius: 10px; overflow: hidden; max-width: 460px;
+}
+.praktisch__gevel img { filter: grayscale(1) contrast(1.08); width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+
+@media (min-width: 900px) {
+  .praktisch { grid-template-columns: 1.1fr 1fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
+  .uren__rij { justify-self: start; min-width: 520px; padding: 16px 24px; }
+}
+
+/* =========================================================
+   VOET · TÒPAS: één uitroep over de volle breedte, met een kleine
+   "vertaling" erboven en de praktische regel eronder.
+   ========================================================= */
+.voet { background: var(--rood); color: var(--papier); padding: clamp(48px, 7vw, 96px) var(--pad) 32px; overflow: hidden; }
+.voet__vertaling {
+  font: 800 1.05rem/1 var(--display); text-transform: uppercase; letter-spacing: .08em; color: var(--geel);
+  text-align: center;
+}
+.voet__slogan {
+  margin-top: 10px;
+  font: 900 clamp(4.2rem, 15.2vw, 14rem)/.82 var(--display); text-transform: uppercase;
+  text-align: center; letter-spacing: -.005em;
+  padding-bottom: 28px; border-bottom: 2px solid var(--papier);
+}
+.voet__rij {
+  display: grid; grid-template-columns: 1fr; gap: 24px; padding-top: 28px;
+}
+.voet__logo { width: 72px; height: 72px; }
+.voet__nap { font-size: 1rem; }
+.voet__nap a, .voet__klein a, .voet__links a { color: var(--papier); }
+.voet__links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.voet__links a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  font: 800 1.25rem/1 var(--display); text-transform: uppercase; text-decoration: none;
+}
+.voet__links a:hover { text-decoration: underline; }
+.voet__klein { font-size: .9rem; opacity: .95; }
+@media (min-width: 900px) {
+  .voet__rij { grid-template-columns: auto 1fr auto; align-items: center; gap: 32px; }
+  .voet__klein { grid-column: 2 / -1; }
+}
+
+/* =========================================================
+   ONDERBALK GSM · Bavet: vaste knoppenbalk onderaan, binnen bereik van de duim.
+   ========================================================= */
+.onderbalk {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 8px;
+  padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+  background: var(--inkt);
+  border-top: 2px solid var(--papier);
+}
+.onderbalk__knop {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 52px; border-radius: 10px; border: 2px solid var(--papier);
+  font: 900 1.45rem/1 var(--display); text-transform: uppercase; letter-spacing: .02em;
+  text-decoration: none; color: var(--papier);
+}
+.onderbalk__knop--bestel { background: var(--geel); color: var(--inkt); border-color: var(--geel); }
+body { padding-bottom: 80px; }
+@media (min-width: 900px) {
+  .onderbalk { display: none; }
+  body { padding-bottom: 0; }
+}
+
+/* =========================================================
+   BRONNEN-SCHAKELAAR (ontwerphulp)
+   ========================================================= */
+.bronknop {
+  position: fixed; z-index: 40; right: 10px; bottom: 88px;
+  min-height: 44px; padding: 0 16px;
+  background: var(--papier); color: var(--inkt); border: var(--lijn); border-radius: 8px;
+  font: 700 .95rem/1 var(--tekst); cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0,0,0,.25);
+}
+.bronknop[aria-pressed="true"] { background: #2b55d8; color: #fff; border-color: #2b55d8; }
+@media (min-width: 900px) { .bronknop { bottom: 16px; right: 16px; } }
+
+[data-src] { position: relative; }
+.bron { display: none; }
+.bronnen-aan [data-src] { outline: 3px dashed #2b55d8; outline-offset: -3px; }
+.bronnen-aan .bron {
+  display: block; position: absolute; z-index: 35; left: 10px; top: 10px;
+  width: min(340px, calc(100% - 20px));
+  background: #fff; color: #111; border: 2px solid #2b55d8; border-radius: 8px;
+  padding: 10px; font: 400 13px/1.4 system-ui, sans-serif; text-transform: none; letter-spacing: 0;
+  box-shadow: 0 8px 24px rgba(0,0,0,.3);
+}
+.bron strong { display: block; font-size: 14px; color: #2b55d8; }
+.bron a { color: #2b55d8; }
+.bron__duimen { display: flex; gap: 6px; margin-top: 8px; }
+.bron__duimen a { flex: 1; display: block; border: 1px solid #ccc; }
+.bron__duimen img { width: 100%; height: 90px; object-fit: cover; object-position: top; }
+.kop .bron { top: calc(var(--kop-h) + 6px); position: fixed; }
+.onderbalk .bron { top: auto; bottom: calc(100% + 8px); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}

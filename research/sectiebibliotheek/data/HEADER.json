@@ -1,0 +1,328 @@
+[
+  {
+    "id": "HEADER-01",
+    "type": "HEADER",
+    "name": "Bestelknop links, logo midden",
+    "site": "Stack Shack",
+    "url": "https://stackshack.co.uk/",
+    "platform": "Awwwards Honorable Mention 2023-08-14",
+    "award_url": "https://www.awwwards.com/sites/stack-shack",
+    "concept": false,
+    "industry": "burgerzaak",
+    "images": [
+      "img/HEADER-01-d.jpg",
+      "img/HEADER-01-m.jpg"
+    ],
+    "what_works": [
+      "Gele \"ORDER NOW\" staat linksboven, precies waar het oog eerst landt, in plaats van weggestopt rechts naast de navigatie.",
+      "Logo centraal als woordmerk met badge: de header leest als een uithangbord.",
+      "Hamburger rechts houdt de balk rustig: er zijn maar drie elementen.",
+      "Donkere antracietbalk met één signaalkleur, waardoor de knop het enige felle element is."
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Drie elementen, één duidelijke actie en een gecentreerd logo: dat is precies de hiërarchie van De Ketel. Het ronde stempellogo past perfect in het midden.",
+    "adapt": "Zwarte balk, links een gele (of groene, uit de burgerfoto's) knop \"Bestel online\" die naar Unipage linkt, in het midden het ronde stempellogo dat een paar pixels onder de balk uitsteekt, rechts \"Menu\" met hamburger. Op gsm komt naast het logo een belicoon.",
+    "watch_out": "Op gsm verdwijnt de bestelknop bij Stack Shack uit de header en staat hij enkel in de hero. Bij De Ketel moet hij op gsm blijven (header of onderbalk). Een telefoonlink ontbreekt hier volledig.",
+    "tags": [
+      "topkeuze",
+      "sticky",
+      "donker",
+      "cta-links",
+      "logo-midden",
+      "minimaal"
+    ]
+  },
+  {
+    "id": "HEADER-02",
+    "type": "HEADER",
+    "name": "Openingsuren in de header",
+    "site": "Sunbeam Bagels & Coffee",
+    "url": "https://sunbeambagels.com/",
+    "platform": "Awwwards Honorable Mention 2026-07-23",
+    "award_url": "https://www.awwwards.com/sites/sunbeam-bagels-coffee",
+    "concept": false,
+    "industry": "bagelzaak / koffiebar",
+    "images": [
+      "img/HEADER-02-d.jpg",
+      "img/HEADER-02-m.jpg"
+    ],
+    "what_works": [
+      "\"Come On In: 7am – 3pm\" staat links in de header: de belangrijkste lokale vraag is beantwoord vóór je iets aanklikt.",
+      "Logo in het midden tussen twee stippellijnen, als een etiket of gevelbord.",
+      "Rechts een korte slogan in monospace (\"Start Your Day Right in Bryan, Tx\"): plaats en toon in één regel.",
+      "De navigatie zelf zit niet bovenaan maar in een zwevende pil onderaan (zie MOBILEBAR-04), dus de header blijft puur merk + info."
+    ],
+    "fit_ketel": 5,
+    "fit_why": "De bezoeker van De Ketel wil eerst weten of het open is. Uren in de header zijn daar het directste antwoord op, en de stippellijnen rond het logo passen bij de stempel- en etiketsfeer.",
+    "adapt": "Links \"Vandaag open 11:30–14:00 · 17:00–22:00\" (dynamisch, met een rood/groen bolletje), in het midden het stempellogo tussen stippellijnen, rechts \"Lochristi · Gevaarlijk lekker\" of de telefoonlink \"09 ... bellen\".",
+    "watch_out": "Monospace in klein corps is op een foto-achtergrond moeilijk leesbaar: zorg voor een donkere laag. Uren moeten kloppen en automatisch wisselen (gesloten-dagen), anders schaadt het vertrouwen.",
+    "tags": [
+      "topkeuze",
+      "uren",
+      "logo-midden",
+      "transparant-over-foto",
+      "etiket",
+      "lokaal"
+    ]
+  },
+  {
+    "id": "HEADER-03",
+    "type": "HEADER",
+    "name": "Tabbladen als blokken",
+    "site": "The One. Burger Bcn",
+    "url": "https://www.theoneburgerbcn.com/",
+    "platform": "Awwwards Honorable Mention 2024-03-04",
+    "award_url": "https://www.awwwards.com/sites/the-one-burger-bcn",
+    "concept": false,
+    "industry": "burgerzaak",
+    "images": [
+      "img/HEADER-03-d.jpg",
+      "img/HEADER-03-m.jpg"
+    ],
+    "what_works": [
+      "De header bestaat uit drie volle kleurblokken met dikke zwarte rand: \"PÍDELA.\" (bestel), \"SOBRE LA BURGER.\" en het logo \"THE ONE.\" in rood.",
+      "De bestelactie is gewoon het eerste tabblad, zonder knopvorm: hij weegt evenveel als het merk.",
+      "Werkwoord + punt (\"Pídela.\") geeft een droge, zelfzekere toon.",
+      "Op gsm blijven de drie blokken exact zo staan: geen hamburger nodig."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Brutaal, typografisch en zwart-wit-rood: past bij richting A (affiche/streetfood) en bij het zwart-witte stempel. Weinig pagina's nodig, net als De Ketel.",
+    "adapt": "Drie blokken: \"Bestel.\" (wit, linkt naar Unipage), \"De kaart.\" (zwart) en \"De Ketel.\" (geel of groen, het merkvlak). Eventueel een vierde smal blok met een telefoonicoon.",
+    "watch_out": "Werkt alleen met heel weinig menu-items (max. 3-4). Geen ruimte voor uren of telefoonnummer in tekst. De zware rand moet consequent terugkomen op de rest van de site.",
+    "tags": [
+      "typografisch",
+      "blokken",
+      "brutalistisch",
+      "geen-hamburger",
+      "mobiel-identiek",
+      "sticky"
+    ]
+  },
+  {
+    "id": "HEADER-04",
+    "type": "HEADER",
+    "name": "Lopende band + zwevende pil",
+    "site": "Thunderbuns",
+    "url": "https://thunder-buns.com/",
+    "platform": "Awwwards Honorable Mention 2026-11-12",
+    "award_url": "https://www.awwwards.com/sites/thunderbuns",
+    "concept": false,
+    "industry": "smashburgers",
+    "images": [
+      "img/HEADER-04-d.jpg",
+      "img/HEADER-04-m.jpg"
+    ],
+    "what_works": [
+      "Een neon-gele lopende band bovenaan herhaalt \"ORDER THUNDERBUNS ONLINE\" zonder einde: de bestelboodschap staat er altijd, ook zonder knop.",
+      "Logo als sticker in een afgerond wit vlak, los van de balk.",
+      "Rechts één pil met \"ORDER\" (wit) en \"MENU\" (geel): twee acties in één vorm.",
+      "Header is volledig transparant over de foto: maximaal beeld."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "De lopende band is een goedkope en sterke manier om \"Bestel online\" altijd zichtbaar te maken. Sticker-logo past bij het ronde stempel.",
+    "adapt": "Lopende band in zwart op geel: \"BESTEL ONLINE · AFHALEN IN LOCHRISTI · VANDAAG OPEN TOT 22:00 ·\". Het stempellogo als sticker links, rechts een pil \"Bestel | Menu\".",
+    "watch_out": "Bewegende tekst kan bij sommige bezoekers storen: respecteer prefers-reduced-motion. Kies één boodschap voor de band, niet vijf.",
+    "tags": [
+      "marquee",
+      "sticker",
+      "pil",
+      "transparant-over-foto",
+      "neon"
+    ]
+  },
+  {
+    "id": "HEADER-05",
+    "type": "HEADER",
+    "name": "Bovenbalk met harde cijfers",
+    "site": "Pizza Amici",
+    "url": "https://www.pizza-amici.nl/",
+    "platform": "Awwwards Honorable Mention 2026-07-05",
+    "award_url": "https://www.awwwards.com/sites/pizza-amici",
+    "concept": false,
+    "industry": "pizzafoodtruck",
+    "images": [
+      "img/HEADER-05-d.jpg",
+      "img/HEADER-05-m.jpg"
+    ],
+    "what_works": [
+      "Smalle donkerblauwe bovenbalk met bewijs in cijfers: \"3000+ cateringen · Sinds 2018 op de weg · 480-600 pizza's per uur\".",
+      "Witte kaart-header met rechts een gele, schuine \"Boek een truck\"-knop die uit de kaart steekt.",
+      "Op gsm wordt het \"Boeken – logo – Menu\": twee gekleurde tabs met een streepje ernaartussen, als een etiket.",
+      "De kleine typemachineletter in de navigatie geeft ambachtelijk karakter."
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Cijfers in de bovenbalk maken \"Anno 2017\" en \"elke dag vers\" concreet. De gsm-versie met acties links en rechts van het logo is de netste oplossing voor bestellen + menu.",
+    "adapt": "Bovenbalk: \"Anno 2017 · Verse frieten, elke dag gesneden · Eigen stoofvlees\". Daaronder: stempellogo, menu-items en rechts een gele knop \"Bestel online\". Op gsm: \"Bestel – [stempel] – Menu\".",
+    "watch_out": "De bovenbalk duwt de inhoud naar beneden; houd hem op gsm op 1 regel of laat hem wegscrollen. Zorg dat de cijfers waar zijn.",
+    "tags": [
+      "topkeuze",
+      "bovenbalk",
+      "cijfers",
+      "etiket",
+      "mobiel-tabs",
+      "cta-rechts"
+    ]
+  },
+  {
+    "id": "HEADER-06",
+    "type": "HEADER",
+    "name": "Gesplitste nav rond badge-logo",
+    "site": "Burrito Madre",
+    "url": "https://burritomadre.rs/en/",
+    "platform": "Awwwards Honorable Mention 2026-07-09",
+    "award_url": "https://www.awwwards.com/sites/burrito-madre",
+    "concept": false,
+    "industry": "fast casual",
+    "images": [
+      "img/HEADER-06-d.jpg",
+      "img/HEADER-06-m.jpg"
+    ],
+    "what_works": [
+      "Navigatie verdeeld over twee kanten van een rond badge-logo dat onder de balk uithangt.",
+      "Rode pil \"→ ORDER\" als enige gekleurde element rechts.",
+      "Op gsm: hamburger links, logo midden, rond rood winkelmandje rechts; symmetrisch en duimvriendelijk.",
+      "Zachte crèmekleur als balk in plaats van wit."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Het ronde logo van De Ketel kan net zo uit de balk hangen; dat maakt de header meteen herkenbaar zonder extra beeld.",
+    "adapt": "Links \"Menu · Over ons\", rechts \"Vinden · Bestel online\" (pil), in het midden het ronde stempel half over de rand. Op gsm rechts een ronde knop met een frietzakicoon die naar Unipage gaat.",
+    "watch_out": "Met veel menu-items (hier 8) wordt het druk; De Ketel heeft er 3-4 nodig. Een winkelmandicoon suggereert een eigen shop, terwijl bestellen extern gebeurt.",
+    "tags": [
+      "logo-midden",
+      "badge",
+      "gesplitste-nav",
+      "pil",
+      "symmetrisch"
+    ]
+  },
+  {
+    "id": "HEADER-07",
+    "type": "HEADER",
+    "name": "Click & Collect + bericht-balk",
+    "site": "Maison Dandoy",
+    "url": "https://maisondandoy.com/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "koekenbakker sinds 1829",
+    "images": [
+      "img/HEADER-07-d.jpg",
+      "img/HEADER-07-m.jpg"
+    ],
+    "what_works": [
+      "Rustige, witte balk met een serif woordmerk en een omrande knop \"Click & Collect\" naast \"E-Shop\".",
+      "Daaronder een oranjerode balk met één cursieve zin: \"Free delivery in Belgium from €59\".",
+      "Klassieke Belgische huis-uitstraling: heritage zonder kitsch.",
+      "Op gsm blijft de berichtenbalk staan onder logo en mandje."
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Een Belgisch voorbeeld van \"afhalen\" als aparte, rustige knop, en een berichtbalk voor één praktisch feit. De toon is wel chiquer dan een frituur.",
+    "adapt": "Onder de header een rode of groene balk: \"Online bestellen en afhalen in Lochristi →\". In de header een omrande knop \"Afhalen\" naast \"Bel ons\".",
+    "watch_out": "Te ingetogen voor de energie van \"Gevaarlijk lekker\"; neem het principe over, niet de serif-stijl.",
+    "tags": [
+      "berichtbalk",
+      "heritage",
+      "belgisch",
+      "serif",
+      "rustig"
+    ]
+  },
+  {
+    "id": "HEADER-08",
+    "type": "HEADER",
+    "name": "Hoekblok-CTA met locatiekeuze",
+    "site": "The Hoxton",
+    "url": "https://thehoxton.com/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "hotel",
+    "images": [
+      "img/HEADER-08-d.jpg",
+      "img/HEADER-08-m.jpg"
+    ],
+    "what_works": [
+      "De CTA \"FIND A ROOM\" is geen knop maar een vol zalmkleurig blok dat in de hoek van de header vastzit.",
+      "Twee rijen: secundaire links klein bovenaan, \"Select Location\" onderaan; het hoofdmenu concurreert niet met de CTA.",
+      "Op gsm: hamburger links, woordmerk midden, CTA-blok rechts tegen de rand; duimvriendelijk.",
+      "Warme crème balk met dunne verticale scheidingslijnen, als een kader."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Buiten de food-sector, maar het hoekblok is een sterke, rustige manier om één actie altijd zichtbaar te maken zonder schreeuwerige knop.",
+    "adapt": "Rechts een geel hoekblok \"BESTEL ONLINE\" over de hele hoogte van de balk; links een tweede klein blok \"☎ Bel\" of de uren van vandaag. Midden het stempel.",
+    "watch_out": "De twee rijen kleine links zijn voor een frituur overbodig. Het blok moet genoeg contrast hebben (zalm op crème is net te zacht).",
+    "tags": [
+      "hoekblok",
+      "buiten-food",
+      "cta-rechts",
+      "kader",
+      "rustig",
+      "sticky"
+    ]
+  },
+  {
+    "id": "HEADER-09",
+    "type": "HEADER",
+    "name": "Hangend lint-logo",
+    "site": "Barbershop Schorem",
+    "url": "https://www.schorembarbier.nl/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "barbershop",
+    "images": [
+      "img/HEADER-09-d.jpg",
+      "img/HEADER-09-m.jpg"
+    ],
+    "what_works": [
+      "Het logo hangt als een lint of label met een V-inkeping onder de balk, over de foto heen.",
+      "De balk zelf is een gedempte saliegroene strook met alleen \"MENU\" en een mandje: alle aandacht naar het embleem.",
+      "Oldschool vakmanschap zonder ouderwets te worden.",
+      "Op gsm werkt het identiek en blijft het embleem even groot."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Rond portret-embleem in zwart-wit, ambachtelijk, met jaartal: dat is bijna exact het stempellogo van De Ketel. Een barbershop met dezelfde arbeiders-trots.",
+    "adapt": "Zwarte of donkergroene balk, het ronde stempel \"De Ketel · Anno 2017\" hangt in een crème lint met V-onderkant over de hero. Links \"Menu\", rechts \"Bestel\" in plaats van een mandje.",
+    "watch_out": "Het lint bedekt een stuk van de hero: kies hero-beelden met de focus niet in het midden bovenaan. Een bestelknop ontbreekt bij Schorem.",
+    "tags": [
+      "topkeuze",
+      "embleem",
+      "lint",
+      "heritage",
+      "buiten-food",
+      "logo-midden"
+    ]
+  },
+  {
+    "id": "HEADER-10",
+    "type": "HEADER",
+    "name": "Kader-header met ticker",
+    "site": "Tacos Aquí",
+    "url": "https://tacosaquibali.com/",
+    "platform": "Awwwards Nominee 2026-12-06",
+    "award_url": "https://www.awwwards.com/sites/tacos-aqui",
+    "concept": false,
+    "industry": "taqueria",
+    "images": [
+      "img/HEADER-10-d.jpg",
+      "img/HEADER-10-m.jpg"
+    ],
+    "what_works": [
+      "Een rode rand loopt rond de hele pagina en de header zit erin als deel van het kader.",
+      "Rechts een omrande \"BOOK TABLE\"-knop die eruitziet als een stempel of etiket.",
+      "Op gsm: \"EXPLORE\" links en \"BOOK TABLE\" rechts, met het script-logo ertussen; geen hamburger.",
+      "Onder de hero loopt een ticker met de uren per vestiging (\"TODAY: OPEN 11AM – 11PM\")."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Het kader en de omrande stempelknop sluiten aan bij richting B (stempel en heritage), en de ticker met uren lost de \"is het open\"-vraag op.",
+    "adapt": "Dun zwart kader rond het scherm, header met het stempel links, \"Menu\" en een omrande knop \"BESTEL\" rechts. Op gsm \"Menu – [logo] – Bestel\". Ticker: \"VANDAAG OPEN 17:00 – 22:00 ★ STOOFVLEES VAN HET HUIS ★\".",
+    "watch_out": "Nominee, geen award. Het kader kost op gsm ruimte; houd het dun (2-3 px).",
+    "tags": [
+      "kader",
+      "stempel-knop",
+      "ticker",
+      "uren",
+      "mobiel-tabs"
+    ]
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "id": "MOBILEBAR-01",
+    "type": "MOBILEBAR",
+    "name": "Drie knoppen onderaan",
+    "site": "Bavet",
+    "url": "https://bavet.eu/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "spaghettizaak (BE)",
+    "images": [
+      "img/MOBILEBAR-01-m.jpg"
+    ],
+    "what_works": [
+      "Vaste balk onderaan met precies drie gelijke knoppen: OUR MENU · BOOK A TABLE · ORDER FOOD.",
+      "De balk zweeft met marge en afgeronde hoeken boven de inhoud: het voelt als een tray, niet als een webbalk.",
+      "Rood vlak met omrande knoppen in de condensed huisletter: merk en functie vallen samen.",
+      "Alles binnen bereik van de duim, op elke scrollpositie."
+    ],
+    "fit_ketel": 5,
+    "fit_why": "De drie vragen van de De Ketel-bezoeker (wat is er, waar bestel ik, hoe bereik ik ze) passen exact in drie knoppen. En het is een Belgische zaak.",
+    "adapt": "Zwarte of gele tray onderaan: \"Menu\" · \"Bestel online\" (accent, linkt naar Unipage) · \"Bel\" (tel:-link). Eventueel boven de tray een dun lijntje \"Open tot 22:00\".",
+    "watch_out": "Drie gelijke knoppen geven de bestelknop geen voorrang: maak die ene in accentkleur. Let op de safe area (iPhone home-indicator) en dat de balk geen inhoud of cookiebanner afdekt.",
+    "tags": [
+      "topkeuze",
+      "sticky",
+      "onderbalk",
+      "drie-knoppen",
+      "duimzone",
+      "belgisch"
+    ]
+  },
+  {
+    "id": "MOBILEBAR-02",
+    "type": "MOBILEBAR",
+    "name": "Tabbalk als app",
+    "site": "Honest Burgers",
+    "url": "https://www.honestburgers.co.uk/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "burgerketen",
+    "images": [
+      "img/MOBILEBAR-02-m.jpg"
+    ],
+    "what_works": [
+      "Donkergroene vaste balk onderaan met vier woorden: MENU · LOCATIONS · BOOK · SHOP, zonder iconen.",
+      "Dunne verticale scheidingslijnen en de condensed huisletter geven het een etiketgevoel.",
+      "Werkt als een app-tabbar: de header bovenaan kan daardoor heel kaal blijven (alleen het woordmerk).",
+      "Gelijke breedte per item en genoeg hoogte voor duimen."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Woorden in plaats van iconen zijn duidelijker voor een breed lokaal publiek. Donkergroen sluit aan bij de groene burgerfoto's.",
+    "adapt": "Groene balk: \"MENU · BESTEL · BEL · ROUTE\". \"BESTEL\" in geel als enige accent. De header bovenaan bevat dan enkel het stempel.",
+    "watch_out": "Vier items is het maximum; bij De Ketel volstaan er drie. De desktopsite blokkeerde onze bot (Cloudflare); enkel de mobiele versie is vastgelegd.",
+    "tags": [
+      "sticky",
+      "onderbalk",
+      "tabbar",
+      "tekst-geen-iconen",
+      "donker"
+    ]
+  },
+  {
+    "id": "MOBILEBAR-03",
+    "type": "MOBILEBAR",
+    "name": "Kader met bestelblokken",
+    "site": "The One. Burger Bcn",
+    "url": "https://www.theoneburgerbcn.com/",
+    "platform": "Awwwards Honorable Mention 2024-03-04",
+    "award_url": "https://www.awwwards.com/sites/the-one-burger-bcn",
+    "concept": false,
+    "industry": "burgerzaak",
+    "images": [
+      "img/MOBILEBAR-03-m.jpg"
+    ],
+    "what_works": [
+      "Bovenaan drie tab-blokken (Pídela · La burger · The One), onderaan in de hero twee blokken \"Recógela\" (afhalen) en \"Pídela\" (met Uber Eats- en Just Eat-logo's en een locatiepin).",
+      "De hele hero is een raster met dikke zwarte lijnen: de acties zijn cellen, geen knoppen.",
+      "Afhalen en bezorgen staan apart, met het kanaal zichtbaar (logo's).",
+      "Het product staat ertussen, ingekaderd als op een menubord."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Afhalen is de kern van De Ketel; een eigen cel \"Afhalen\" met het Unipage-kanaal erbij maakt de route ondubbelzinnig.",
+    "adapt": "Onderaan het eerste scherm twee cellen: \"Haal af.\" (Unipage) en \"Vind ons.\" (pin + \"Lochristi\"). Bovenaan de drie blokken uit HEADER-03.",
+    "watch_out": "De onderste cellen zitten in de hero en zijn niet vast tijdens het scrollen. Wil je ze altijd zien, maak er een sticky versie van.",
+    "tags": [
+      "blokken",
+      "raster",
+      "afhalen",
+      "brutalistisch",
+      "typografisch"
+    ]
+  },
+  {
+    "id": "MOBILEBAR-04",
+    "type": "MOBILEBAR",
+    "name": "Zwevende menu-pil",
+    "site": "Sunbeam Bagels & Coffee",
+    "url": "https://sunbeambagels.com/",
+    "platform": "Awwwards Honorable Mention 2026-07-23",
+    "award_url": "https://www.awwwards.com/sites/sunbeam-bagels-coffee",
+    "concept": false,
+    "industry": "bagelzaak / koffiebar",
+    "images": [
+      "img/MOBILEBAR-04-m.jpg"
+    ],
+    "what_works": [
+      "De hele navigatie zit in één kleine pil \"Menu ☰\" onderaan in het midden, met een warme verloopkleur.",
+      "Op desktop klapt dezelfde pil open tot een rij links; één patroon voor alle schermen.",
+      "Neemt bijna geen schermruimte in: het beeld blijft vrij.",
+      "Met de duim makkelijk bereikbaar, ook met één hand."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Licht en speels, en de pil kan het stempel-gevoel dragen. Minder direct dan een bestelknop, maar heel goed te combineren met een bestel-CTA ernaast.",
+    "adapt": "Twee pillen onderaan naast elkaar: een zwarte \"Menu ☰\" en een gele \"Bestel online\". Of één pil die opent tot \"Menu · Bestel · Bel · Route\".",
+    "watch_out": "Alleen \"Menu\" in de pil verbergt de bestelactie. Het woord \"Menu\" is bij een frituur dubbelzinnig (navigatie of eetkaart): gebruik \"Kaart\" voor de eetkaart.",
+    "tags": [
+      "zwevend",
+      "pil",
+      "minimaal",
+      "onderaan",
+      "duimzone"
+    ]
+  },
+  {
+    "id": "MOBILEBAR-05",
+    "type": "MOBILEBAR",
+    "name": "Etiket-tabs rond logo",
+    "site": "Pizza Amici",
+    "url": "https://www.pizza-amici.nl/",
+    "platform": "Awwwards Honorable Mention 2026-07-05",
+    "award_url": "https://www.awwwards.com/sites/pizza-amici",
+    "concept": false,
+    "industry": "pizzafoodtruck",
+    "images": [
+      "img/MOBILEBAR-05-m.jpg"
+    ],
+    "what_works": [
+      "Vaste top-balk met drie etiketten: geel \"Boeken\", wit logo, lichtblauw \"Menu\", verbonden door korte streepjes.",
+      "Elk etiket heeft afgeschuinde hoeken: het voelt als een gedrukte label.",
+      "Geen hamburger: de twee belangrijkste acties staan er gewoon als woord.",
+      "Blijft bovenaan staan tijdens het scrollen."
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Het etiket-idee past bij richting C (warm en lokaal) en het ronde stempel kan het middelste label zijn. Twee woorden, nul twijfel.",
+    "adapt": "Vaste balk: geel label \"Bestel\" links (Unipage), stempellogo in het midden, wit label \"Kaart\" rechts. Eventueel een vierde, klein rond label met een telefoonhoorn.",
+    "watch_out": "Bovenaan is minder duimvriendelijk dan onderaan; combineer eventueel met een onderbalk of houd de labels groot genoeg (min. 44 px hoog).",
+    "tags": [
+      "topkeuze",
+      "sticky",
+      "etiket",
+      "geen-hamburger",
+      "logo-midden"
+    ]
+  },
+  {
+    "id": "MOBILEBAR-06",
+    "type": "MOBILEBAR",
+    "name": "Locatie + bestel-pil",
+    "site": "Shake Shack",
+    "url": "https://shakeshack.com/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "burgerketen",
+    "images": [
+      "img/MOBILEBAR-06-m.jpg"
+    ],
+    "what_works": [
+      "Compacte mobiele header met burger-icoon, hamburger, \"Select a location\" met pin en een groene pil \"Order Now\".",
+      "Bestellen staat altijd rechtsboven, ook op de kleinste schermen.",
+      "De locatiekeuze is een onderstreepte tekstlink, niet nog een knop: hiërarchie blijft duidelijk.",
+      "Zelfde groen als het merk, dus geen vreemde CTA-kleur."
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Toont hoe bestellen in een compacte gsm-header past. De locatielink kan bij De Ketel de route/adreslink worden.",
+    "adapt": "Mobiele header: stempel links, \"📍 Lochristi\" als onderstreepte link naar Google Maps, rechts een gele pil \"Bestel\".",
+    "watch_out": "Keten-ontwerp met weinig karakter in de balk zelf. Desktopsite blokkeerde onze bot (Cloudflare); enkel gsm vastgelegd.",
+    "tags": [
+      "sticky",
+      "pil",
+      "locatie",
+      "compact",
+      "header-mobiel"
+    ]
+  },
+  {
+    "id": "MOBILEBAR-07",
+    "type": "MOBILEBAR",
+    "name": "Ronde sticker-knop",
+    "site": "The Standard",
+    "url": "https://www.standardhotels.com/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "hotel",
+    "images": [
+      "img/MOBILEBAR-07-m.jpg"
+    ],
+    "what_works": [
+      "Rechtsonder zweeft een ronde rode knop \"Book Now\", als een sticker op het scherm.",
+      "Ronde vorm valt op tussen alle rechthoekige blokken en tekst.",
+      "Het logo bovenaan staat ondersteboven: brutaal merk, en de knop draagt dezelfde rode kleur.",
+      "Klein genoeg om niets te bedekken, groot genoeg voor de duim."
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Een rond, stempelachtig zwevend element is exact de vorm van het De Ketel-logo. \"Bestel\" als ronde stempel rechtsonder is een sterke merk-CTA.",
+    "adapt": "Rechtsonder een rond zwart-wit stempel (60-72 px) met \"BESTEL ONLINE\" in een cirkel rond een frietzak of ketel, licht gedraaid. Tikken = Unipage.",
+    "watch_out": "Botst met chatknoppen of toegankelijkheidsknoppen die op dezelfde plek zitten (zie screenshot). Leg één knop op die plek.",
+    "tags": [
+      "topkeuze",
+      "zwevend",
+      "rond",
+      "sticker",
+      "stempel",
+      "buiten-food"
+    ]
+  },
+  {
+    "id": "MOBILEBAR-08",
+    "type": "MOBILEBAR",
+    "name": "Menu-overlay in merkkleur",
+    "site": "Thunderbuns",
+    "url": "https://thunder-buns.com/",
+    "platform": "Awwwards Honorable Mention 2026-11-12",
+    "award_url": "https://www.awwwards.com/sites/thunderbuns",
+    "concept": false,
+    "industry": "smashburgers",
+    "images": [
+      "img/MOBILEBAR-08-m.jpg"
+    ],
+    "what_works": [
+      "Het geopende menu is een neon-gele kaart die van boven inschuift, met afgeronde onderhoeken en de pagina wazig erachter.",
+      "Menu-items in zware kapitalen, groot genoeg om met de duim te raken; \"ORDER ONLINE\" staat er als derde item tussen.",
+      "Lopende band \"ORDER THUNDERBUNS ONLINE\" blijft bovenaan zichtbaar, ook als het menu open is.",
+      "Socials als icoontjes onderaan de kaart: geen aparte footer nodig."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Een vol merkvlak met grote woorden is beter leesbaar dan een standaard lijstje. Werkt met geel of groen van de burgerfoto's.",
+    "adapt": "Gele kaart: \"DE KAART · BESTEL ONLINE · OPENINGSUREN · ROUTE · BEL ONS\", met \"BESTEL ONLINE\" in zwart vlak. Onderaan de uren van vandaag en de Instagram-link.",
+    "watch_out": "Neon-geel met zwarte tekst is fel; houd voldoende contrast en een duidelijke sluitknop. Bestellen hoort hier visueel boven de andere items uit te springen.",
+    "tags": [
+      "menu-overlay",
+      "merkkleur",
+      "typografisch",
+      "marquee",
+      "wazige-achtergrond"
+    ]
+  },
+  {
+    "id": "MOBILEBAR-09",
+    "type": "MOBILEBAR",
+    "name": "Hoekblok \"Book Now\"",
+    "site": "Ace Hotel",
+    "url": "https://acehotel.com/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "hotel",
+    "images": [
+      "img/MOBILEBAR-09-m.jpg"
+    ],
+    "what_works": [
+      "Vaste header met hamburger, logo in een kadertje, \"Locations ▾\" en rechts een vol oranje blok \"BOOK NOW\" tot in de hoek.",
+      "Het blok is groter dan een knop en staat strak tegen de rand: onmogelijk te missen.",
+      "Condensed kapitalen in het blok, rustige serif voor \"Locations\": twee stemmen, duidelijke rollen.",
+      "Blijft vast tijdens het scrollen."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Buiten food. Het hoekblok is een betrouwbare bestel-CTA voor op gsm die niet afhangt van een onderbalk.",
+    "adapt": "Vaste gsm-header: ☰ · stempel · \"Bel\" als tekstlink · geel hoekblok \"BESTEL\".",
+    "watch_out": "Desktopversie gaf ons een 403; enkel gsm vastgelegd. Met een extra tekstlink wordt de balk op smalle toestellen (320 px) krap.",
+    "tags": [
+      "sticky",
+      "hoekblok",
+      "buiten-food",
+      "header-mobiel",
+      "cta-rechts"
+    ]
+  },
+  {
+    "id": "MOBILEBAR-10",
+    "type": "MOBILEBAR",
+    "name": "Twee omrande knoppen",
+    "site": "Tacos Aquí",
+    "url": "https://tacosaquibali.com/",
+    "platform": "Awwwards Nominee 2026-12-06",
+    "award_url": "https://www.awwwards.com/sites/tacos-aqui",
+    "concept": false,
+    "industry": "taqueria",
+    "images": [
+      "img/MOBILEBAR-10-m.jpg"
+    ],
+    "what_works": [
+      "Vaste balk met links het chili-icoon en rechts twee omrande blokken: \"EXPLORE\" (wit) en \"BOOK TABLE\" (rood vol).",
+      "Dikke rode rand om het hele scherm: de balk is deel van een kader.",
+      "De omrande knoppen lijken op stempels of etiketten.",
+      "Geen hamburger: \"Explore\" opent het menu, dus het woord zegt wat het doet."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Stempelachtige knoppen en een kader passen bij het De Ketel-stempel. Twee woorden volstaan.",
+    "adapt": "Vaste balk: stempel links, rechts omrand \"KAART\" en vol zwart/geel \"BESTEL\". Optioneel een ticker onder de hero met de uren.",
+    "watch_out": "Nominee, geen award. Het kader rond het scherm kost op gsm ruimte.",
+    "tags": [
+      "sticky",
+      "stempel-knop",
+      "kader",
+      "geen-hamburger",
+      "header-mobiel"
+    ]
+  }
+]

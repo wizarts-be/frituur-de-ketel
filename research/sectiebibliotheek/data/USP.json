@@ -1,0 +1,379 @@
+[
+  {
+    "id": "USP-01",
+    "type": "USP",
+    "name": "Etiketkaarten tussen ingrediënten",
+    "site": "Bucks Sauce",
+    "url": "https://buckssauce.com/",
+    "platform": "Awwwards SOTD 2026-07-03",
+    "award_url": "https://www.awwwards.com/sites/bucks-sauce",
+    "concept": false,
+    "industry": "BBQ-saus",
+    "images": [
+      "img/USP-01-d.jpg",
+      "img/USP-01-m.jpg"
+    ],
+    "what_works": [
+      "Elke USP is een kaartje met een crèmekleurig etiket bovenaan (twee gaatjes, kapitalen), alsof het aan een fles hangt",
+      "Kaarten staan licht scheef en overlappen in een zigzag: het leest als een stapel, niet als een raster",
+      "Vrijgestelde ingrediënten (perzik, peper, kers) zweven rond de kaarten en geven diepte op zwart",
+      "Korte, droge teksten met humor ('Sweet is fine. Sugar-lab sweet is not.')",
+      "Op mobiel blijven de kaarten groot en scheef: één USP per scherm, geen gepropte kolommen"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Een etiket/kaart-uitstraling sluit perfect aan bij het stempellogo en 'Gevaarlijk lekker'. De toon (kort, grappig, eerlijk) past bij een frituur met karakter.",
+    "adapt": "Vier kaarten op zwart of op het Ketel-geel: 'VERSE FRIETEN' (dagelijks geschild), 'AMBACHTELIJKE KROKETTEN', 'EIGEN STOOFVLEES' (urenlang gestoofd), 'VEGGIE ZONDER SPIJT'. Rond de kaarten vrijgestelde frieten, een kroket en een potje stoofvlees uit de studioreeks.",
+    "watch_out": "Vrijstaande ingrediëntfoto's moeten echt goed zijn, anders wordt het rommelig. Niet meer dan 4 kaarten. Lijnicoontjes mogen weg als ze generiek ogen.",
+    "tags": [
+      "etiket",
+      "sticker",
+      "scheef",
+      "overlap",
+      "donker",
+      "vrijstaande-foto",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "USP-02",
+    "type": "USP",
+    "name": "Schuine linten met feiten",
+    "site": "Pizza Amici",
+    "url": "https://www.pizza-amici.nl/",
+    "platform": "Awwwards HM 2026-07-05",
+    "award_url": "https://www.awwwards.com/sites/pizza-amici",
+    "concept": false,
+    "industry": "pizzafoodtruck",
+    "images": [
+      "img/USP-02-d.jpg"
+    ],
+    "what_works": [
+      "Drie volle-breedte linten in verschillende kleuren liggen schuin over elkaar, als spandoeken of tape",
+      "Elk lint draagt één harde claim in een smalle condensed kapitaal ('SINDS 2018 OP DE WEG', '3000+ CATERINGEN')",
+      "Werkt als marquee-achtige onderbreking tussen twee secties zonder te bewegen",
+      "Zeer weinig tekst, groot gezet: in één blik gelezen"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "De Ketel heeft korte, sterke feiten ('Anno 2017', 'Gevaarlijk lekker', 'Verse frieten elke dag'). Linten passen bij richting A (poster/street food) en zijn makkelijk te bouwen.",
+    "adapt": "Drie linten in zwart, geel en groen: 'ANNO 2017 IN LOCHRISTI' · 'DAGELIJKS VERSE FRIETEN' · 'GEVAARLIJK LEKKER'. Eventueel één lint traag laten schuiven (marquee).",
+    "watch_out": "Op mobiel worden lange zinnen te klein; houd elk lint onder ±25 tekens. Niet meer dan één lintblok per pagina.",
+    "tags": [
+      "lint",
+      "marquee",
+      "typografisch",
+      "schuin",
+      "kleurvlakken",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "USP-03",
+    "type": "USP",
+    "name": "Technische fiche van de burger",
+    "site": "The One. Burger Bcn",
+    "url": "https://www.theoneburgerbcn.com/",
+    "platform": "Awwwards HM 2024-03-04",
+    "award_url": "https://www.awwwards.com/sites/the-one-burger-bcn",
+    "concept": false,
+    "industry": "burgerzaak",
+    "images": [
+      "img/USP-03-d.jpg"
+    ],
+    "what_works": [
+      "Verkoopargumenten als een productspecificatie: gewicht, kcal, bereidingstijd, in tabelvorm met fijne lijnen",
+      "Kop rechts uitgelijnd in een technische schreefloze tussen twee haarlijnen",
+      "Grijs vlak, veel lucht, alles op een strak raster: de droge vorm maakt het grappig",
+      "Concrete cijfers in plaats van bijvoeglijke naamwoorden"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Een knipoog die werkt voor een frituur: 'Specificaties van een frietje' is onverwacht en geloofwaardig. Past vooral bij richting A; minder bij warm en lokaal.",
+    "adapt": "'DE TECHNISCHE FICHE' met rijen als: Aardappel — Belgische bintje · Gebakken — 2x, op 160° en 180° · Stoofvlees — 6 uur gestoofd · Kroket — met de hand gerold · Klaar in — ±10 min. Daaronder de bestelknop.",
+    "watch_out": "Alleen doen met echte, kloppende cijfers. Kleine tekst moet op mobiel leesbaar blijven: maximaal 6–8 rijen, één kolom op mobiel.",
+    "tags": [
+      "tabel",
+      "specificaties",
+      "typografisch",
+      "minimaal",
+      "humor",
+      "cijfers"
+    ]
+  },
+  {
+    "id": "USP-04",
+    "type": "USP",
+    "name": "Tapekop over burgerfoto",
+    "site": "Five Guys",
+    "url": "https://www.fiveguys.co.uk/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "burgerketen",
+    "images": [
+      "img/USP-04-d.jpg"
+    ],
+    "what_works": [
+      "Een witte 'tape'-strook met '25 WAYS TO TOP A BURGER' loopt schuin over de foto heen en wordt door de rand afgesneden",
+      "Grote cijferclaim (25) als rode accent in de hoek",
+      "Gescheurde papierranden tussen secties geven een ambachtelijk, papierachtig gevoel",
+      "Daaronder één stevige kop met korte uitleg en één knop"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Een cijfer als USP ('X sauzen', 'sinds 2017') op tape over een studiofoto past bij de poster-stijl en de gele/groene burgerreeks.",
+    "adapt": "Tape met 'ZOVEEL SAUZEN. ÉÉN KETEL.' of '17 SAUZEN OM UIT TE KIEZEN' over de gele burgerfoto; eronder 'Gevaarlijk lekker sinds 2017' en de bestelknop.",
+    "watch_out": "Gescheurde randen snel kitsch; spaarzaam gebruiken. Tekst op de foto heeft een donkere verloop-overlay nodig.",
+    "tags": [
+      "tape",
+      "foto-groot",
+      "schuin",
+      "cijfer",
+      "papier-textuur"
+    ]
+  },
+  {
+    "id": "USP-05",
+    "type": "USP",
+    "name": "Opsomming in punten als kop",
+    "site": "Sunbeam Bagels & Coffee",
+    "url": "https://sunbeambagels.com/",
+    "platform": "Awwwards HM 2026-07-23",
+    "award_url": "https://www.awwwards.com/sites/sunbeam-bagels-coffee",
+    "concept": false,
+    "industry": "bagelzaak",
+    "images": [
+      "img/USP-05-d.jpg",
+      "img/USP-05-m.jpg"
+    ],
+    "what_works": [
+      "Kop is een opsomming van ingrediënten in losse woorden met punten: 'Bagel. Sausage. Cheese. Egg.'",
+      "Zware retro-schreef (soft serif) met een scriptregel erboven ('Baked & Brewed Fresh Daily')",
+      "Vrijstaande productfoto overlapt de onderkant van de kop",
+      "Op mobiel wisselt de opsomming (Espresso. Milk. Cinnamon.): één sectie, meerdere producten"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Het simpelste en sterkste USP-idee voor De Ketel: 'Friet. Kroket. Stoofvlees.' zegt meteen wat je er haalt. Groot, warm, leesbaar op een gsm.",
+    "adapt": "Script 'Elke dag vers gebakken' boven 'Friet. Kroket. Stoofvlees.'; de foto van een frietzak met stoofvleessaus overlapt de onderste regel. Op mobiel rouleren varianten: 'Burger. Saus. Friet.'.",
+    "watch_out": "Overlap van foto over tekst mag de leesbaarheid niet breken. Script-lettertype alleen voor die ene regel.",
+    "tags": [
+      "typografisch",
+      "opsomming",
+      "overlap",
+      "foto-vrijstaand",
+      "warm",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "USP-06",
+    "type": "USP",
+    "name": "Gestapelde claims naast product",
+    "site": "Magic Spoon",
+    "url": "https://magicspoon.com/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "ontbijtgranen",
+    "images": [
+      "img/USP-06-d.jpg"
+    ],
+    "what_works": [
+      "Drie claims op elkaar in vette kop + één zin uitleg, gecentreerd in een smalle kleurkolom",
+      "Grote productfoto vult de rest van de breedte, kolom en foto zijn twee vlakken",
+      "Kleine zwevende ontbijtgranen breken de strakke kolom",
+      "Geen iconen nodig: de kop zelf is de USP"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Duidelijk en goed op mobiel, maar het blijft vrij merkmatig/commercieel. Bruikbaar als rustiger alternatief.",
+    "adapt": "Groene kolom met 'Vers geschild / elke ochtend', 'Tweemaal gebakken / krokant tot het laatste frietje', 'Eigen stoofvlees / urenlang op het vuur'; rechts de gele studiofoto van een burger met friet.",
+    "watch_out": "Kleurkolom + foto kan op een banner lijken. Kies een foto met echte textuur, niet een packshot.",
+    "tags": [
+      "split",
+      "kleurvlak",
+      "foto-groot",
+      "typografisch"
+    ]
+  },
+  {
+    "id": "USP-07",
+    "type": "USP",
+    "name": "Getekende feitjes, verspringend",
+    "site": "Graza",
+    "url": "https://www.graza.co/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "olijfolie",
+    "images": [
+      "img/USP-07-d.jpg"
+    ],
+    "what_works": [
+      "Grote schreefkop over twee regels die naar rechts verspringt: 'Olive oil so fresh, / you can taste it.'",
+      "Feitjes staan links-rechts verspringend onder elkaar, elk met een eigen handgetekend figuurtje",
+      "Kleine monospace-teksten als bijschrift, veel witruimte",
+      "Leest als een verhaal dat je naar beneden volgt, niet als een rij kaarten"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Het stempellogo en 'Anno 2017' vragen om illustratie en vakmanschap (richting B). Verspringende feitjes met eigen tekeningen voelen ambachtelijk.",
+    "adapt": "Kop 'Friet zo vers, / dat je het proeft.' Daaronder verspringend: aardappel met gezichtje ('Elke ochtend geschild'), ketel ('Tweemaal gebakken'), kookpot ('Stoofvlees van het huis'). Lijnwerk in de stijl van het stempel.",
+    "watch_out": "Vraagt eigen illustraties; zonder goede tekeningen werkt het niet. Neemt veel hoogte in: niet meer dan 3 feitjes.",
+    "tags": [
+      "illustratie",
+      "verspringend",
+      "typografisch",
+      "witruimte",
+      "ambachtelijk"
+    ]
+  },
+  {
+    "id": "USP-08",
+    "type": "USP",
+    "name": "Vergelijkingstabel met humor",
+    "site": "Fishwife",
+    "url": "https://eatfishwife.com/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "conserven",
+    "images": [
+      "img/USP-08-d.jpg"
+    ],
+    "what_works": [
+      "Eigen product in een gekleurde, omkaderde kolom tegenover 'concurrenten' (Wine & Cheese, Candles & Socks)",
+      "Vinkjes vs. kruisjes met grappige onderschriften ('Needs wrapping')",
+      "Klein sticker-figuurtje steekt boven en onder de kolom uit",
+      "Een vertrouwde vorm (vergelijking) met een speelse invulling"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Kan erg grappig zijn ('De Ketel vs. diepvriesfriet vs. snel iets uit de microgolf'), maar tabellen zijn op mobiel lastig en het risico is dat het gaat schreeuwen.",
+    "adapt": "Kolommen: De Ketel / Diepvriesfriet / Iets uit de microgolf. Rijen: Vers geschild, Eigen stoofvlees, Krokant na 10 min, Gevaarlijk lekker. Ketel-kolom in geel met het stempel bovenaan.",
+    "watch_out": "Niet afgeven op andere zaken in Lochristi; vergelijk met 'categorieën', niet met concurrenten. Op mobiel maximaal 3 kolommen.",
+    "tags": [
+      "tabel",
+      "vergelijking",
+      "humor",
+      "sticker"
+    ]
+  },
+  {
+    "id": "USP-09",
+    "type": "USP",
+    "name": "Labels op een ingrediëntenfoto",
+    "site": "Ollie",
+    "url": "https://www.ollie.com/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "dierenvoeding",
+    "images": [
+      "img/USP-09-d.jpg"
+    ],
+    "what_works": [
+      "Grote bovenaanzicht-foto van ingrediënten rond een kom, met kleine witte labels direct op de foto",
+      "Elk label: vette naam + één regel waarom ('Peas – for fiber and playful energy')",
+      "Tabs erboven (Nutrition / Wellbeing / Flexibility) wisselen de foto en labels",
+      "De foto is het bewijs; de tekst wijst alleen aan"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Een bovenaanzicht van een frietbak/stoofpot met labels ('Belgische aardappel', 'Eigen stoofvlees', 'Huisgemaakte mayo') maakt de USP's tastbaar. Sector buiten mensenvoeding.",
+    "adapt": "Bovenaanzicht van een bak friet met stoofvlees, kroket en saus op de studiokleur geel; labels: 'Bintje uit de streek', 'Stoofvlees, 6 uur gestoofd', 'Kroket met de hand gerold'. Kop: 'Wat er in je bak zit'.",
+    "watch_out": "Labels moeten op mobiel niet over elkaar vallen: daar onder de foto als genummerde lijst tonen. Tabs zijn overbodig voor De Ketel.",
+    "tags": [
+      "foto-groot",
+      "labels",
+      "annotatie",
+      "bovenaanzicht"
+    ]
+  },
+  {
+    "id": "USP-10",
+    "type": "USP",
+    "name": "Sticker plus gigantisch getal",
+    "site": "Who Gives A Crap",
+    "url": "https://www.whogivesacrap.org/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "huishoudproducten",
+    "images": [
+      "img/USP-10-d.jpg"
+    ],
+    "what_works": [
+      "Een ronde, gekartelde sticker ('50% profits donated') kantelt over de rand van het vorige vlak",
+      "Het getal staat in een schuin, afgerond label in contrastkleur: '€12,859,083'",
+      "Eronder één regel in dezelfde vette letter: 'donated to date'",
+      "Een golvende rand scheidt de secties; zachte, vrolijke kleuren"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Een stempel/sticker + één groot getal past perfect bij het ronde logo: 'Anno 2017' of 'X frietjes per week' als claim.",
+    "adapt": "Het Ketel-stempel als kantelende sticker bovenaan; daaronder een zwart label met '± 1.200' en 'zakken friet per week' (echt cijfer nodig) of 'Sinds 2017 / gevaarlijk lekker'.",
+    "watch_out": "Alleen met een echt, controleerbaar getal. De pastelkleuren niet overnemen; Ketel-geel/groen/zwart gebruiken.",
+    "tags": [
+      "sticker",
+      "stempel",
+      "cijfer",
+      "label",
+      "schuin"
+    ]
+  },
+  {
+    "id": "USP-11",
+    "type": "USP",
+    "name": "Bewijslijst naast groot beeld",
+    "site": "Loop Earplugs",
+    "url": "https://www.loopearplugs.com/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "consumentenelektronica",
+    "images": [
+      "img/USP-11-d.jpg"
+    ],
+    "what_works": [
+      "Smalle condensed kop in kapitalen ('A DECADE OF SCIENTIFIC RESEARCH') links, grote portretfoto rechts",
+      "Een 'exploded view' van het product als visueel bewijs",
+      "Vier cijferclaims als vinkjeslijst met een regel uitleg",
+      "Eén knop onder de lijst; links tekst, rechts beeld, maar met spanning door het opengewerkte product"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Het exploded-idee is leuk voor een burger (lagen uit elkaar), en de lijst met cijfers werkt; de tech-sfeer moet wel warmer.",
+    "adapt": "Kop 'ZEVEN JAAR FRITUREN' (anno 2017). Links een burger in lagen uit elkaar (studiofoto op groen), met vinkjes: 'Brioche van de bakker', 'Irish beef', 'Eigen saus', 'Vers gesneden groenten'. Rechts een warme foto aan de toonbank.",
+    "watch_out": "Vinkjeslijsten worden snel generiek; houd het bij 3–4 punten met echte cijfers. Een exploded burger vraagt een aparte fotoshoot.",
+    "tags": [
+      "split",
+      "exploded",
+      "lijst",
+      "foto-groot",
+      "condensed"
+    ]
+  },
+  {
+    "id": "USP-12",
+    "type": "USP",
+    "name": "Reuzetekst achter foto",
+    "site": "Burrito Madre",
+    "url": "https://burritomadre.rs/en/",
+    "platform": "Awwwards HM 2026-07-09",
+    "award_url": "https://www.awwwards.com/sites/burrito-madre",
+    "concept": false,
+    "industry": "fast casual",
+    "images": [
+      "img/USP-12-d.jpg"
+    ],
+    "what_works": [
+      "'ROLL WITH THE REAL' in reuzekapitalen loopt achter en over een grote foto heen",
+      "Een tweede, kleinere foto overlapt de eerste en de tekst: collage-gevoel",
+      "Korte belofte eronder ('One bite and you know: the same authentic flavor, every time')",
+      "Eén kleur (oranje) voor tekst, foto's warm gegradeerd"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Groot statement + foto is ideaal voor 'GEVAARLIJK LEKKER' met de burgerreeks. Sterk op mobiel als de tekst over de volle breedte loopt.",
+    "adapt": "'GEVAARLIJK LEKKER' in zwart/geel, deels achter een foto van iemand die in een Irish burger bijt; kleinere foto van de frietbak overlapt; zin: 'Eén hap en je weet het: elke dag vers, elke keer even goed.'",
+    "watch_out": "Tekst achter foto mag de leesbaarheid niet breken; zorg dat het eerste woord volledig zichtbaar blijft. Geen stockachtige modelfoto's.",
+    "tags": [
+      "typografisch",
+      "overlap",
+      "foto-groot",
+      "statement",
+      "collage"
+    ]
+  }
+]

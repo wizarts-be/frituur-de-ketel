@@ -1,0 +1,270 @@
+[
+  {
+    "id": "FAQ-01",
+    "type": "FAQ",
+    "name": "Gegroepeerde FAQ met 'Skip to'",
+    "site": "Dishoom Shoreditch",
+    "url": "https://www.dishoom.com/shoreditch/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "restaurant",
+    "images": [
+      "img/FAQ-01-d.jpg"
+    ],
+    "what_works": [
+      "Vragen in groepen (Reservations, Menu, Location & Arrival) met een kleine 'Skip to'-index links",
+      "Groepen gescheiden door een rij stippen in plaats van lijnen of kaders: warm en eigen",
+      "Ronde gele plus/min-knopjes; vragen in kleine kapitalen, antwoord in gewone tekst met links",
+      "Antwoorden zijn concreet en lokaal ('walk right in', wachttijd 30 min tot 1 uur)"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "De vragen van een Ketel-bezoeker zijn praktisch en lokaal (wachttijd, vegetarisch, parkeren, betalen). Groeperen per onderwerp houdt het kort.",
+    "adapt": "Groepen 'Bestellen & afhalen', 'Menu & allergenen', 'Ter plaatse' met vragen als 'Kan ik bestellen voor een vast uur?', 'Is er vegetarisch stoofvlees?', 'Waar parkeer ik?'. Stippenrij in zwart, plusjes in Ketel-geel.",
+    "watch_out": "Kapitalen met grote letterafstand zijn moeilijk te lezen in lange vragen; gebruik ze enkel voor groepstitels.",
+    "tags": [
+      "accordeon",
+      "gegroepeerd",
+      "index",
+      "lokaal",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "FAQ-02",
+    "type": "FAQ",
+    "name": "FAQ in patroonlijst",
+    "site": "Banh Mi World",
+    "url": "https://banhmiworld.ca/",
+    "platform": "Awwwards Honorable Mention 2026-05-12",
+    "award_url": "https://www.awwwards.com/sites/banh-mi-world",
+    "concept": false,
+    "industry": "streetfood",
+    "images": [
+      "img/FAQ-02-d.jpg",
+      "img/FAQ-02-m.jpg"
+    ],
+    "what_works": [
+      "De hele FAQ zit in een kader met een oranje tegelpatroon, als een ingelijst bord",
+      "Grote serif-titel 'FAQS' en eenvoudige rijen met oranje plusjes",
+      "Vragen zijn geschreven voor lokale zoekopdrachten ('Do you deliver to Oshawa?', 'What are Banh Mi World's hours?')",
+      "Op gsm blijft het patroon als rand rondom: herkenbaar en compact"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "De patroonrand geeft karakter aan het saaiste blok van de site. Lokale vragen helpen ook voor zoekmachines ('frituur Lochristi').",
+    "adapt": "Kader met een patroon van kleine stempels of frietjes in zwart-wit, titel 'VRAGEN?' en vragen als 'Waar vind ik een goede frituur in Lochristi?', 'Wat zijn de openingsuren?', 'Kan ik online bestellen en afhalen?'.",
+    "watch_out": "Het patroon mag de leesbaarheid niet raken; hou de binnenkant effen. Te veel SEO-vragen lezen gekunsteld.",
+    "tags": [
+      "accordeon",
+      "patroon",
+      "kader",
+      "seo-lokaal",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "FAQ-03",
+    "type": "FAQ",
+    "name": "FAQ als redactionele kaart",
+    "site": "Fly By Jing",
+    "url": "https://flybyjing.com/pages/faq",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "sauzen (merk)",
+    "images": [
+      "img/FAQ-03-d.jpg"
+    ],
+    "what_works": [
+      "Alles in één donkerrode kaart op een rode achtergrond, zonder accordeon: gewoon lezen",
+      "Kopjes in smalle vette kapitalen met '+'-teken ertussen ('GIFT WRAPPING + CUSTOM NOTES'), antwoorden in een grote serif",
+      "Voelt als een bladzijde uit een magazine in plaats van een helpdesk"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Voor een korte FAQ (5 à 6 vragen) is uitgeschreven tekst vriendelijker dan uitklappers. Past bij een warme toon.",
+    "adapt": "Zwarte kaart op geel met kopjes 'BESTELLEN + AFHALEN', 'ALLERGIEËN', 'BETALEN' en korte antwoorden in een leesbare serif.",
+    "watch_out": "Wordt lang als er veel vragen zijn; dan toch uitklappers. Tekst in serif op rood heeft weinig contrast, controleer dat.",
+    "tags": [
+      "redactioneel",
+      "kaart",
+      "geen-accordeon",
+      "typografisch"
+    ]
+  },
+  {
+    "id": "FAQ-04",
+    "type": "FAQ",
+    "name": "Korte FAQ op het menu",
+    "site": "Pizza Pilgrims",
+    "url": "https://www.pizzapilgrims.co.uk/menu/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "pizzeria",
+    "images": [
+      "img/FAQ-04-d.jpg"
+    ],
+    "what_works": [
+      "Vier vragen in kapitalen onder 'SOME FAQS...' op donkergroen, met lichtgroene plusjes",
+      "Staat onderaan de menupagina, waar de vragen opkomen (kaas weglaten, halal, glutenvrij)",
+      "Smalle kolom en ruime regelafstand: snel te scannen"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Klein en op de juiste plek: allergie- en dieetvragen beantwoord waar mensen de kaart lezen. Makkelijk te bouwen.",
+    "adapt": "Onder de menukaart 'NOG VRAGEN?' met 4 vragen: 'In welk vet bakken jullie?', 'Is er een vegetarische kroket?', 'Kan ik saus apart vragen?', 'Hoe zit het met allergenen?'.",
+    "watch_out": "Display-letter in kapitalen voor de vragen is lastig bij lange vragen; hou ze kort.",
+    "tags": [
+      "accordeon",
+      "menu",
+      "kort",
+      "signaalkleur",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "FAQ-05",
+    "type": "FAQ",
+    "name": "Minimale lijst met pijltjes",
+    "site": "The One. Burger Bcn",
+    "url": "https://www.theoneburgerbcn.com/",
+    "platform": "Awwwards Honorable Mention 2024-03-04",
+    "award_url": "https://www.awwwards.com/sites/the-one-burger-bcn",
+    "concept": false,
+    "industry": "burgerzaak",
+    "images": [
+      "img/FAQ-05-d.jpg"
+    ],
+    "what_works": [
+      "Eén kop '¿Alguna duda? Revisa nuestras FAQ's' en klein vet, daaronder volle-breedte rijen met dunne zwarte lijnen",
+      "Pijltje rechts in plaats van plus: sober en technisch",
+      "Vragen klinken als de klant ('Pero mira, ¿qué pasa si aún así no quiero las patatas?')"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Heel licht en snel. De spreektaal in de vragen is het sterkste deel.",
+    "adapt": "'Nog twijfels?' met vragen in spreektaal: 'Mag ik mijn friet zonder zout?', 'Kan ik bellen in plaats van online bestellen?'.",
+    "watch_out": "Zonder eigen typografie oogt het generiek. Volle breedte maakt lange regels op desktop: beperk de breedte.",
+    "tags": [
+      "accordeon",
+      "minimaal",
+      "spreektaal",
+      "lijnen"
+    ]
+  },
+  {
+    "id": "FAQ-06",
+    "type": "FAQ",
+    "name": "Categorieën met productbeeld",
+    "site": "OLIPOP",
+    "url": "https://drinkolipop.com/pages/faq",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "frisdrank (merk)",
+    "images": [
+      "img/FAQ-06-d.jpg"
+    ],
+    "what_works": [
+      "Kop met 'FAQ', korte intro en contactknop naast een kleurrijke productfoto met een golvende onderrand",
+      "Rij categorie-ankers (General, Storage, Shipping...) die naar groepen springen",
+      "Vragen in zachte afgeronde kaartjes op crème, groepstitels in vette serif"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Vrolijk en duidelijk. De ankerrij helpt bij veel vragen, maar De Ketel heeft er weinig.",
+    "adapt": "Kop met de gele burgerfoto, 'Vragen?' en 'Bel ons'; twee of drie groepen (Bestellen, Eten, Zaak).",
+    "watch_out": "Ankerrij is een pill-rij (te vermijden in de brief); bij weinig vragen weglaten. Golvende rand niet nodig.",
+    "tags": [
+      "accordeon",
+      "categorieën",
+      "productfoto",
+      "zacht"
+    ]
+  },
+  {
+    "id": "FAQ-07",
+    "type": "FAQ",
+    "name": "Split: stelling links, vragen rechts",
+    "site": "Huel",
+    "url": "https://huel.com/products/huel-black-edition",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "voeding (merk)",
+    "images": [
+      "img/FAQ-07-d.jpg"
+    ],
+    "what_works": [
+      "Links een grote zin 'Notre domaine d'expertise : la nutrition. Posez-nous vos questions.' met kleine portretjes van de experts",
+      "Rechts een lange lijst vragen met dunne lijnen en chevrons; eerste vraag open",
+      "Klassiek tweekolomsritme: titel blijft staan terwijl je door de vragen gaat"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Het idee 'mensen achter de antwoorden' werkt lokaal: de uitbaters die antwoorden.",
+    "adapt": "Links 'Vraag het aan de frituristen.' met foto's van het team in kleine cirkels, rechts 6 vragen.",
+    "watch_out": "Twaalf vragen is te veel; hou het kort. Zonder kleur is het een standaard SaaS-blok.",
+    "tags": [
+      "split",
+      "accordeon",
+      "team",
+      "sticky-titel"
+    ]
+  },
+  {
+    "id": "FAQ-08",
+    "type": "FAQ",
+    "name": "Praktische vragen met zijindex",
+    "site": "Design Museum Gent",
+    "url": "https://www.designmuseumgent.be/en/visit",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "museum",
+    "images": [
+      "img/FAQ-08-d.jpg"
+    ],
+    "what_works": [
+      "Drie hoofdvragen ('When is the museum open?', 'How much does a ticket cost?', 'How do I get to the museum?') als tussentitels, met subvragen als uitklappers",
+      "Links een kleine index met pijltjes die naar elke groep springt",
+      "Strak zwart-wit met een vette grotesk: het praktische is de vormgeving"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Niet-food, Gents. De drie hoofdvragen zijn exact die van De Ketel (open? wat kost het? hoe geraak ik er?).",
+    "adapt": "'Wanneer zijn we open?' (Openingsuren, Uitzonderlijk gesloten), 'Wat kost het?' (Prijslijst, Betalen), 'Hoe geraak ik er?' (Adres, Parkeren, Fiets).",
+    "watch_out": "Koel en sober; met de Ketel-stempel en één kleur erbij. Uitklappers verbergen de uren: zet de uren van vandaag ook zichtbaar.",
+    "tags": [
+      "accordeon",
+      "index",
+      "praktisch",
+      "zwart-wit",
+      "niet-food"
+    ]
+  },
+  {
+    "id": "FAQ-09",
+    "type": "FAQ",
+    "name": "Donkere FAQ met grote plusjes",
+    "site": "Cuberto",
+    "url": "https://cuberto.com/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "digitaal bureau",
+    "images": [
+      "img/FAQ-09-d.jpg"
+    ],
+    "what_works": [
+      "Zwart blok met grote witte titel 'FAQ' links boven en een smalle kolom vragen",
+      "Rijen met veel hoogte en een dunne grijze lijn, plus-icoon rechts",
+      "Contrast met de lichte pagina erboven maakt van de FAQ een eigen hoofdstuk"
+    ],
+    "fit_ketel": 2,
+    "fit_why": "Niet-food. Strak maar generiek; nuttig als voorbeeld van ritme en ruimte, niet van karakter.",
+    "adapt": "Zwart blok 'VRAGEN' onderaan de homepage met 4 vragen, plusjes in geel.",
+    "watch_out": "Zonder eigen element (stempel, patroon) is dit het standaard-accordeon dat de brief wil vermijden.",
+    "tags": [
+      "accordeon",
+      "donker",
+      "minimaal",
+      "niet-food"
+    ]
+  }
+]

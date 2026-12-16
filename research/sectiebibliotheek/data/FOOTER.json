@@ -1,0 +1,322 @@
+[
+  {
+    "id": "FOOTER-01",
+    "type": "FOOTER",
+    "name": "Reuzenwoordmerk + uren-kaarten",
+    "site": "Sunbeam Bagels & Coffee",
+    "url": "https://sunbeambagels.com/",
+    "platform": "Awwwards Honorable Mention 2026-07-23",
+    "award_url": "https://www.awwwards.com/sites/sunbeam-bagels-coffee",
+    "concept": false,
+    "industry": "bagelzaak / koffiebar",
+    "images": [
+      "img/FOOTER-01-d.jpg"
+    ],
+    "what_works": [
+      "Het woordmerk \"Sunbeam\" loopt over de volle breedte, groter dan alles op de pagina.",
+      "Twee kaarten met stippellijn-rand: \"DIRECTIONS\" (adres + telefoon) en \"HOURS\" (uren + socials). Precies de twee dingen die een buurtbezoeker zoekt.",
+      "Een gestapelde bagel als uitgesneden foto breekt het vlak, en een ronde sticker \"Click to drop bagels\" geeft speelsheid.",
+      "Warm oranje verloop: de footer voelt als een eindbeeld, niet als een restruimte."
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Adres, telefoon en uren in twee duidelijke \"etiketten\" plus een uitgesneden productfoto: dat is precies wat De Ketel nodig heeft, met de studio-burgerfoto's op geel.",
+    "adapt": "Geel vlak, \"DE KETEL\" reuzegroot bovenaan, een uitgesneden burger uit de fotoreeks linksonder, rechts twee stippellijn-kaarten \"ROUTE\" (adres Lochristi, tel-link, Maps-link) en \"UREN\" (per dag + vandaag gemarkeerd). Het stempel als ronde sticker.",
+    "watch_out": "Kleine monospace-tekst op oranje is moeilijk leesbaar: gebruik groter corps en meer contrast. Op gsm toont Sunbeam vooral beeld; de kaarten moeten daar hoog in de footer staan.",
+    "tags": [
+      "topkeuze",
+      "reuzenwoordmerk",
+      "uren",
+      "adres",
+      "uitgesneden-foto",
+      "sticker"
+    ]
+  },
+  {
+    "id": "FOOTER-02",
+    "type": "FOOTER",
+    "name": "Illustratie + vestigingsblokken",
+    "site": "Tacos Aquí",
+    "url": "https://tacosaquibali.com/",
+    "platform": "Awwwards Nominee 2026-12-06",
+    "award_url": "https://www.awwwards.com/sites/tacos-aqui",
+    "concept": false,
+    "industry": "taqueria",
+    "images": [
+      "img/FOOTER-02-d.jpg",
+      "img/FOOTER-02-m.jpg"
+    ],
+    "what_works": [
+      "Eén lijnillustratie (vrouw met sombrero, vogels, bloemen) vult de linkerkant in rood op roze: de footer heeft een eigen beeld.",
+      "Per vestiging een blok met naam in blackletter, telefoon, uren en adres als link.",
+      "Boven de footer een ticker met de uren per vestiging; daaronder twee omrande knoppen \"Book your table\" en \"Book your fiesta\".",
+      "\"Order Online\" rechts met het logo van de bezorgdienst: het externe kanaal is benoemd."
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Monochroom (één kleur op een lichte grond) is de taal van het zwart-witte stempel. Uren, telefoon en adres staan er volledig, en bestellen via een extern kanaal is er al uitgewerkt.",
+    "adapt": "Zwart op crème: een lijntekening van de ketel/frietkraam links, rechts \"De Ketel · Lochristi\" in een karaktervolle letter met tel-link, uren en adres; rechtsonder \"Bestel online\" met het Unipage-label. Erboven een ticker \"VANDAAG OPEN 17:00 – 22:00\".",
+    "watch_out": "De illustratie moet echt gemaakt worden (geen stock). Blackletter is een stijlkeuze van Tacos Aquí; voor De Ketel past de letter van het stempel beter.",
+    "tags": [
+      "topkeuze",
+      "illustratie",
+      "monochroom",
+      "uren",
+      "adres",
+      "ticker"
+    ]
+  },
+  {
+    "id": "FOOTER-03",
+    "type": "FOOTER",
+    "name": "Polaroid + typemachine-contact",
+    "site": "Pizza Amici",
+    "url": "https://www.pizza-amici.nl/",
+    "platform": "Awwwards Honorable Mention 2026-07-05",
+    "award_url": "https://www.awwwards.com/sites/pizza-amici",
+    "concept": false,
+    "industry": "pizzafoodtruck",
+    "images": [
+      "img/FOOTER-03-d.jpg",
+      "img/FOOTER-03-m.jpg"
+    ],
+    "what_works": [
+      "Donkerblauw vlak met een rand van witte streepjes (als een luifel) als overgang.",
+      "Rechts een schuin geplakte polaroid van een tafel vol pizza: persoonlijk en echt.",
+      "Kolommen met condensed serif-koppen en typemachineletter, inclusief volledig adres, telefoon en e-mail onder \"Contact\".",
+      "Groot schuin logo links; op gsm netjes in twee kolommen met het contactblok volledig zichtbaar."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "De polaroid en de luifelrand geven een lokale, menselijke toon (richting C). Contactgegevens staan volledig en leesbaar.",
+    "adapt": "Zwart vlak met een witte zigzag- of frietzakrand bovenaan, het stempel links, kolommen \"Kaart\", \"Bestel\", \"Contact\" (adres, tel-link) en \"Uren\", en rechts een polaroid van het team achter de toog.",
+    "watch_out": "Geen openingsuren bij Amici (foodtruck); bij De Ketel moeten die erbij, wat een vijfde kolom kan vragen.",
+    "tags": [
+      "polaroid",
+      "luifel",
+      "contact",
+      "kolommen",
+      "lokaal"
+    ]
+  },
+  {
+    "id": "FOOTER-04",
+    "type": "FOOTER",
+    "name": "Tweekleurig reuzenlogo",
+    "site": "Burrito Madre",
+    "url": "https://burritomadre.rs/en/",
+    "platform": "Awwwards Honorable Mention 2026-07-09",
+    "award_url": "https://www.awwwards.com/sites/burrito-madre",
+    "concept": false,
+    "industry": "fast casual",
+    "images": [
+      "img/FOOTER-04-d.jpg",
+      "img/FOOTER-04-m.jpg"
+    ],
+    "what_works": [
+      "Donkergroene kaart met afgeronde bovenhoeken schuift over de vorige sectie.",
+      "\"BURRITO MADRE\" in twee kleuren en twee letters (oranje condensed + rood rond) vult de onderkant van rand tot rand.",
+      "Links compact in twee kolommen, met \"LOCATIONS\" als pil-knop uitgelicht.",
+      "Op gsm loopt het woordmerk over de rand: het voelt groot en zelfverzekerd."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "\"DE KETEL\" over de volle breedte in twee tinten werkt even goed; donkergroen past bij de groene burgerfoto's.",
+    "adapt": "Donkergroene kaart, bovenaan kolommen \"Kaart · Bestel · Uren · Route\" met \"Bestel online\" als gele pil, onderaan \"DE KETEL\" in geel + \"GEVAARLIJK LEKKER\" in wit over de volle breedte.",
+    "watch_out": "Geen adres, telefoon of uren in de footer: bij De Ketel moeten die er wel in, anders is het enkel decor.",
+    "tags": [
+      "reuzenwoordmerk",
+      "kaart",
+      "tweekleurig",
+      "afgerond",
+      "pil"
+    ]
+  },
+  {
+    "id": "FOOTER-05",
+    "type": "FOOTER",
+    "name": "\"Thanks for eating with us\"",
+    "site": "Stack Shack",
+    "url": "https://stackshack.co.uk/",
+    "platform": "Awwwards Honorable Mention 2023-08-14",
+    "award_url": "https://www.awwwards.com/sites/stack-shack",
+    "concept": false,
+    "industry": "burgerzaak",
+    "images": [
+      "img/FOOTER-05-d.jpg",
+      "img/FOOTER-05-m.jpg"
+    ],
+    "what_works": [
+      "Een zware afsluiter \"THANKS FOR EATING WITH US\" in condensed kapitalen: de footer bedankt in plaats van op te sommen.",
+      "Gele kaart met inschrijfformulier en illustraties (sausfles, hotdog-sticker) ervoor.",
+      "Compacte donkere balk met contact (e-mail) en socials in geel.",
+      "Op gsm alles gecentreerd onder elkaar, zonder verlies."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "De toon past bij \"Gevaarlijk lekker\": een afsluitende zin met karakter in plaats van een sitemap.",
+    "adapt": "Zwarte balk: links \"BEDANKT EN SMAKELIJK\" of \"TOT STRAKS AAN DE TOOG\", midden adres + tel-link + uren, rechts socials. Het formulier vervalt (geen nieuwsbrief nodig) of wordt een geel kaartje \"Volg ons op Instagram\".",
+    "watch_out": "Het inschrijfformulier met verjaardag is overbodig voor De Ketel. Uren en adres ontbreken bij Stack Shack.",
+    "tags": [
+      "afsluiter",
+      "typografisch",
+      "donker",
+      "tone-of-voice",
+      "sticker"
+    ]
+  },
+  {
+    "id": "FOOTER-06",
+    "type": "FOOTER",
+    "name": "Adres en telefoon als kop",
+    "site": "The One. Burger Bcn",
+    "url": "https://www.theoneburgerbcn.com/",
+    "platform": "Awwwards Honorable Mention 2024-03-04",
+    "award_url": "https://www.awwwards.com/sites/the-one-burger-bcn",
+    "concept": false,
+    "industry": "burgerzaak",
+    "images": [
+      "img/FOOTER-06-d.jpg",
+      "img/FOOTER-06-m.jpg"
+    ],
+    "what_works": [
+      "Het hele scherm is rood, met bovenaan in groot corps drie regels: adres, telefoonnummer en Instagram-handle.",
+      "Geen kolommen, geen iconen: de contactgegevens zijn de typografie.",
+      "Rechtsonder het logo \"THE ONE.\" groot in wit; links onderaan kleine juridische links.",
+      "Op gsm identiek, met de links rechts uitgelijnd voor de duim."
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Voor een zaak met één adres is dit de eerlijkste footer: adres, nummer, Instagram. Leest in één oogopslag en is meteen tikbaar.",
+    "adapt": "Geel vlak: \"Dorp-West 00, Lochristi. / 09 000 00 00 / @deketel\" in grote zwarte letters (elke regel een link: Maps, tel:, Instagram), daaronder de uren in dezelfde stijl; rechtsonder het stempel groot.",
+    "watch_out": "Veel lege ruimte op desktop (960 px hoog): maak hem lager of vul met de uren. Het grote nummer moet een echte tel:-link zijn.",
+    "tags": [
+      "topkeuze",
+      "typografisch",
+      "contact-als-kop",
+      "vol-kleurvlak",
+      "minimaal"
+    ]
+  },
+  {
+    "id": "FOOTER-07",
+    "type": "FOOTER",
+    "name": "Urentabel met lijnen",
+    "site": "Barbershop Schorem",
+    "url": "https://www.schorembarbier.nl/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "barbershop",
+    "images": [
+      "img/FOOTER-07-d.jpg",
+      "img/FOOTER-07-m.jpg"
+    ],
+    "what_works": [
+      "Een echte urentabel: zeven rijen met dag en tijd, gescheiden door dunne lijnen, \"Closed\" duidelijk leesbaar.",
+      "Ernaast adres, telefoon, e-mail en socials in kleine kapitalen.",
+      "Erboven \"Friends of Schorem\" met partnerlogo's in grijs als overgang.",
+      "Op gsm wordt de tabel volle breedte en blijft hij leesbaar."
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Buiten food. De tabel zelf is het meest functionele urenpatroon in deze reeks; de stijl is wel braaf.",
+    "adapt": "Neem de tabel over, maar in De Ketel-stijl: vette dagnamen, de huidige dag in geel gemarkeerd, gesloten dagen doorgestreept of met \"Rustdag\". Adres + tel-link ernaast.",
+    "watch_out": "Visueel generiek (donkergrijs, kleine letters); enkel de urentabel is de moeite. Een reCAPTCHA-badge zit over de footer.",
+    "tags": [
+      "uren",
+      "tabel",
+      "buiten-food",
+      "functioneel",
+      "adres"
+    ]
+  },
+  {
+    "id": "FOOTER-08",
+    "type": "FOOTER",
+    "name": "Adres in glyphs",
+    "site": "Locomotive",
+    "url": "https://locomotive.ca/en",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "digitaal designbureau",
+    "images": [
+      "img/FOOTER-08-d.jpg",
+      "img/FOOTER-08-m.jpg"
+    ],
+    "what_works": [
+      "Het adres, de coördinaten, het telefoonnummer en het e-mailadres zijn één groot typografisch beeld, met iconen en pijltjes in de tekstregel.",
+      "Het telefoonnummer staat in kadertjes als een gestempeld label.",
+      "Erboven een strak raster van linkkolommen met dunne lijnen.",
+      "Op gsm schuift het adresblok netjes in een smalle kolom."
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Buiten food. Het idee om het adres zelf het beeld te maken past bij de stempelsfeer: een kadertje rond het nummer, een ketel-icoon in de straatnaam.",
+    "adapt": "\"Dorp-West 00 ⟶ Lochristi ◯ 9080 · Bel [09] [000 00 00] · Anno 2017\" in groot corps, met kleine stempel-icoontjes en het telefoonnummer in kadertjes. Daaronder de uren in dezelfde lijnstijl.",
+    "watch_out": "Heel verfijnd en conceptueel; zonder goede typografie wordt het rommelig. Toegankelijkheid: het adres moet ook als gewone tekst bruikbaar en klikbaar zijn.",
+    "tags": [
+      "typografisch",
+      "adres",
+      "glyphs",
+      "buiten-food",
+      "raster"
+    ]
+  },
+  {
+    "id": "FOOTER-09",
+    "type": "FOOTER",
+    "name": "\"Say hi!\"-wolk",
+    "site": "Omsom",
+    "url": "https://omsom.com/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "Aziatische sauzen (merk)",
+    "images": [
+      "img/FOOTER-09-d.jpg"
+    ],
+    "what_works": [
+      "Volle footer met een golvend oranje-paars patroon en een gele wolk \"SAY HI!\" met handle en e-mail.",
+      "Het product (een pak noedels) staat schuin uitgesneden ernaast.",
+      "Erboven een groene strook met een persoonlijke bedankzin.",
+      "Contact wordt een uitnodiging, niet een lijst."
+    ],
+    "fit_ketel": 3,
+    "fit_why": "De energie en de \"Zeg hallo\"-wolk passen bij \"Gevaarlijk lekker\", maar het patroon is erg luid naast een zwart-wit stempel.",
+    "adapt": "Gele vorm (frietzak of stempel) met \"ZEG HALLO!\" + tel-link en Instagram, ernaast een uitgesneden burger van de fotoreeks op groen.",
+    "watch_out": "Geen adres of uren: alleen bruikbaar als bovenste laag van de footer, met de praktische info eronder. Het golfpatroon niet overnemen.",
+    "tags": [
+      "speels",
+      "patroon",
+      "contact-als-uitnodiging",
+      "uitgesneden-foto",
+      "luid"
+    ]
+  },
+  {
+    "id": "FOOTER-10",
+    "type": "FOOTER",
+    "name": "Browser-raster",
+    "site": "Oatly",
+    "url": "https://www.oatly.com/",
+    "platform": "Live site (eigen selectie, geen erkenning gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "havermelk (merk)",
+    "images": [
+      "img/FOOTER-10-d.jpg",
+      "img/FOOTER-10-m.jpg"
+    ],
+    "what_works": [
+      "De footer is een tabel met dunne zwarte lijnen: elke link is een cel (FAQ, Careers, Contact, Legal ...).",
+      "Een pijl-omhoog-cel linksboven als \"terug naar boven\".",
+      "Socials als kleine vierkante cellen onderaan, gecentreerd.",
+      "Past in het hele concept van de site als een oude browser of formulier."
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Het raster lijkt op een menubord of een bonnetje, wat bij een frituur kan werken. Voor De Ketel is het eerder een stijlidee dan een kant-en-klare footer.",
+    "adapt": "Zwarte lijnen op crème als een kassabon: cellen \"KAART\", \"BESTEL ONLINE\" (geel), \"BEL 09 ...\", \"ROUTE\", \"UREN\", met de uren van vandaag in een brede cel.",
+    "watch_out": "Zonder het browserconcept van de rest van de site voelt het los. Klein corps; geen adres of uren aanwezig bij Oatly.",
+    "tags": [
+      "raster",
+      "tabel",
+      "lijnen",
+      "bonnetje",
+      "typografisch"
+    ]
+  }
+]

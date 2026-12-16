@@ -1,0 +1,303 @@
+[
+  {
+    "id": "ALLERGEN-01",
+    "type": "ALLERGEN",
+    "name": "'Contains'-regel per gerecht",
+    "site": "sweetgreen",
+    "url": "https://www.sweetgreen.com/menu",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "fast casual",
+    "images": [
+      "img/ALLERGEN-01-d.jpg",
+      "img/ALLERGEN-01-m.jpg"
+    ],
+    "what_works": [
+      "Onder elke beschrijving één rustige regel 'Contains milk, eggs, wheat, soybeans, meat': de allergenen staan bij het gerecht, niet op een aparte pagina",
+      "Daaronder voedingswaarden als een mini-tabel (960 CALORIES · 40G PROTEIN · ...): cijfer groot, label klein in kapitalen",
+      "Ruime witruimte en één schreefloze letter: veel info zonder drukte",
+      "Op gsm stapelt alles in één kolom en blijft de 'Contains'-regel direct onder de tekst"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Voor De Ketel is dit de meest bruikbare vorm: per item op de menukaart een korte regel 'Bevat: gluten, ei, mosterd', zonder iconenbrij.",
+    "adapt": "Op de menupagina onder 'Stoofvlees met friet' een regel 'Bevat: gluten, selder, mosterd' in kleine kapitalen, en bij sauzen hetzelfde. Voedingswaarden weglaten (frituur), wel eventueel 'veggie' als tag.",
+    "watch_out": "De informatie moet kloppen en bijgehouden worden; zet bovenaan de menupagina wel de wettelijke zin 'Vraag naar onze allergenenlijst, sporen niet uit te sluiten'.",
+    "tags": [
+      "per-gerecht",
+      "allergenen",
+      "menu",
+      "typografisch",
+      "rustig",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "ALLERGEN-02",
+    "type": "ALLERGEN",
+    "name": "Sauskiezer met allergeen-iconen",
+    "site": "Paul van den Dool (Dribbble)",
+    "url": "https://dribbble.com/shots/2919120-Allergen-Information",
+    "platform": "Dribbble shot",
+    "award_url": null,
+    "concept": true,
+    "industry": "frituur / sauzen (concept)",
+    "images": [
+      "img/ALLERGEN-02-d.jpg"
+    ],
+    "what_works": [
+      "Je kiest een saus (Truffel, Basilicum, Bearnaise, Klassiek Belgisch, Peper, Pinda) en de 14 allergeen-iconen lichten op of vallen weg in grijs",
+      "Iconen in één lijnstijl met Nederlandse labels (Melk, Ei, Noten, Pinda, Tarwe, Vis, Schaaldieren, Mosterd, ...)",
+      "Alle 14 wettelijke allergenen altijd zichtbaar: je ziet ook wat er níet in zit"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Letterlijk het probleem van een Belgische frituur: welke saus kan ik eten? Al in het Nederlands en met Belgische sauzen.",
+    "adapt": "Blok 'ONZE SAUZEN' met knoppen per saus (Mayo, Andalouse, Samurai, Stoofvleessaus, Tartaar, ...) en de 14 iconen in de zwart-witte stempelstijl; geselecteerde allergenen in zwart, de rest grijs.",
+    "watch_out": "Concept. Labelknoppen zijn een rij 'pills': hou ze als echte tabs met duidelijke actieve staat. Op gsm het raster naar 4 kolommen; zonder JavaScript moet er een gewone tabel zijn.",
+    "tags": [
+      "interactief",
+      "iconen",
+      "sauzen",
+      "nederlands",
+      "concept",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "ALLERGEN-03",
+    "type": "ALLERGEN",
+    "name": "Allergenen als gelijkwaardige tegel",
+    "site": "BAVET",
+    "url": "https://bavet.eu/menu/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "spaghettizaak",
+    "images": [
+      "img/ALLERGEN-03-d.jpg",
+      "img/ALLERGEN-03-m.jpg"
+    ],
+    "what_works": [
+      "Twee even grote tegels naast elkaar: 'SEE OUR FULL MENU?' (rood) en 'DO YOU HAVE ALLERGIES?' (wit), elk met een downloadknop",
+      "Een handgetekende illustratie (paard, hand met spaghetti) maakt het droge onderwerp speels",
+      "Op gsm stapelen de tegels, allergenen blijft even groot als het menu"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Belgische zaak, zelfde wettelijk kader. Allergenen krijgen een volwaardige plek naast het menu zonder de pagina te verzwaren.",
+    "adapt": "Tegel 'DE VOLLEDIGE KAART?' (geel, met frietzak-illustratie) naast 'ALLERGIE OF DIEET?' (wit, met stempel), elk met knop 'Download PDF' of 'Bekijk de lijst'.",
+    "watch_out": "Een PDF is niet ideaal op gsm en niet doorzoekbaar; liever een HTML-tabel achter de knop en de PDF als extra.",
+    "tags": [
+      "tegels",
+      "download",
+      "illustratie",
+      "menu",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "ALLERGEN-04",
+    "type": "ALLERGEN",
+    "name": "Kleurvlak-legende met symbolen",
+    "site": "LEON",
+    "url": "https://leon.co/allergens",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "fast food (gezond)",
+    "images": [
+      "img/ALLERGEN-04-d.jpg"
+    ],
+    "what_works": [
+      "Een 'NUTRITIONAL KEY' als affiche: zes kleurvlakken (V, VE, GF, ...) met grote ronde symbolen en het label eronder",
+      "Korte tekst erboven legt elk symbool in één zin uit",
+      "QR-code 'Scan here' koppelt het affiche in de zaak aan de site"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Een legende die je ook in de zaak kan ophangen. Met de groene en gele studiokleuren van De Ketel wordt dit herkenbaar.",
+    "adapt": "Legende met 3 à 4 symbolen in stempelstijl: 'V' (vegetarisch), 'GV' (glutenvrij mogelijk), 'Huisgemaakt'. Zelfde symbool klein naast elk gerecht op de kaart.",
+    "watch_out": "Het affiche is één afbeelding: tekst wordt bij Leon zelfs afgesneden en is niet toegankelijk. Bouw het in HTML. Niet te veel symbolen bedenken.",
+    "tags": [
+      "legende",
+      "symbolen",
+      "kleurvlakken",
+      "affiche"
+    ]
+  },
+  {
+    "id": "ALLERGEN-05",
+    "type": "ALLERGEN",
+    "name": "Technische fiche als tabel",
+    "site": "The One. Burger Bcn",
+    "url": "https://www.theoneburgerbcn.com/",
+    "platform": "Awwwards Honorable Mention 2024-03-04",
+    "award_url": "https://www.awwwards.com/sites/the-one-burger-bcn",
+    "concept": false,
+    "industry": "burgerzaak",
+    "images": [
+      "img/ALLERGEN-05-d.jpg",
+      "img/ALLERGEN-05-m.jpg"
+    ],
+    "what_works": [
+      "'LAS ESPECIFICACIONES TÉCNICAS.': gewicht, kcal per versie, wachttijden als rijen met waarde rechts uitgelijnd",
+      "Twee kolommen met kleine tussentitels en dunne lijnen, in een monospace-achtige display-letter",
+      "Humor door het product als machine te beschrijven ('Aceptación de un pedido: 15–40 seg.')"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Een droge tabel die door de toon leuk wordt. Een 'technische fiche' voor de stoofvleesschotel of de kroket past bij 'Gevaarlijk lekker'.",
+    "adapt": "'TECHNISCHE FICHE · STOOFVLEES' met Gewicht friet, Stoofvlees, Garen (uren), Allergenen (selder, gluten, mosterd), Klaar voor afhaling (min.).",
+    "watch_out": "Op gsm worden lange labels bij The One afgesneden (zie mobiele capture): labels laten afbreken. Wachttijden enkel tonen als ze kloppen.",
+    "tags": [
+      "tabel",
+      "typografisch",
+      "humor",
+      "specificaties"
+    ]
+  },
+  {
+    "id": "ALLERGEN-06",
+    "type": "ALLERGEN",
+    "name": "Geschiktheidsmatrix per gerecht",
+    "site": "Lee Barguss (Dribbble)",
+    "url": "https://dribbble.com/shots/23524775-Dietary-Menu-Website",
+    "platform": "Dribbble shot",
+    "award_url": null,
+    "concept": true,
+    "industry": "horeca-software (concept)",
+    "images": [
+      "img/ALLERGEN-06-d.jpg"
+    ],
+    "what_works": [
+      "Matrix per gerecht: rijen per allergeen, kolommen 'Contains / Risk of contamination / Option to modify / Free from'",
+      "Kleur alleen waar het telt: rood bevat, oranje risico, blauw aanpasbaar, groen vrij",
+      "Bovenste blok apart voor vegetarisch/vegan"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "De 'risico op kruisbesmetting'-kolom is eerlijk voor een frituur (gedeelde olie). Als detailweergave per gerecht heel helder.",
+    "adapt": "Per gerecht een uitklapper 'Allergenen' met de 14 rijen en de kolommen Bevat / Sporen mogelijk / Vrij van, in zwart-wit met één accentkleur.",
+    "watch_out": "Concept (admin-scherm). Als volledige tabel voor alle gerechten is dit te veel; enkel per gerecht of in een filterbare lijst gebruiken.",
+    "tags": [
+      "matrix",
+      "tabel",
+      "kleurcodes",
+      "kruisbesmetting",
+      "concept"
+    ]
+  },
+  {
+    "id": "ALLERGEN-07",
+    "type": "ALLERGEN",
+    "name": "Menukaarten met dieetlabel",
+    "site": "Nando's UK",
+    "url": "https://www.nandos.co.uk/food/menu",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "restaurantketen",
+    "images": [
+      "img/ALLERGEN-07-d.jpg"
+    ],
+    "what_works": [
+      "Elke kaart heeft naam, kcal en porties in kleine grijze tekst en onderaan een groen label 'Vegetarian' of 'Plant-based' met icoon",
+      "Knop 'Filters' boven de lijst en een vaste categoriebalk",
+      "Categorieën met een schuine gekleurde band als titel ('Starters', 'The Lunch Fix')"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Het dieetlabel per kaart en de filterknop zijn bruikbaar; de stijl is te druk en te ketenachtig.",
+    "adapt": "Op de menupagina per item een klein label 'veggie' met het stempelicoon; één filterknop 'Veggie' bovenaan voor wie snel wil kijken.",
+    "watch_out": "Veel lege kaarten zonder foto ogen onaf. Schuine banden en drukke patronen niet overnemen.",
+    "tags": [
+      "per-gerecht",
+      "dieetlabel",
+      "filter",
+      "kaarten"
+    ]
+  },
+  {
+    "id": "ALLERGEN-08",
+    "type": "ALLERGEN",
+    "name": "Menu met zijnavigatie en V/VE-codes",
+    "site": "Pizza Pilgrims",
+    "url": "https://www.pizzapilgrims.co.uk/menu/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "pizzeria",
+    "images": [
+      "img/ALLERGEN-08-d.jpg"
+    ],
+    "what_works": [
+      "Vaste zijkolom met categorieën als omlijnde labels, en onderaan 'Download menu' en 'ALLERGENS' als links",
+      "Per pizza een korte ingrediëntenlijst en een minuscule code 'V' / 'VE'",
+      "Uitgelichte pizza in een blauw kaartje met 'POPULAR'-sticker"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "De structuur (categorieën links, allergenenlink altijd zichtbaar) is goed. De codes zijn wel te klein.",
+    "adapt": "Menupagina met links 'Frieten · Snacks · Burgers · Uit de ketel · Sauzen · Allergenen' vast in beeld, en per item 'V' of 'Bevat gluten' leesbaar groot.",
+    "watch_out": "V/VE-codes zonder legende in de buurt zijn onduidelijk. Allergenen alleen als losse link onderaan is te verstopt.",
+    "tags": [
+      "menu",
+      "zijnavigatie",
+      "codes",
+      "sticker"
+    ]
+  },
+  {
+    "id": "ALLERGEN-09",
+    "type": "ALLERGEN",
+    "name": "Gegroepeerde allergenengids",
+    "site": "Ryan Byerly voor OhioHealth (Dribbble)",
+    "url": "https://dribbble.com/shots/25224423-Allergen-Guide",
+    "platform": "Dribbble shot",
+    "award_url": null,
+    "concept": true,
+    "industry": "gezondheidszorg",
+    "images": [
+      "img/ALLERGEN-09-d.jpg"
+    ],
+    "what_works": [
+      "Lijsten in omlijnde kaders met de categorienaam ín de rand (zoals een fieldset), elke categorie een eigen kleur",
+      "Twee of drie kolommen met kleine tussentitels en opsommingen: veel info, toch scanbaar",
+      "Vette, smalle titel 'ALLERGEN GUIDE' en het logo rechts"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Niet-food (ziekenhuis). Het kader-met-titel-in-de-rand voelt als een etiket en past bij het stempeluniversum.",
+    "adapt": "Allergenenpagina met per groep een kader: 'Frieten & snacks', 'Burgers', 'Uit de ketel', 'Sauzen', titel in de rand, en per item de allergenen.",
+    "watch_out": "Concept voor print. Zes kleuren is te veel: houd het bij zwart plus één Ketel-kleur.",
+    "tags": [
+      "legende",
+      "kaders",
+      "print-stijl",
+      "niet-food",
+      "concept"
+    ]
+  },
+  {
+    "id": "ALLERGEN-10",
+    "type": "ALLERGEN",
+    "name": "Ingrediënt-tot-allergeen spoor",
+    "site": "Design Nomad (Dribbble)",
+    "url": "https://dribbble.com/shots/27820354-Trace-AI-Restaurant-Allergen-Review-Web-App",
+    "platform": "Dribbble shot",
+    "award_url": null,
+    "concept": true,
+    "industry": "software / B2B (concept)",
+    "images": [
+      "img/ALLERGEN-10-d.jpg"
+    ],
+    "what_works": [
+      "Per gerecht een raster van de 14 allergenen als vakjes: zwart = bevat, wit = afwezig",
+      "Een losse 'Source'-kaart toont waar een allergeen vandaan komt ('cashew nuts (12%)' in de pesto), onderstreept",
+      "Grote serif-kop 'Trace every allergen.' met één woord in rood"
+    ],
+    "fit_ketel": 2,
+    "fit_why": "Software voor keukens, niet voor bezoekers. Wel een sterk idee: tonen wélk onderdeel het allergeen bevat (bv. de saus, niet de friet).",
+    "adapt": "Bij een burger: 'Bevat gluten (broodje), ei (mayo), mosterd (saus)' met het onderdeel tussen haakjes, zodat klanten weten wat ze kunnen weglaten.",
+    "watch_out": "Concept voor personeel. Het zwart-wit-raster werkt alleen met een duidelijke legende.",
+    "tags": [
+      "raster",
+      "herkomst",
+      "concept",
+      "niet-food"
+    ]
+  }
+]

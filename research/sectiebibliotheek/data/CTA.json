@@ -1,0 +1,273 @@
+[
+  {
+    "id": "CTA-01",
+    "type": "CTA",
+    "name": "Rondlopende tekst rond afhaalzak",
+    "site": "BAVET",
+    "url": "https://bavet.eu/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "spaghettizaak",
+    "images": [
+      "img/CTA-01-d.jpg"
+    ],
+    "what_works": [
+      "Ronde foto van een afhaalzak in een hand, met 'ORDER OR TAKE OUT HERE! YEAH BABY.' in een cirkel eromheen: leest als een stempel",
+      "Eén signaalrood vlak, verder niets: de oproep is het hele blok",
+      "Bestelplatformen als drie witte logo-tegels eronder met een grappige ondertitel"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "De cirkeltekst ís het stempellogo van De Ketel in actie. Afhalen is precies de hoofdactie.",
+    "adapt": "Ronde foto van een Ketel-frietzak, eromheen 'BESTEL ONLINE · HAAL AF IN LOCHRISTI · GEVAARLIJK LEKKER ·' in kapitalen; eronder één grote knop 'Bestel via Unipage' in plaats van drie platformlogo's.",
+    "watch_out": "Cirkeltekst langzaam laten draaien of stil houden (geen snelle animatie, respecteer reduced motion). Bij Bavet ontbreekt een echte hoofdknop: die moet er bij De Ketel wel zijn.",
+    "tags": [
+      "stempel",
+      "cirkeltekst",
+      "signaalkleur",
+      "bestellen",
+      "afhalen",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "CTA-02",
+    "type": "CTA",
+    "name": "Schuine tickertapes voor de footer",
+    "site": "Pizza Pilgrims",
+    "url": "https://www.pizzapilgrims.co.uk/menu/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "pizzeria",
+    "images": [
+      "img/CTA-02-d.jpg",
+      "img/CTA-02-m.jpg"
+    ],
+    "what_works": [
+      "Twee lopende banden die schuin over elkaar liggen ('PIZZA PILGRIMS' / 'JOIN THE PILGRIMAGE'), als afzetlint over de pagina",
+      "Daaronder één eenvoudige actie op donkergroen, met een golvende rand naar de footer",
+      "Op gsm blijven de linten even groot: ze worden een kleurband die je niet mist"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Gekruiste linten zijn een sterk straatvoedsel-gebaar (richting A) en werken als 'scheiding' tussen menu en footer. Makkelijk te maken.",
+    "adapt": "Linten 'BESTEL ONLINE · BESTEL ONLINE' (geel) en 'GEVAARLIJK LEKKER · ANNO 2017' (zwart) kruisen elkaar; eronder 'Honger? Bestel en haal af' met de knop naar Unipage en de uren van vandaag.",
+    "watch_out": "Bij Pilgrims is de actie een nieuwsbriefformulier: bij De Ketel moet het de bestelknop zijn. Linten niet over tekst leggen.",
+    "tags": [
+      "marquee",
+      "schuin",
+      "lint",
+      "pre-footer",
+      "bestellen",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "CTA-03",
+    "type": "CTA",
+    "name": "Gescheurde randen met stickerknoppen",
+    "site": "Thunderbuns",
+    "url": "https://thunder-buns.com/",
+    "platform": "Awwwards Honorable Mention 2026-11-12",
+    "award_url": "https://www.awwwards.com/sites/thunderbuns",
+    "concept": false,
+    "industry": "smashburgers",
+    "images": [
+      "img/CTA-03-d.jpg",
+      "img/CTA-03-m.jpg"
+    ],
+    "what_works": [
+      "Gekartelde, gescheurde vormen boven en onder het blok, alsof het papier is afgescheurd",
+      "Twee kolommen gescheiden door een stippellijn, elk met een vette titel en een schuin geplakte roze sticker 'CLICK HERE!'",
+      "Kleine bliksemstreepjes bij de titels geven energie zonder foto"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "De schuine sticker als knop is al gekozen in de design-inspiratie. Twee kolommen passen voor 'Bestel online' en 'Bel ons'.",
+    "adapt": "Links 'BESTEL ONLINE' met sticker 'Naar Unipage!', rechts 'LIEVER BELLEN?' met sticker '[telefoon]'. Gekartelde rand in Ketel-geel boven en groen onder, net zoals de studiofoto's.",
+    "watch_out": "Hier gaan de knoppen over jobs en franchise; de vorm overnemen, niet de inhoud. Stickertekst moet groot genoeg blijven als tikdoel op gsm.",
+    "tags": [
+      "sticker",
+      "gekarteld",
+      "twee-kolommen",
+      "pre-footer",
+      "speels",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "CTA-04",
+    "type": "CTA",
+    "name": "Afsluiter met urenlint",
+    "site": "Tacos Aquí",
+    "url": "https://tacosaquibali.com/",
+    "platform": "Awwwards-nominee (geen award)",
+    "award_url": "https://www.awwwards.com/sites/tacos-aqui",
+    "concept": false,
+    "industry": "taqueria",
+    "images": [
+      "img/CTA-04-d.jpg"
+    ],
+    "what_works": [
+      "Rode band met één zin 'WHATEVER THE PLAN, WE'VE GOT THE tacos.' en twee omlijnde knoppen",
+      "Direct daaronder een lopend lint met de uren per vestiging ('UMALAS: OPEN 11AM – 11PM')",
+      "De footer erna herhaalt de twee knoppen: de actie komt twee keer terug"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Combinatie van oproep en uren is precies wat een lokale bezoeker wil zien vlak voor de footer.",
+    "adapt": "'WAT JE OOK PLANT, WIJ HEBBEN DE FRIETEN.' met 'Bestel online' en 'Bel ons'; lint eronder 'VANDAAG OPEN [UREN] · [SLUITINGSDAG] ·'.",
+    "watch_out": "Uren in een bewegend lint zijn moeilijk leesbaar; zet ze ook ergens statisch. Gotische accentletter alleen als de huisstijl dat draagt.",
+    "tags": [
+      "marquee",
+      "openingsuren",
+      "pre-footer",
+      "signaalkleur",
+      "knoppen-duo"
+    ]
+  },
+  {
+    "id": "CTA-05",
+    "type": "CTA",
+    "name": "Bestelblok met taxifoto",
+    "site": "BAVET",
+    "url": "https://bavet.eu/menu/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "spaghettizaak",
+    "images": [
+      "img/CTA-05-d.jpg"
+    ],
+    "what_works": [
+      "Split: links grote smalle kapitalen 'BAVET AT YOUR DOORSTEP' met één knop, rechts een humoristische foto (zak op een taxi)",
+      "Klein krabbel-icoon (bliksem) en een stempeltekst 'We promise that we're...' als knipoog",
+      "Afgeronde kaarten op een lichte achtergrond, met witruimte tussen de blokken"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Een eigen foto met humor (zak met 'Gevaarlijk lekker' op een fietskar of autodak) maakt de bestelknop memorabel.",
+    "adapt": "Links 'DE KETEL, KLAAR OM MEE TE NEMEN' en 'Bestel online →', rechts de Ketel-zak op de bagagedrager van een fiets in Lochristi; kleine stempeltekst 'Nog warm thuis, beloofd'.",
+    "watch_out": "Vraagt om een goede eigen foto; met een stockbeeld valt het idee weg. Bavet bezorgt, De Ketel is afhaal: de tekst daarop afstemmen.",
+    "tags": [
+      "split",
+      "foto-humor",
+      "bestellen",
+      "stempeltekst"
+    ]
+  },
+  {
+    "id": "CTA-06",
+    "type": "CTA",
+    "name": "Locatie-oproep met zwevende foto's",
+    "site": "Frites Atelier",
+    "url": "https://www.fritesatelier.com/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "frites",
+    "images": [
+      "img/CTA-06-d.jpg"
+    ],
+    "what_works": [
+      "Gecentreerde serif-titel 'DISCOVER OUR ATELIERS' met kleine knop, omringd door losse sfeerfoto's die aan de randen afsnijden",
+      "Crèmekleurige achtergrond en veel lucht: rustig en duur",
+      "Overgang naar een donkerblauw zakelijk blok met twee kleine knoppen"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Mooie sfeer, maar luxe-toon. Het idee van foto's rond de oproep werkt ook met interieur- en toogfoto's van De Ketel.",
+    "adapt": "'KOM LANGS IN LOCHRISTI' in het midden met knop 'Route & uren', rondom kleine foto's van de toog, de friteuse, de gevel en een vol bakje.",
+    "watch_out": "Te verfijnd voor 'Gevaarlijk lekker' als je het letterlijk overneemt. Kleine knop is op gsm te zwak.",
+    "tags": [
+      "fotocollage",
+      "gecentreerd",
+      "locatie",
+      "sfeer"
+    ]
+  },
+  {
+    "id": "CTA-07",
+    "type": "CTA",
+    "name": "Reuzentitel met hand en app",
+    "site": "Burrito Madre",
+    "url": "https://burritomadre.rs/en/",
+    "platform": "Awwwards Honorable Mention 2026-07-09",
+    "award_url": "https://www.awwwards.com/sites/burrito-madre",
+    "concept": false,
+    "industry": "fast casual",
+    "images": [
+      "img/CTA-07-d.jpg"
+    ],
+    "what_works": [
+      "Titel 'PROVE HOW LOYAL YOU ARE' in enorme kapitalen, deels achter de hand met de telefoon",
+      "Oranje vlak met golvende vormen: één kleur draagt het hele blok",
+      "Rechts een korte uitleg, app-store-knoppen en een 'Learn more'"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Sterke compositie (tekst achter object). Een loyaliteitsapp heeft De Ketel niet, maar de compositie werkt ook met een frietzak of burger.",
+    "adapt": "'GEVAARLIJK LEKKER' in reuzenletters met een hand die een Ketel-burger (studiofoto op geel) voor de letters houdt; rechts 'Bestel nu, haal af in Lochristi' en de bestelknop.",
+    "watch_out": "Het tekst-achter-object-effect vraagt een uitgeknipte foto. Gaat over een app: inhoud niet overnemen.",
+    "tags": [
+      "typografisch",
+      "laag-effect",
+      "signaalkleur",
+      "productfoto"
+    ]
+  },
+  {
+    "id": "CTA-08",
+    "type": "CTA",
+    "name": "Portret, reuzentitel en magnetische knop",
+    "site": "Dennis Snellenberg",
+    "url": "https://dennissnellenberg.com/",
+    "platform": "Awwwards Site of the Day 2022-04-04",
+    "award_url": "https://www.awwwards.com/sites/dennis-snellenberg",
+    "concept": false,
+    "industry": "freelance designer",
+    "images": [
+      "img/CTA-08-d.jpg"
+    ],
+    "what_works": [
+      "Klein rond portret vóór de titel 'Let's work together': de oproep krijgt een gezicht",
+      "Grote blauwe ronde knop 'Get in touch' die op een horizontale lijn ligt (en magnetisch meebeweegt)",
+      "E-mail en telefoon als omlijnde pillen eronder, met lokale tijd in de footer"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Niet-food. Het persoonlijke portret bij de oproep werkt voor een lokale zaak (de frituristen zelf), en de ronde knop past bij een rond stempel.",
+    "adapt": "Foto van de uitbaters in een cirkel naast 'Tot straks aan de toog'; een ronde gele knop 'Bestel online' op een lijn, en daaronder 'Bel [telefoon]' en het adres.",
+    "watch_out": "Donker en ingetogen: Ketel-kleuren toevoegen. Magnetisch effect is voor muis, niet voor gsm.",
+    "tags": [
+      "portret",
+      "ronde-knop",
+      "typografisch",
+      "pre-footer",
+      "niet-food"
+    ]
+  },
+  {
+    "id": "CTA-09",
+    "type": "CTA",
+    "name": "Smalle praktische ticketbalk",
+    "site": "Kunsthal Rotterdam",
+    "url": "https://www.kunsthal.nl/en/plan-your-visit/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "museum",
+    "images": [
+      "img/CTA-09-d.jpg"
+    ],
+    "what_works": [
+      "Eén lichte balk met kapitalen 'BUY YOUR TICKETS ONLINE' links en één oranje knop 'Book your start time →' rechts",
+      "Staat direct onder de praktische info, op het moment dat de bezoeker beslist",
+      "Geen beeld, geen tweede actie: niets leidt af"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Niet-food. Laat zien dat een oproep niet groot hoeft te zijn: een strakke balk onder de uren werkt ook. Goed als tweede, rustige herhaling.",
+    "adapt": "Balk 'HONGER? BESTEL ONLINE EN HAAL AF' met gele knop 'Naar Unipage →', direct onder het urenblok en het menu.",
+    "watch_out": "Te sober als enige afsluiter van de homepage; gebruik naast een grotere CTA.",
+    "tags": [
+      "balk",
+      "minimaal",
+      "bestellen",
+      "niet-food"
+    ]
+  }
+]

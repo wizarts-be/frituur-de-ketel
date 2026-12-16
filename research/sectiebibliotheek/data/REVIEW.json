@@ -1,0 +1,344 @@
+[
+  {
+    "id": "REVIEW-01",
+    "type": "REVIEW",
+    "name": "Reviews als spreekballonnen",
+    "site": "Tony's Chocolonely",
+    "url": "https://tonyschocolonely.com/nl/nl",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "chocolade",
+    "images": [
+      "img/REVIEW-01-d.jpg"
+    ],
+    "what_works": [
+      "Elke review is een witte, licht scheve spreekballon met een puntje, op een knalrood vlak",
+      "Kop in de eigen handgemaakte display-letter over de volle breedte",
+      "Naam en (bedrijfs)logo boven de quote: herkenbare, echte mensen",
+      "Ballonnen afwisselend links/rechts gericht: een gesprek, geen raster"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Spreekballonnen op een vol kleurvlak voelen als een buurtgesprek: 'wat de mensen in Lochristi zeggen'. Sluit aan bij de poster-stijl en is makkelijk met echte Google-reviews te vullen.",
+    "adapt": "Geel vlak met 'WAT LOCHRISTI ZEGT' in de display-letter; 3–4 Google-reviews als scheve zwarte of witte ballonnen met voornaam + sterren; onderaan '4,x op Google' met link naar alle reviews.",
+    "watch_out": "Lange reviews inkorten (max. ±25 woorden). Ballonnen niet te scheef, anders lastig te lezen op mobiel.",
+    "tags": [
+      "spreekballon",
+      "kleurvlak",
+      "scheef",
+      "typografisch",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "REVIEW-02",
+    "type": "REVIEW",
+    "name": "Award als reuzetekst met badge",
+    "site": "Thunderbuns",
+    "url": "https://thunderbuns.nl/",
+    "platform": "Awwwards HM 2026-11-12",
+    "award_url": "https://www.awwwards.com/sites/thunderbuns",
+    "concept": false,
+    "industry": "smashburgers",
+    "images": [
+      "img/REVIEW-02-d.jpg"
+    ],
+    "what_works": [
+      "'BESTE NATIONALE KETEN' in reuzekapitalen over de volle breedte, neongeel op donkergroen",
+      "Het echte award-logo (Thuisbezorgd awards) staat als badge midden over de tekst",
+      "Eén kleine regel eronder met de bron ('gekozen door heel Nederland')",
+      "Geen kaarten, geen quotes: één bewijs, zo groot mogelijk"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Als De Ketel een hoge Google-score of een vermelding (bv. lokale frituurverkiezing) heeft, is dit de krachtigste vorm. Werkt ook met een cijfer: '4,7 OP GOOGLE'.",
+    "adapt": "'4,7 ★ OP GOOGLE' of 'GEVAARLIJK LEKKER VOLGENS 300+ KLANTEN' in reuzekapitalen op groen, met het Ketel-stempel als badge midden over de tekst; onder: 'Gemiddelde van X Google-reviews' + link.",
+    "watch_out": "Alleen gebruiken met een echt, actueel bewijs; het getal dynamisch of bewust bijhouden. Badge mag het belangrijkste woord niet verbergen.",
+    "tags": [
+      "typografisch",
+      "award",
+      "badge",
+      "cijfer",
+      "donker",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "REVIEW-03",
+    "type": "REVIEW",
+    "name": "Reviewkaartjes met handschrift",
+    "site": "Pizza Amici",
+    "url": "https://www.pizza-amici.nl/",
+    "platform": "Awwwards HM 2026-07-05",
+    "award_url": "https://www.awwwards.com/sites/pizza-amici",
+    "concept": false,
+    "industry": "pizzafoodtruck",
+    "images": [
+      "img/REVIEW-03-d.jpg"
+    ],
+    "what_works": [
+      "Vier smalle kaartjes in een rij, elk met sterren, quote in een condensed schreef en naam + context in typemachineletter",
+      "Handgeschreven notities ('Wheely good pizza's', 'Wat onze klanten zeggen') steken scheef over de rand van de kaartjes",
+      "Kaartjes zitten direct onder de feitenlinten: bewijs volgt op de claim",
+      "Context bij de naam (Microsoft, Verjaardag) maakt het geloofwaardig"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Ambachtelijk en persoonlijk, zonder template-gevoel. De handgeschreven notities passen bij een lokale zaak; de combinatie met linten (USP-02) is een kant-en-klaar duo.",
+    "adapt": "Vier Google-reviews op crème kaartjes met sterren; naam + 'via Google'. Handschrift: 'Gevaarlijk lekker, zeggen ze' scheef over het eerste kaartje. Op mobiel horizontaal swipen.",
+    "watch_out": "Op mobiel worden ze onder elkaar gestapeld en lang; beter als horizontale swipe. Handschrift spaarzaam (1–2 notities).",
+    "tags": [
+      "kaarten",
+      "handschrift",
+      "typemachine",
+      "sterren",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "REVIEW-04",
+    "type": "REVIEW",
+    "name": "Holle reuzekop plus UGC-kaarten",
+    "site": "Bucks Sauce",
+    "url": "https://buckssauce.com/",
+    "platform": "Awwwards SOTD 2026-07-03",
+    "award_url": "https://www.awwwards.com/sites/bucks-sauce",
+    "concept": false,
+    "industry": "BBQ-saus",
+    "images": [
+      "img/REVIEW-04-d.jpg"
+    ],
+    "what_works": [
+      "'REVIEWS' als reusachtige outline-tekst die golvend over de breedte loopt",
+      "Daaronder een horizontale strook met video's/foto's van echte klanten, elk met een etiket met @handle",
+      "Etiketten met twee gaatjes herhalen het USP-kaartmotief: consistent merk",
+      "Social proof door gezichten en eten, niet door sterren"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Klantenfoto's van frieten en burgers (Instagram/TikTok-tags) zijn heel geloofwaardig voor een frituur. De outline-kop is een sterk poster-element.",
+    "adapt": "'GEVAARLIJK LEKKER' of 'JULLIE ZEGGEN' als outline-tekst; strook met klantenfoto's met etiket '@naam'. Link naar Instagram eronder.",
+    "watch_out": "Vraagt toestemming en een stroom echte klantenfoto's. Video's laden zwaar op mobiel: gebruik stilstaande beelden.",
+    "tags": [
+      "outline",
+      "ugc",
+      "horizontaal-scrollen",
+      "etiket",
+      "donker"
+    ]
+  },
+  {
+    "id": "REVIEW-05",
+    "type": "REVIEW",
+    "name": "Persquote op bordeaux vlak",
+    "site": "Brightland",
+    "url": "https://brightland.co/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "olijfolie",
+    "images": [
+      "img/REVIEW-05-d.jpg"
+    ],
+    "what_works": [
+      "Eén perscitaat gecentreerd in een elegante schreef op een diep bordeaux vlak",
+      "Daaronder een rustige rij logo's van media in dezelfde gedempte kleur",
+      "Veel ruimte rond de quote: rust en vertrouwen",
+      "Geen kaders of kaarten nodig"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Werkt alleen als De Ketel een persvermelding heeft (bv. regionale krant of Instagram-foodie). Rustig en chic; past meer bij richting C dan bij de poster-stijl.",
+    "adapt": "Op donkergroen: '\"De beste frietjes van Lochristi.\"' met bron (bv. Het Nieuwsblad, lokale foodblogger), daaronder 2–3 logo's of handles.",
+    "watch_out": "Geen verzonnen citaten of logo's. Zonder echte pers vervangen door één sterke Google-review in dezelfde vorm.",
+    "tags": [
+      "quote",
+      "pers",
+      "kleurvlak",
+      "schreef",
+      "rustig"
+    ]
+  },
+  {
+    "id": "REVIEW-06",
+    "type": "REVIEW",
+    "name": "Persquote met logomarquee",
+    "site": "Fishwife",
+    "url": "https://eatfishwife.com/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "conserven",
+    "images": [
+      "img/REVIEW-06-d.jpg"
+    ],
+    "what_works": [
+      "Klein citaat boven een rij grote, grijze medialogo's die als marquee doorloopt",
+      "Het actieve logo wordt donker (The New York Times) en hoort bij de quote erboven",
+      "Bolletjes en pijlen om door de citaten te bladeren",
+      "Compact: een strook, geen hele sectie"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Handig als dunne bewijsstrook tussen twee secties. Met Google, Instagram en een krant kan het, maar De Ketel heeft weinig 'logo's'.",
+    "adapt": "Strook met wisselende korte citaten: Google-review, Instagram-foodie, lokale krant. Logo's/namen lopen als marquee; het actieve wordt zwart.",
+    "watch_out": "Kleine citaattekst is op mobiel zwak; maak de quote groter dan hier. Niet doen met slechts 1–2 bronnen.",
+    "tags": [
+      "marquee",
+      "logo-rij",
+      "pers",
+      "compact",
+      "carrousel"
+    ]
+  },
+  {
+    "id": "REVIEW-07",
+    "type": "REVIEW",
+    "name": "Quote op confetti-vlak",
+    "site": "OLIPOP",
+    "url": "https://drinkolipop.com/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "frisdrank",
+    "images": [
+      "img/REVIEW-07-d.jpg"
+    ],
+    "what_works": [
+      "Volle-breedte groen vlak met kleine gekleurde sterren en bolletjes als confetti",
+      "Medialogo's klein bovenaan, quote groot en vet in een retro-schreef eronder",
+      "Het logo boven de quote fungeert als 'bron' zonder extra tekst",
+      "Vrolijk zonder druk: één zin draagt de hele sectie"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Het groen en de retro-letter passen bij de groene burgerfoto's; confetti is wel minder Ketel. Goede eenvoudige vorm voor één topreview.",
+    "adapt": "Ketel-groen vlak met kleine frietjes of sterretjes als confetti; bovenaan 'Google ★★★★★', daaronder één review groot: '\"Beste stoofvlees van het Waasland, punt.\"' + voornaam.",
+    "watch_out": "Confetti snel kinderachtig; gebruik vormen uit het eigen merk. Eén quote alleen werkt als hij echt sterk is.",
+    "tags": [
+      "quote",
+      "kleurvlak",
+      "decoratie",
+      "retro",
+      "groot"
+    ]
+  },
+  {
+    "id": "REVIEW-08",
+    "type": "REVIEW",
+    "name": "Teller plus klantvideo's",
+    "site": "Magic Spoon",
+    "url": "https://magicspoon.com/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "ontbijtgranen",
+    "images": [
+      "img/REVIEW-08-d.jpg"
+    ],
+    "what_works": [
+      "Kop is het bewijs zelf: '80,000+ 5-Star Reviews' in vette letter op paars",
+      "Vier staande klantvideo's met play-knop, elk gekoppeld aan het product met sterren en aantal reviews",
+      "Review en product samen: van bewijs naar bestellen in één klik",
+      "Paarse achtergrond en wit kader per kaart: heel herkenbaar"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Het idee 'aantal reviews als kop' + klantbeelden past, maar de webshopsfeer en paars passen niet. De Ketel heeft geen productpagina's.",
+    "adapt": "Kop '300+ reviews op Google, gemiddeld 4,7' op geel; vier staande klantbeelden (Instagram) met het gerecht eronder ('Stoofvlees met friet ★ 4,8'). Knop: 'Bestel op Unipage'.",
+    "watch_out": "Producten met eigen reviewscores bestaan bij De Ketel niet; laat dat deel weg. Video's zijn zwaar.",
+    "tags": [
+      "cijfer",
+      "ugc",
+      "video",
+      "kaarten",
+      "kleurvlak"
+    ]
+  },
+  {
+    "id": "REVIEW-09",
+    "type": "REVIEW",
+    "name": "Persquote over volle foto",
+    "site": "Away",
+    "url": "https://www.awaytravel.com/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "reisbagage",
+    "images": [
+      "img/REVIEW-09-d.jpg"
+    ],
+    "what_works": [
+      "Volle-breedte sfeerfoto, donker gedimd, met het medialogo groot en half doorzichtig erin",
+      "Quote gecentreerd in een lichte schreefloze over de foto",
+      "Kleine slider-streepjes onderaan voor meer citaten",
+      "Bewijs en sfeer in één beeld: geen aparte reviewkaarten"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Een nachtfoto van de Ketel-toog of de rij aan het afhaalraam met een review erover kan sterk zijn. Wel afhankelijk van goede eigen fotografie.",
+    "adapt": "Foto van de zaak 's avonds (lichtreclame, rij aan het raam), gedimd; het Google-logo + 5 sterren half doorzichtig; daarover één review in wit. Slider met 3 reviews.",
+    "watch_out": "Tekst op foto heeft genoeg overlay nodig; op mobiel wordt de foto erg smal, dus verticale uitsnede voorzien.",
+    "tags": [
+      "foto-groot",
+      "quote",
+      "overlay",
+      "slider"
+    ]
+  },
+  {
+    "id": "REVIEW-10",
+    "type": "REVIEW",
+    "name": "Fans rond een groot getal",
+    "site": "Loop Earplugs",
+    "url": "https://www.loopearplugs.com/",
+    "platform": "Live site (geen award gecontroleerd)",
+    "award_url": null,
+    "concept": false,
+    "industry": "consumentenelektronica",
+    "images": [
+      "img/REVIEW-10-d.jpg"
+    ],
+    "what_works": [
+      "Centraal één groot getal in condensed kapitalen: '14 MILLION FANS' met handgeschreven '(and counting)' en pijltje",
+      "Rondom zweven ronde-hoek-foto's van gebruikers met kleine donkere chatballonnen met hun quote",
+      "Vijf sterren erboven, één knop eronder: alles wijst naar het midden",
+      "Veel wit; de losse foto's geven beweging"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Het getal + handschrift + echte gezichten werkt mooi voor een frituur waar iedereen elkaar kent. Kan met foto's van vaste klanten aan de toog.",
+    "adapt": "Midden: '★★★★★ / 4,7 OP GOOGLE' met handschrift '(en de buren zijn het eens)'. Rondom 4 foto's van klanten met een frietzak en korte quote-ballonnen. Knop 'Lees alle reviews'.",
+    "watch_out": "Vraagt echte klantfoto's met toestemming. Op mobiel de zwevende foto's in een swipe-rij zetten.",
+    "tags": [
+      "cijfer",
+      "handschrift",
+      "zwevend",
+      "spreekballon",
+      "witruimte"
+    ]
+  },
+  {
+    "id": "REVIEW-11",
+    "type": "REVIEW",
+    "name": "Bekende fans als polaroids",
+    "site": "Thunderbuns",
+    "url": "https://thunderbuns.nl/",
+    "platform": "Awwwards HM 2026-11-12",
+    "award_url": "https://www.awwwards.com/sites/thunderbuns",
+    "concept": false,
+    "industry": "smashburgers",
+    "images": [
+      "img/REVIEW-11-d.jpg"
+    ],
+    "what_works": [
+      "Staande foto's met afgeronde hoeken, licht gedraaid en overlappend als een hand vol kaarten",
+      "Naam in roze kapitalen schuin onder elke foto ('KEES VAN DER SPEK', 'OMA')",
+      "Neongele bliksemstrepen rond de stapel geven energie",
+      "Mix van bekend en gewoon ('Oma') maakt het grappig en menselijk"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Werkt zonder sterren: vaste klanten, de bakker van om de hoek of 'Oma' als fans van De Ketel. Heel lokaal en speels.",
+    "adapt": "Vier foto's van vaste klanten/buren met hun favoriet, schuin overlappend op groen; namen eronder: 'JEF – STOOFVLEES', 'DE VOETBALPLOEG', 'OMA'. Kop: 'ONZE VASTE KLANTEN'.",
+    "watch_out": "Eigen fotografie en toestemming nodig. Zonder echte namen/gezichten wordt het nep.",
+    "tags": [
+      "polaroid",
+      "overlap",
+      "scheef",
+      "gezichten",
+      "donker",
+      "humor"
+    ]
+  }
+]

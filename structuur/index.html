@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structuurkaart: Frituur De Ketel Lochristi</title>
+<style>
+  :root { --ink:#111; --mute:#555; --line:#999; --soft:#f3f3f3; --warn:#fff4d6; --warnline:#c99a00; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:#fff; }
+  main { max-width:1080px; margin:0 auto; padding:32px 20px 80px; }
+  h1 { font-size:28px; margin:0 0 4px; }
+  h2 { font-size:22px; margin:56px 0 8px; padding-top:16px; border-top:2px solid var(--ink); }
+  h3 { font-size:18px; margin:32px 0 8px; }
+  h4 { font-size:16px; margin:20px 0 6px; }
+  p, li { max-width:78ch; }
+  .meta { color:var(--mute); margin:0 0 24px; }
+  .note { color:var(--mute); font-size:14px; }
+  code, .code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:14px; }
+  a { color:inherit; }
+  table { border-collapse:collapse; width:100%; margin:8px 0 16px; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top; }
+  th { background:var(--soft); }
+  td.c { text-align:center; white-space:nowrap; }
+  .toc { columns:2; column-gap:32px; padding-left:20px; }
+  .toc li { break-inside:avoid; }
+
+  /* block list: labelled boxes in priority order */
+  .blocks { list-style:none; padding:0; margin:8px 0 16px; counter-reset:none; }
+  .blk { border:1px solid var(--ink); margin:0 0 -1px; padding:10px 12px 10px 76px; position:relative; }
+  .blk > .id { position:absolute; left:0; top:0; bottom:0; width:64px; border-right:1px solid var(--ink); display:flex; align-items:flex-start; justify-content:center; padding-top:10px; font-weight:700; font-family:ui-monospace, Menlo, monospace; }
+  .blk .t { font-weight:700; }
+  .blk .w { margin:2px 0; }
+  .blk .a { font-size:14px; color:var(--mute); margin-top:4px; }
+  .blk .a b { color:var(--ink); font-weight:600; }
+  .blk.sub { margin-left:40px; border-style:dashed; }
+  .blk.dep { background:var(--warn); }
+
+  /* dependency */
+  .dep-box { border:2px solid var(--warnline); background:var(--warn); padding:10px 12px; margin:12px 0; }
+  .dep-box b:first-child { text-transform:uppercase; font-size:13px; letter-spacing:.04em; }
+  .deptag { font-family:ui-monospace, Menlo, monospace; font-size:13px; border:1px solid var(--warnline); background:var(--warn); padding:0 4px; white-space:nowrap; }
+
+  /* sitemap tree */
+  .tree, .tree ul { list-style:none; margin:0; padding-left:22px; }
+  .tree { padding-left:0; }
+  .tree li { position:relative; padding:3px 0 3px 14px; }
+  .tree ul li::before { content:""; position:absolute; left:-8px; top:0; bottom:0; border-left:1px solid var(--ink); }
+  .tree ul li:last-child::before { bottom:auto; height:15px; }
+  .tree ul li::after { content:""; position:absolute; left:-8px; top:15px; width:16px; border-top:1px solid var(--ink); }
+  .node { display:inline-block; border:1px solid var(--ink); padding:1px 8px; font-weight:600; }
+  .node.ext { border-style:dashed; font-weight:400; }
+  .node.gone { border-style:dotted; color:var(--mute); font-weight:400; }
+
+  /* zones (navigation models) */
+  .zones { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:16px; margin:8px 0 16px; }
+  .zone { border:1px solid var(--ink); }
+  .zone > .zh { border-bottom:1px solid var(--ink); padding:6px 10px; font-weight:700; background:var(--soft); }
+  .zone > .zr { border-bottom:1px dashed var(--line); padding:6px 10px; }
+  .zone > .zr:last-child { border-bottom:0; }
+  .zone .lbl { font-family:ui-monospace, Menlo, monospace; font-size:13px; color:var(--mute); display:block; }
+
+  /* flows */
+  .flow { list-style:none; padding:0; margin:8px 0 4px; display:flex; flex-wrap:wrap; align-items:stretch; gap:0; }
+  .flow li { border:1px solid var(--ink); padding:6px 10px; max-width:230px; font-size:15px; position:relative; margin:0 26px 10px 0; }
+  .flow li::after { content:"\2192"; position:absolute; right:-21px; top:50%; transform:translateY(-50%); font-size:18px; }
+  .flow li:last-child::after { content:""; }
+  .flow li .tap { display:block; font-family:ui-monospace, Menlo, monospace; font-size:12px; color:var(--mute); }
+  .flow li.ext { border-style:dashed; }
+  .flowsum { font-size:14px; margin:0 0 20px; }
+
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  @media (max-width:760px) { .two { grid-template-columns:1fr; } .toc { columns:1; } .blk.sub { margin-left:16px; } }
+  .rec { border:2px solid var(--ink); padding:12px 14px; margin:16px 0; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Structuurkaart: Frituur De Ketel Lochristi</h1>
+<p class="meta">Versie 1, 16 december 2026. Dit is geen ontwerp en geen lay-out: enkel wat waar staat, in welke volgorde en waarom. Elk blok heeft een code (bv. <span class="code">H2</span>, <span class="code">K4</span>, <span class="code">P3</span>) zodat je per code feedback kan geven. Gele vakken zijn afhankelijkheden: info die de klant moet leveren voor dat blok kan werken.</p>
+
+<ol class="toc">
+  <li><a href="#vondsten">Wat ik vond (en wat het oude plan miste)</a></li>
+  <li><a href="#taken">Top tasks</a></li>
+  <li><a href="#concepten">Drie structuurconcepten, vergeleken</a></li>
+  <li><a href="#keuze">Aanbeveling</a></li>
+  <li><a href="#sitemap">Sitemap en URL's</a></li>
+  <li><a href="#nav">Navigatie mobiel en desktop</a></li>
+  <li><a href="#paginas">Blokken per pagina</a></li>
+  <li><a href="#kaart">De kaart: 249 producten ordenen</a></li>
+  <li><a href="#flows">Vijf taakflows met tikken</a></li>
+  <li><a href="#unipage">De overstap naar Unipage</a></li>
+  <li><a href="#deps">Afhankelijkheden en open vragen</a></li>
+  <li><a href="#weg">Wat er bewust niet in zit</a></li>
+</ol>
+
+<!-- ============================================================ -->
+<h2 id="vondsten">1. Wat ik vond (en wat het oude plan miste)</h2>
+<p>Vijf feiten sturen de hele structuur. Ze komen uit de Unipage-bestelsites (bekeken op 16/12, zonder te bestellen), het menubestand en de twee onderzoeken.</p>
+<table>
+  <tr><th>#</th><th>Feit</th><th>Gevolg voor de structuur</th></tr>
+  <tr><td>V1</td><td><b>Er zijn twee bestelwinkels, niet één.</b> Afhalen: <code>de-ketel.unipage.eu</code>. Levering: <code>de-ketel-delivery.unipage.eu</code> ("De Ketel Delivery"), met een eigen nummer (09 336 00 50), minimum € 25 en eigen uren (di 18–19, wo 18–21:30, do 18–20:45). De enige weg ernaartoe is een kale URL in een welkomsttekst bovenaan de afhaalwinkel. De oude site en STRUCTUUR.md vermelden levering niet.</td><td>De site moet <b>kiezen tussen kanalen</b> (afhalen, leveren, bellen) en weten welk kanaal nu kan. Dat kan Unipage zelf niet: elke winkel kent enkel zichzelf.</td></tr>
+  <tr><td>V2</td><td><b>De uren zijn net veranderd.</b> Bevestigd door de klant, geldig vanaf december 2026: ma–do 12:00–21:00, vr 13:00–21:00, za–zo gesloten. Maandag en dinsdag zijn nieuw open, het weekend is nieuw dicht. Google (via gidsen) toont nog het omgekeerde (ma–di dicht, za–zo open) en Unipage afhalen heeft nog andere uren (do tot 21:15, vr 12:00–21:30).</td><td>De site heeft nu één juiste bron. Vaste klanten kennen nog de oude uren: de wijziging zelf moet een tijdje zichtbaar zijn (H1). Google en Unipage moeten gelijkgezet worden (<span class="deptag">D1</span>). Open op maandag en dinsdag is ook een kans: veel frituren in de buurt zijn dan dicht (SEO-onderzoek 2.1, "frituur open maandag").</td></tr>
+  <tr><td>V3</td><td><b>Het menu is als kassa-lijst opgebouwd, niet als kaart.</b> 21 rubrieken in een volgorde zonder logica (Dranken staat 5de, Glutenvrij 14de, Halal laatst). 10 producten staan dubbel (vaak met een andere prijs: kaassoufflé € 4,60 en € 4,40). 17 halal-producten zijn kopieën van gewone snacks. Frietmaten zijn 4 losse producten. 28 koude sauzen kosten bijna allemaal hetzelfde.</td><td>De kaart op de site wordt <b>herschikt naar hoe je een frituurbestelling samenstelt</b>, met samengevoegde rijen. Van 249 producten blijven ongeveer 175 rijen over, en de sauzen worden één naamlijst.</td></tr>
+  <tr><td>V4</td><td><b>Allergenen: 80 van de 249 producten hebben geen gegevens.</b> Daarvan zijn 24 dranken en cadeaubonnen; dus ongeveer 56 etenswaren zonder gegevens, waaronder de frieten en alle drie de glutenvrije producten. Er zijn ook tegenstrijdige gegevens: "Ketel Smash Burger Vegan" bevat ei, "Vegan mayonnaise" bevat vis en schaaldieren, de vleeskroket bevat pindanoten. Frituurvet en aparte friteuse zijn onbekend. In Unipage staan allergenen achter een link in het productvenster.</td><td>"Geen gegevens" moet overal anders getoond worden dan "geen allergenen". De dieetingang (glutenvrij, vegan, halal) is pas eerlijk als <span class="deptag">D3</span> en <span class="deptag">D4</span> beantwoord zijn.</td></tr>
+  <tr><td>V5</td><td><b>Unipage heeft vaste productlinks</b> (bv. <code>/item/zmgnp</code> opent de Ketelburger met "Voeg toe"). Verder: tijdsloten per 5 minuten, tot 5 dagen vooruit bestellen, servicekost € 0,70, online of bij afhalen betalen, groepsbestelling staat <b>uit</b> (het UX-onderzoek ging ervan uit dat ze aan stond), actie "3 Bicky's = 1 gratis".</td><td>Een product op de site kan rechtstreeks naar datzelfde product in Unipage springen. Kosten en tijdsloten kunnen vóór de overstap uitgelegd worden.</td></tr>
+</table>
+
+<!-- ============================================================ -->
+<h2 id="taken">2. Top tasks</h2>
+<p>Wie komt er? Vooral mensen uit Lochristi en de deelgemeenten, op gsm, die al weten wat De Ketel is (244 Google-reviews, veel vaste klanten) en vandaag beslissen wat ze eten. Een kleiner deel is nieuw (verhuisd, passant, via "frituur Lochristi"). Een kleine maar kwetsbare groep heeft een allergie of een dieet.</p>
+
+<h3>Situaties</h3>
+<table>
+  <tr><th>Code</th><th>Situatie</th><th>Hoe ze binnenkomen</th><th>Wat ze willen</th></tr>
+  <tr><td>S1</td><td>Vaste klant, 17–19 u, "we halen frieten"</td><td>Google op merknaam, bladwijzer, rechtstreeks</td><td>Open? Bestellen. Weten wanneer het klaar is.</td></tr>
+  <tr><td>S2</td><td>Gezin of groep, iemand verzamelt de bestelling</td><td>Link gedeeld in WhatsApp, site op gsm doorgegeven</td><td>Overzicht van de kaart met prijzen, iedereen kiest, één bestelling.</td></tr>
+  <tr><td>S3</td><td>Wil niet de deur uit (di–do avond)</td><td>Google "frituur leveren Lochristi", mond-aan-mond</td><td>Leveren ze bij mij, vanaf welk bedrag, hoe laat.</td></tr>
+  <tr><td>S4</td><td>Allergie, coeliakie, vegan of halal</td><td>Google op dieet + frituur, of via iemand die bestelt</td><td>Kan ik hier veilig eten: welke producten, welk vet, aparte friteuse.</td></tr>
+  <tr><td>S5</td><td>Nieuw in de buurt of passant</td><td>Google Maps, "frituur Lochristi"</td><td>Wat is speciaal hier, waar is het, kan ik parkeren.</td></tr>
+  <tr><td>S6</td><td>Bellen-klant (vaak ouder, of grote bestelling)</td><td>Zoekt het nummer</td><td>Nummer om op te tikken, welk nummer voor wat.</td></tr>
+</table>
+
+<h3>Taken, gerangschikt</h3>
+<p class="note">Frequentie: hoe vaak de taak voorkomt over alle bezoeken. Urgentie: wat het kost als het misloopt. Bewijs: UX-onderzoek deel 1.1 (labels A/B/C), SEO-onderzoek, eigen vondsten V1–V5.</p>
+<table>
+  <tr><th>#</th><th>Taak</th><th>Freq.</th><th>Urgentie</th><th>Bewijs of redenering</th></tr>
+  <tr><td>T1</td><td><b>Kan ik nu of vanavond bestellen?</b> (open of dicht, tot wanneer, afhalen en levering apart)</td><td class="c">zeer hoog</td><td class="c">hoog</td><td>"Open now"-zoekopdrachten verdubbelden (B). De uren zijn net gewijzigd (V2): wie op zaterdag uit gewoonte komt, of op maandag denkt dat het dicht is, moet het meteen zien.</td></tr>
+  <tr><td>T2</td><td><b>Bestellen via het juiste kanaal</b> (online afhalen, online leveren, bellen)</td><td class="c">zeer hoog</td><td class="c">hoog</td><td>55% bestelt binnen 15 min na de zin (A, Baymard). Het leverkanaal is nu onvindbaar (V1).</td></tr>
+  <tr><td>T3</td><td><b>Kiezen uit de kaart, met prijzen</b> (alleen of voor een groep)</td><td class="c">hoog</td><td class="c">midden</td><td>59% haakte al af omdat menu of uren niet te vinden waren (C). Geen concurrent in Lochristi heeft een leesbaar menu met prijzen (SEO 1.3).</td></tr>
+  <tr><td>T4</td><td><b>Veilig eten met allergie of dieet</b></td><td class="c">laag</td><td class="c">zeer hoog</td><td>Wettelijk verplicht (A, FAVV). 56 etenswaren zonder gegevens (V4). Coeliakie hangt af van de friteuse (A, Coeliac UK).</td></tr>
+  <tr><td>T5</td><td><b>Bellen</b> (vraag, grote bestelling, wijziging)</td><td class="c">midden</td><td class="c">midden</td><td>70% van mobiele zoekers belt vanuit de zoekresultaten (B). Twee nummers (V1).</td></tr>
+  <tr><td>T6</td><td><b>Erheen gaan: adres, route, parkeren</b></td><td class="c">midden</td><td class="c">laag</td><td>Wie rijdt, gebruikt meestal Google Maps rechtstreeks; op de site volstaat een sprong naar het bedrijfsprofiel en een parkeerregel.</td></tr>
+  <tr><td>T7</td><td><b>Weten of het goed is</b> (wat maken ze zelf, reviews)</td><td class="c">laag</td><td class="c">laag</td><td>Reviews worden op Google gelezen (C). Op de site werkt dit beter als eigenschap van producten ("zelf gemaakt") dan als apart blok.</td></tr>
+  <tr><td>T8</td><td><b>Cadeaubon kopen</b></td><td class="c">zeer laag</td><td class="c">laag</td><td>5 producten in Unipage. Eén regel en een link volstaan.</td></tr>
+</table>
+<p><b>Conclusie</b>: T1 en T2 horen samen (je wil weten of het kan, en dan meteen doen). T3 is de reden om een eigen site te hebben in plaats van enkel Unipage. T4 is klein in aantal maar mag nooit fout gaan. T6–T8 krijgen geen eigen hoofdplaats.</p>
+
+<!-- ============================================================ -->
+<h2 id="concepten">3. Drie structuurconcepten, vergeleken</h2>
+
+<h3>Concept A: De voordeur (bestellen eerst, dunne site)</h3>
+<p>De site is een verdeelstation. Eén scherm: status, drie kanalen, praktische info. Het menu staat enkel in Unipage.</p>
+<div class="zones">
+  <div class="zone"><div class="zh">Pagina's</div>
+    <div class="zr"><code>/</code> status + kanalen + adres + uren</div>
+    <div class="zr"><code>/allergenen/</code> verplichte info</div>
+    <div class="zr">Menu: extern, Unipage</div></div>
+  <div class="zone"><div class="zh">Navigatie</div>
+    <div class="zr"><span class="lbl">altijd bereikbaar</span>Afhalen · Leveren · Bellen</div>
+    <div class="zr"><span class="lbl">nav</span>geen; alles staat op één scherm</div>
+    <div class="zr"><span class="lbl">mobiel = desktop</span>zelfde scherm, breder</div></div>
+</div>
+
+<h3>Concept B: De kaart is de site (menu als homepage)</h3>
+<p>De homepage <i>is</i> de kaart, met bovenaan een strook "vandaag" (status en kanalen). Alles wat geen eten is, staat op één pagina "Praktisch". Allergenen en dieet krijgen een eigen pagina.</p>
+<div class="zones">
+  <div class="zone"><div class="zh">Pagina's</div>
+    <div class="zr"><code>/</code> vandaag + volledige kaart</div>
+    <div class="zr"><code>/praktisch/</code> uren, levering, afhalen, route, bellen</div>
+    <div class="zr"><code>/allergenen/</code> dieet + allergenentabel</div></div>
+  <div class="zone"><div class="zh">Navigatie</div>
+    <div class="zr"><span class="lbl">altijd bereikbaar</span>Bestellen (kiest kanaal) · Bellen</div>
+    <div class="zr"><span class="lbl">nav, altijd zichtbaar</span>Kaart · Praktisch · Allergenen</div>
+    <div class="zr"><span class="lbl">in de kaart</span>inhoud van de kaart met sprongen</div></div>
+</div>
+
+<h3>Concept C: Eén pagina met nutsbalk</h3>
+<p>Alles op één lange pagina: vandaag, kaart (rubrieken dicht), allergenen, praktisch. Een vaste balk met Bestellen · Bellen · Route. Geen tweede pagina.</p>
+<div class="zones">
+  <div class="zone"><div class="zh">Pagina's</div>
+    <div class="zr"><code>/</code> alles, met ankers (#kaart, #praktisch, #allergenen)</div></div>
+  <div class="zone"><div class="zh">Navigatie</div>
+    <div class="zr"><span class="lbl">altijd bereikbaar</span>Bestellen · Bellen · Route</div>
+    <div class="zr"><span class="lbl">nav</span>ankers naar de secties</div></div>
+</div>
+
+<h3>Vergelijking tegen de top tasks</h3>
+<p class="note">++ sterk · + goed · 0 neutraal · – zwak</p>
+<table>
+  <tr><th>Taak</th><th>A Voordeur</th><th>B Kaart is de site</th><th>C Eén pagina</th></tr>
+  <tr><td>T1 Kan ik nu bestellen?</td><td class="c">++</td><td class="c">++ (strook boven de kaart)</td><td class="c">++</td></tr>
+  <tr><td>T2 Bestellen via juist kanaal</td><td class="c">++ (1 tik)</td><td class="c">++ (1 tik, of 2 als beide kanalen open zijn)</td><td class="c">++</td></tr>
+  <tr><td>T3 Kiezen uit de kaart</td><td class="c">– (Unipage: rommelige rubrieken, dubbels, geen dieetweg)</td><td class="c">++ (0 tikken, herschikt, vindbaar in Google)</td><td class="c">0 (kaart dicht in een lange pagina, gedeeld met al de rest)</td></tr>
+  <tr><td>T4 Allergie en dieet</td><td class="c">0 (aparte pagina, maar niet bij de producten)</td><td class="c">++ (bij elk product + eigen pagina)</td><td class="c">+ (bij elk product, maar ver onderaan)</td></tr>
+  <tr><td>T5 Bellen</td><td class="c">++</td><td class="c">++</td><td class="c">++</td></tr>
+  <tr><td>T6 Route en parkeren</td><td class="c">++</td><td class="c">+ (1 tik naar Praktisch)</td><td class="c">+ (scrollen of anker)</td></tr>
+  <tr><td>Vindbaarheid (SEO)</td><td class="c">– (geen inhoud, menu op ander domein)</td><td class="c">++ (kaart met prijzen in HTML op de home, de kans uit het SEO-onderzoek)</td><td class="c">0 (alles op één URL, geen eigen pagina voor uren of allergenen)</td></tr>
+  <tr><td>Onderhoud</td><td class="c">++</td><td class="c">+ (kaart komt automatisch uit Unipage, zie K0)</td><td class="c">+</td></tr>
+  <tr><td>Grootste risico</td><td>De site voegt niets toe aan wat Google en Unipage al doen; menu en allergenen blijven zwak.</td><td>Een lange home. Opgevangen doordat de kaart compact is (±175 rijen, sauzen als naamlijst) en de inhoud bovenaan elke rubriek bereikbaar maakt.</td><td>Een pagina van tientallen schermen; elke vraag is "ergens onderaan"; delen van "de kaart" of "de uren" kan niet als aparte link.</td></tr>
+</table>
+
+<!-- ============================================================ -->
+<h2 id="keuze">4. Aanbeveling: Concept B, "de kaart is de site"</h2>
+<div class="rec">
+  <p><b>De homepage is de kaart. Erboven staat één strook "vandaag" die zegt wat nu kan (afhalen, leveren, bellen) en je meteen naar het juiste kanaal stuurt.</b> Al de rest dat geen eten is, staat op één pagina "Praktisch". Allergenen en dieet krijgen een eigen pagina, omdat die vraag te belangrijk is om onderaan te verdwijnen.</p>
+  <p>Waarom: de vaste klant (S1) bestelt in 1 tik zonder iets te lezen. Wie twijfelt (S2, S5) zit al in de kaart zonder te zoeken naar een knop "menu". De site doet de twee dingen die Unipage niet kan: <b>tussen afhalen en leveren kiezen</b> en <b>de kaart leesbaar maken</b>. Al de rest (winkelmand, tijdslot, betalen) laat hij aan Unipage.</p>
+  <p>Wat het oude plan had en dit niet: geen fotopagina, geen "over ons", geen "wat we maken", geen "huisspecialiteiten"-strook, geen afsluitend "Honger gekregen?"-blok. Zie <a href="#weg">deel 12</a>.</p>
+</div>
+
+<!-- ============================================================ -->
+<h2 id="sitemap">5. Sitemap en URL's</h2>
+<ul class="tree">
+  <li><span class="node">/</span> Vandaag + Kaart <span class="note">(home, H-blokken, K-rubrieken)</span>
+    <ul>
+      <li><span class="node">/praktisch/</span> Uren, afhalen, levering, route, bellen <span class="note">(P-blokken)</span>
+        <ul>
+          <li><code>#uren</code> · <code>#afhalen</code> · <code>#levering</code> · <code>#route</code> · <code>#bellen</code> · <code>#cadeaubon</code></li>
+        </ul>
+      </li>
+      <li><span class="node">/allergenen/</span> Allergenen en dieet <span class="note">(A-blokken)</span>
+        <ul>
+          <li><code>#glutenvrij</code> · <code>#vegetarisch-vegan</code> · <code>#halal</code> · <code>#tabel</code></li>
+        </ul>
+      </li>
+      <li><span class="node">/privacy/</span> enkel in de voet</li>
+      <li><span class="node ext">de-ketel.unipage.eu</span> afhalen (extern, zelfde tabblad); per product <code>/item/&lt;id&gt;</code></li>
+      <li><span class="node ext">de-ketel-delivery.unipage.eu</span> leveren (extern, zelfde tabblad) <span class="deptag">D2</span></li>
+      <li><span class="node ext">tel:+32477943116</span> · <span class="node ext">tel:+3293360050</span> <span class="deptag">D2</span></li>
+      <li><span class="node ext">Google Maps bedrijfsprofiel</span> route</li>
+      <li><span class="node gone">/fotos/</span> 301 → <code>/</code></li>
+      <li><span class="node gone">/contact/</span> 301 → <code>/praktisch/</code></li>
+      <li><span class="node gone">/hello-world/ · /sample-page/ · /category/uncategorized/</span> 301 → <code>/</code></li>
+    </ul>
+  </li>
+</ul>
+<p class="note">Ankers op de home voor de kaart: <code>/#friet</code>, <code>/#sauzen</code>, <code>/#ketel-specials</code>, <code>/#snacks</code>, <code>/#burgers</code>, <code>/#uit-de-ketel</code>, <code>/#salades-broodjes</code>, <code>/#voor-de-groep</code>, <code>/#zoet-drinken</code>. Kort en stabiel, zodat ze gedeeld en vanuit Google gelinkt kunnen worden.</p>
+<p class="note">Bewust 3 pagina's (plus privacy). Elke extra pagina zou een vraag verplaatsen die nu op de plek staat waar ze gesteld wordt.</p>
+
+<!-- ============================================================ -->
+<h2 id="nav">6. Navigatie mobiel en desktop</h2>
+<p>Drie lagen. Ze zijn op elke pagina gelijk, zodat niemand moet zoeken.</p>
+
+<div class="zones">
+  <div class="zone"><div class="zh">Mobiel (390 px)</div>
+    <div class="zr"><span class="lbl">G1 kop, bovenaan, scrolt mee weg en komt terug bij omhoog scrollen</span>Naam "De Ketel" (naar <code>/</code>) · één statuszin, bv. "Afhalen tot 21:00" of "Dicht, morgen 12:00"</div>
+    <div class="zr"><span class="lbl">G2 paginalinks, onder de kop, altijd zichtbaar, geen hamburger</span>Kaart · Praktisch · Allergenen</div>
+    <div class="zr"><span class="lbl">G3 actiezone, vast onderaan in duimbereik</span>Bestellen (zie kanaallogica) · Bellen</div>
+    <div class="zr"><span class="lbl">in de kaart</span>de inhoud van de kaart (H3) bovenaan; elke rubriekkop is een terugsprong naar die inhoud</div>
+  </div>
+  <div class="zone"><div class="zh">Desktop (1280 px+)</div>
+    <div class="zr"><span class="lbl">G1 + G2 + G3 in één kopregel, vast</span>Naam · statuszin · Kaart · Praktisch · Allergenen · Bellen (nummer voluit) · Bestellen</div>
+    <div class="zr"><span class="lbl">in de kaart</span>de inhoud van de kaart blijft naast de lijst staan (kolom), met de rubriek waar je nu bent aangeduid</div>
+    <div class="zr"><span class="lbl">verschil met mobiel</span>geen actiezone onderaan; nummer voluit in de kop, want op desktop bel je met een ander toestel</div>
+  </div>
+</div>
+
+<h3>Waarom deze drie links, en geen "Menu · Foto's · Contact"</h3>
+<ul>
+  <li><b>Kaart</b> in plaats van "Menu": "menu" betekent op een gsm ook "het navigatiemenu". "Kaart" is wat je in een frituur zegt. Te testen.</li>
+  <li><b>Praktisch</b> in plaats van "Contact": de pagina gaat over uren, afhalen, levering en route, niet over een contactformulier. Te testen tegen "Uren en info".</li>
+  <li><b>Allergenen</b> als eigen link: wie een allergie heeft, moet dat woord zien zonder te zoeken. Het is ook de wettelijke "duidelijke vermelding waar de info te vinden is" (FAVV).</li>
+  <li><b>Bestellen</b> en <b>Bellen</b> zijn geen paginalinks maar acties. Ze staan apart, op de plek waar de duim zit.</li>
+</ul>
+
+<h3>Kanaallogica achter "Bestellen"</h3>
+<p>Eén woord, maar wat erachter zit hangt af van dag en uur. De status komt uit één urenbestand met de bevestigde uren (ma–do 12:00–21:00, vr 13:00–21:00, za–zo dicht), in Belgische tijd. De leveruren zijn nog niet bevestigd (<span class="deptag">D2</span>).</p>
+<table>
+  <tr><th>Moment (afhaaluren bevestigd; leveruren zie D2)</th><th>Statuszin in G1</th><th>"Bestellen" doet</th><th>Tikken tot Unipage</th></tr>
+  <tr><td>Afhalen open, levering niet (ma–do vanaf 12:00, vr vanaf 13:00, behalve de leveravonden)</td><td>Afhalen tot 21:00</td><td>gaat rechtstreeks naar de afhaalwinkel</td><td class="c">1</td></tr>
+  <tr><td>Afhalen en levering open (di–do vanaf 18:00)</td><td>Afhalen tot 21:00 · leveren tot [uur, D2]</td><td>toont de twee kanalen met hun voorwaarde (leveren vanaf € 25), dan kies je</td><td class="c">2</td></tr>
+  <tr><td>Voor de opening op een open dag</td><td>Open vanaf 12:00 (vrijdag 13:00)</td><td>afhaalwinkel, voor een tijdslot vanaf de opening (vooruit bestellen kan tot 5 dagen)</td><td class="c">1</td></tr>
+  <tr><td>Gesloten (avond, weekend, vakantie)</td><td>Dicht in het weekend, maandag open vanaf 12:00 / Vakantie tot [datum]</td><td>vermeldt dat je vooruit bestelt voor het volgende open moment, en gaat dan naar de afhaalwinkel</td><td class="c">1</td></tr>
+  <tr><td>Laatste 20 minuten voor sluiten</td><td>Nog open tot 21:00 (nog 15 min)</td><td>afhaalwinkel; de zin waarschuwt dat het laatste tijdslot bijna voorbij is</td><td class="c">1</td></tr>
+</table>
+<p class="note">Zonder JavaScript: "Bestellen" gaat naar <code>/praktisch/#afhalen</code>, waar beide kanalen staan. De status valt weg; de urentabel blijft.</p>
+
+<!-- ============================================================ -->
+<h2 id="paginas">7. Blokken per pagina</h2>
+<p class="note">Per blok: wat erin staat · welke taak het dient · de hoofdactie (en eventueel tweede actie). Volgorde = prioriteit van boven naar onder. Gestreepte vakken horen bij het blok erboven.</p>
+
+<h3>Terugkerend op elke pagina (G)</h3>
+<ul class="blocks">
+  <li class="blk"><span class="id">G1</span><div class="t">Kop: naam + statuszin</div><div class="w">"De Ketel" (link naar de kaart) en één zin status uit de kanaallogica. Tik op de statuszin gaat naar <code>/praktisch/#uren</code>.</div><div class="a"><b>Taak</b> T1 · <b>Actie</b> geen eigen actie; status is info</div></li>
+  <li class="blk"><span class="id">G2</span><div class="t">Paginalinks</div><div class="w">Kaart · Praktisch · Allergenen. Huidige pagina aangeduid in tekst, niet enkel met kleur.</div><div class="a"><b>Taak</b> T3, T4, T6 · <b>Actie</b> navigeren</div></li>
+  <li class="blk"><span class="id">G3</span><div class="t">Actiezone: Bestellen · Bellen</div><div class="w">Bestellen volgt de kanaallogica. Bellen: het afhaalnummer; tussen 18:00 en sluiten op leverdagen vraagt het welk nummer (afhalen of levering). Onder Bestellen een korte zin waar je terechtkomt: "Je bestelt in onze bestelmodule (Unipage)".</div><div class="a"><b>Taak</b> T2, T5 · <b>Actie</b> hoofd: Bestellen · tweede: Bellen</div></li>
+  <li class="blk"><span class="id">G4</span><div class="t">Voet</div><div class="w">Naam, adres, nummers als tekst (NAP, overal identiek). Uren in één regel per kanaal. Facebook. Privacy. "Prijzen komen rechtstreeks uit onze bestelmodule, bijgewerkt op [datum]."</div><div class="a"><b>Taak</b> T1, T5, vertrouwen en SEO · <b>Actie</b> geen</div></li>
+</ul>
+
+<h3>Home <code>/</code>: Vandaag + Kaart (H)</h3>
+<ul class="blocks">
+  <li class="blk"><span class="id">H1</span><div class="t">Vandaag</div><div class="w">Paginatitel (de enige H1): "Frituur De Ketel, Lochristi". Daaronder per kanaal één regel met status en voorwaarde:<br>Afhalen: open tot 21:00 · klaar in tijdsloten van 5 min<br>Leveren: vanavond vanaf 18:00 tot [uur, D2], vanaf € 25 (enkel op leverdagen; anders "volgende levering: dinsdag")<br>Bellen: nummer voluit<br>Uitzondering (vakantie, feestdag) staat hier als eerste regel, met data. Tijdelijk (de eerste maanden vanaf december 2026) ook de wijziging zelf: "Nieuw: nu ook open op maandag en dinsdag, in het weekend gesloten." Vaste klanten kennen de oude uren, en Google toont ze misschien nog.</div><div class="a"><b>Taak</b> T1, T2, T5 · <b>Actie</b> hoofd: Bestel om af te halen · tweede: Laten leveren (enkel als het kan) · Bellen</div></li>
+  <li class="blk dep"><span class="id">H1</span><div class="t">Afhankelijk van</div><div class="w">Afhaaluren: bevestigd, geen blokkade. <span class="deptag">D1</span> dezelfde uren ook in Unipage en Google, anders spreekt de site de bestelmodule tegen · <span class="deptag">D2</span> leveruren, en blijft levering bestaan, via welk nummer</div></li>
+  <li class="blk"><span class="id">H2</span><div class="t">Wat er eigen is aan De Ketel (één zin)</div><div class="w">Eén zin, geen sectie: verse frieten, kroketjes zelf gemaakt, stoofvlees van varkenswangetjes, Ierse burgers. Dient de nieuwe bezoeker en Google ("frituur Lochristi", "stoofvlees"). Wat ze zelf maken, staat verder bij de producten (label "zelf gemaakt").</div><div class="a"><b>Taak</b> T7, SEO · <b>Actie</b> geen</div></li>
+  <li class="blk"><span class="id">H3</span><div class="t">Inhoud van de kaart</div><div class="w">De 9 rubrieken van de kaart (K1–K9) als lijst met sprong, met het aantal per rubriek. Daaronder twee regels uitleg: "Tik een product om het meteen te bestellen" en "Prijzen komen live uit onze bestelmodule". Plus: zoeken op naam (voor wie "bicky" of "pens" zoekt; te testen of het gebruikt wordt).</div><div class="a"><b>Taak</b> T3 · <b>Actie</b> sprong naar rubriek</div></li>
+  <li class="blk"><span class="id">H4</span><div class="t">Allergieregel</div><div class="w">Eén vaste regel boven de producten: "Bij elk product staat wat erin zit. Staat er 'niet gekend', vraag het ons voor je bestelt: [nummer]. Glutenvrij, vegan of halal: zie Allergenen." Recepten kunnen wijzigen.</div><div class="a"><b>Taak</b> T4 · <b>Actie</b> naar <code>/allergenen/</code> · Bellen</div></li>
+  <li class="blk"><span class="id">H5</span><div class="t">De kaart (K1–K9)</div><div class="w">Alle producten, herschikt. Volledige uitwerking in <a href="#kaart">deel 8</a>. Elke rubriek is een H2 met anker.</div><div class="a"><b>Taak</b> T3, T4 · <b>Actie</b> per product: bestel dit product (springt naar het product in Unipage)</div></li>
+  <li class="blk sub"><span class="id">K1</span><div class="t">Friet</div><div class="w">Eén rij met de 4 maten en prijzen, plus kroketjes per stuk.</div></li>
+  <li class="blk sub"><span class="id">K2</span><div class="t">Sauzen</div><div class="w">Koude sauzen als naamlijst met één prijs, warme sauzen apart.</div></li>
+  <li class="blk sub"><span class="id">K3</span><div class="t">Friet van De Ketel</div><div class="w">Volledige frietmaaltijden: Julientje, Romboutje, Ketelbekske, Pens 'n Fries, shoarma friet, shoarma veggie.</div></li>
+  <li class="blk sub"><span class="id">K4</span><div class="t">Snacks</div><div class="w">Ongeveer 70 rijen in 7 soorten (zie deel 8).</div></li>
+  <li class="blk sub"><span class="id">K5</span><div class="t">Burgers</div><div class="w">Bicky's · Ierse burgerplaten · kip, vis en vegan · klassiek.</div></li>
+  <li class="blk sub"><span class="id">K6</span><div class="t">Uit de ketel en schotels</div><div class="w">Stoofvlees, vol-au-vent, balletjes, kipsatés; daarna de schotels.</div></li>
+  <li class="blk sub"><span class="id">K7</span><div class="t">Salades en broodjes</div></li>
+  <li class="blk sub"><span class="id">K8</span><div class="t">Voor de groep</div><div class="w">Kip bucket, borrelplank, veggie borrelplank; de lopende actie (3 Bicky's, 1 gratis) als regel.</div></li>
+  <li class="blk sub"><span class="id">K9</span><div class="t">Zoet, drinken en extra's</div><div class="w">Sweets, dranken (als naamlijst per prijs), extra's (eitje, préparé, mosselen in 't zuur). Cadeaubon als één regel met link.</div></li>
+</ul>
+
+<h3>Praktisch <code>/praktisch/</code> (P)</h3>
+<p class="note">Elke vraag die vroeger in een "FAQ" zou staan, staat hier bij het onderwerp waar ze over gaat. Geen aparte FAQ-sectie.</p>
+<ul class="blocks">
+  <li class="blk"><span class="id">P1</span><div class="t">Openingsuren <code>#uren</code></div><div class="w">Paginatitel: "Uren, afhalen en levering". Twee weektabellen naast of onder elkaar: afhalen en leveren. Vandaag aangeduid in woorden. Gesloten dagen voluit. Uitzonderingen (vakantie, feestdagen) bovenaan, met data.</div><div class="a"><b>Taak</b> T1 · <b>Actie</b> geen (de actiezone G3 blijft)</div></li>
+  <li class="blk dep"><span class="id">P1</span><div class="t">Afhankelijk van</div><div class="w">Afhaaluren bevestigd (ma–do 12:00–21:00, vr 13:00–21:00, za–zo dicht). <span class="deptag">D1</span> Google-bedrijfsprofiel en Unipage moeten dezelfde uren krijgen. <span class="deptag">D2</span> de levertabel hangt af van de bevestiging van de leveruren.</div></li>
+  <li class="blk"><span class="id">P2</span><div class="t">Online afhalen: hoe het gaat <code>#afhalen</code></div><div class="w">Wat er na de klik gebeurt, in 4 korte regels: je kiest een dag (tot 5 dagen vooruit) en een tijdslot van 5 minuten · je betaalt online of bij het afhalen · servicekost € 0,70 · je haalt af aan de toog op Dorp-Oost 42.</div><div class="a"><b>Taak</b> T2 · <b>Actie</b> Bestel om af te halen</div></li>
+  <li class="blk"><span class="id">P3</span><div class="t">Levering <code>#levering</code></div><div class="w">Wanneer (dagen en uren), vanaf welk bedrag (€ 25), waar (gemeenten of postcodes), hoe het uur werkt ("het uur dat je kiest is het uur dat we vertrekken"), apart nummer, kosten.</div><div class="a"><b>Taak</b> T2 (S3) · <b>Actie</b> Laten leveren</div></li>
+  <li class="blk dep"><span class="id">P3</span><div class="t">Afhankelijk van</div><div class="w"><span class="deptag">D2</span> leverzone, leverkost, en of de leverwinkel echt actief blijft. Zonder bevestiging valt P3 weg en verdwijnt "leveren" uit H1 en G3.</div></li>
+  <li class="blk"><span class="id">P4</span><div class="t">Adres, route en parkeren <code>#route</code></div><div class="w">Dorp-Oost 42, 9080 Lochristi. Link naar het Google-bedrijfsprofiel (niet enkel naar het adres). Waar je even kan stoppen, fietsen. Terras: kan je er eten, ook met eten van hier? Eén zin voor wie uit Zaffelare, Zeveneken, Beervelde of Destelbergen komt (lokale SEO, geen aparte pagina's). Kaart enkel na klik (geen cookies vooraf).</div><div class="a"><b>Taak</b> T6 · <b>Actie</b> Route in Google Maps</div></li>
+  <li class="blk dep"><span class="id">P4</span><div class="t">Afhankelijk van</div><div class="w"><span class="deptag">D5</span> parkeren, terras, ter plaatse eten</div></li>
+  <li class="blk"><span class="id">P5</span><div class="t">Bellen en andere vragen <code>#bellen</code></div><div class="w">Welk nummer voor wat (afhalen, levering). Wanneer bellen zinvol is: grote bestelling, allergie, iets wijzigen. Betaalmiddelen (cash, Bancontact, maaltijdcheques?). Facebook voor nieuws. Eén mailadres.</div><div class="a"><b>Taak</b> T5 · <b>Actie</b> Bellen</div></li>
+  <li class="blk dep"><span class="id">P5</span><div class="t">Afhankelijk van</div><div class="w"><span class="deptag">D2</span> nummers · <span class="deptag">D5</span> betaalmiddelen · twee mailadressen in omloop (veerledw@hotmail.com op de oude site, frituurdeketel@gmail.com in Unipage)</div></li>
+  <li class="blk"><span class="id">P6</span><div class="t">Cadeaubon <code>#cadeaubon</code></div><div class="w">Twee regels: bedragen (€ 15 tot € 50), te kopen in de bestelmodule, hoe je hem gebruikt.</div><div class="a"><b>Taak</b> T8 · <b>Actie</b> Koop een cadeaubon (Unipage)</div></li>
+</ul>
+
+<h3>Allergenen <code>/allergenen/</code> (A)</h3>
+<ul class="blocks">
+  <li class="blk"><span class="id">A1</span><div class="t">Hoe het hier zit</div><div class="w">Paginatitel: "Allergenen en dieet". Eerlijk en kort: in welk vet we bakken; of er een aparte friteuse is voor glutenvrij; wat "glutenvrij" hier betekent (zonder gluten als ingrediënt, of veilig voor coeliakie); dat recepten kunnen wijzigen; bel voor je bestelt bij twijfel.</div><div class="a"><b>Taak</b> T4 · <b>Actie</b> Bellen</div></li>
+  <li class="blk dep"><span class="id">A1</span><div class="t">Afhankelijk van (blokkerend)</div><div class="w"><span class="deptag">D4</span> frituurvet en friteuse. Zonder dit antwoord mag de site geen "glutenvrij", "vegan" of "halal" beloven, alleen "producten zonder gluten als ingrediënt" enz.</div></li>
+  <li class="blk"><span class="id">A2</span><div class="t">Glutenvrij <code>#glutenvrij</code></div><div class="w">De producten zonder gluten (de 3 glutenvrije plus wat volgens de gegevens geen gluten bevat), met de friteusezin bovenaan. Elk product met sprong naar zijn plaats op de kaart.</div><div class="a"><b>Taak</b> T4 · <b>Actie</b> product bestellen of Bellen</div></li>
+  <li class="blk"><span class="id">A3</span><div class="t">Vegetarisch en vegan <code>#vegetarisch-vegan</code></div><div class="w">Twee lijsten, apart (vegan is strenger). Producten met tegenstrijdige gegevens (vegan maar met ei) staan hier <b>niet</b> tot ze nagekeken zijn.</div><div class="a"><b>Taak</b> T4 · <b>Actie</b> idem</div></li>
+  <li class="blk"><span class="id">A4</span><div class="t">Halal <code>#halal</code></div><div class="w">De halal-producten. Benoemd als "halal snacks", niet als "halal frituur", tot D4 beantwoord is.</div><div class="a"><b>Taak</b> T4 · <b>Actie</b> idem</div></li>
+  <li class="blk"><span class="id">A5</span><div class="t">Allergenentabel <code>#tabel</code></div><div class="w">Alle producten × 14 allergenen, in de volgorde van de kaart. Drie toestanden per cel, in woorden: bevat · bevat niet · niet gekend. Een product zonder gegevens krijgt op de hele rij "niet gekend, vraag het ons", nooit lege cellen.</div><div class="a"><b>Taak</b> T4 (en de wettelijke plicht) · <b>Actie</b> geen</div></li>
+  <li class="blk dep"><span class="id">A5</span><div class="t">Afhankelijk van</div><div class="w"><span class="deptag">D3</span> allergenen voor ±56 etenswaren zonder gegevens, en de tegenstrijdige gegevens nakijken. In te vullen in Unipage zelf, zodat site en bestelmodule hetzelfde zeggen.</div></li>
+</ul>
+
+<h3>Privacy <code>/privacy/</code></h3>
+<p>Enkel tekst: welke gegevens, kaart pas na klik, Unipage als externe bestelmodule. Enkel gelinkt vanuit de voet.</p>
+
+<!-- ============================================================ -->
+<h2 id="kaart">8. De kaart: 249 producten ordenen</h2>
+
+<h3>Uitgangspunt</h3>
+<p>Een frituurbestelling bouw je in lagen: <b>friet → saus → iets erbij</b>, of je kiest een <b>volledige maaltijd</b> (burgerplaat, schotel, stoofvlees). De kaart volgt die volgorde. Dieet (veggie, glutenvrij, halal) is <b>geen rubriek</b> maar een eigenschap van een product: in Unipage staan dezelfde producten daardoor tot drie keer.</p>
+
+<ul class="blocks">
+  <li class="blk"><span class="id">K0</span><div class="t">Bron en onderhoud</div><div class="w">De kaart wordt gemaakt uit het openbare menubestand van Unipage (<code>de-ketel.unipage.eu/menu.md</code>) bij elke publicatie, of elke nacht. Prijzen en producten komen dus altijd uit Unipage. De site houdt enkel een indelingstabel bij (product → rubriek → soort). Een nieuw product dat nog niet ingedeeld is, komt onderaan zijn Unipage-rubriek terecht, zodat niets verdwijnt. Geen "prijzen onder voorbehoud": de prijzen kloppen per definitie.</div><div class="a"><b>Dient</b> T3 (juiste prijzen) en onderhoud</div></li>
+</ul>
+
+<h3>Rubrieken, volgorde en wat erin gaat</h3>
+<table>
+  <tr><th>Code</th><th>Rubriek</th><th>Wat erin gaat (Unipage-rubrieken)</th><th>Rijen</th><th>Waarom deze plaats</th></tr>
+  <tr><td>K1</td><td>Friet</td><td>Frieten (4 maten) + verse aardappelkroketjes</td><td class="c">2</td><td>Bijna elke bestelling begint hier.</td></tr>
+  <tr><td>K2</td><td>Sauzen</td><td>Sauzen (28) + Warme sauzen (5), zonder "Stoofvlees" (gaat naar K6)</td><td class="c">±10 + naamlijst</td><td>De keuze die bij de friet hoort.</td></tr>
+  <tr><td>K3</td><td>Friet van De Ketel</td><td>Julientje, Romboutje, Ketelbekske, Pens 'n Fries (uit Frieten), shoarma friet, shoarma veggie (uit Schotels)</td><td class="c">6</td><td>De eigen frietmaaltijden. Dit is wat De Ketel onderscheidt; het staat dus vóór de lange snacklijst, maar na de basis.</td></tr>
+  <tr><td>K4</td><td>Snacks</td><td>Snacks (54) + Bouletten (8) + Satés (5) + Kroketten (12) + Veggie snacks (19) + Halal snacks (17), ontdubbeld</td><td class="c">±70</td><td>Wat je bij de friet neemt. Grootste rubriek, dus onderverdeeld.</td></tr>
+  <tr><td>K5</td><td>Burgers</td><td>Burgers (24)</td><td class="c">±21</td><td>Tweede grote maaltijdkeuze.</td></tr>
+  <tr><td>K6</td><td>Uit de ketel en schotels</td><td>Vers uit de ketel (4) + Schotels (6, zonder shoarma) + Duo van kroketten</td><td class="c">±11</td><td>Warme maaltijden, vaak voor het gezin.</td></tr>
+  <tr><td>K7</td><td>Salades en broodjes</td><td>Salades (10) + Broodjes (6)</td><td class="c">16</td><td>Wie geen friet wil.</td></tr>
+  <tr><td>K8</td><td>Voor de groep</td><td>Kip bucket, borrelplank, veggie borrelplank, actie 3 Bicky's</td><td class="c">3 + actie</td><td>Groepsbestellingen (S2). Groepsbestelling in Unipage staat uit, dus dit is wat er is.</td></tr>
+  <tr><td>K9</td><td>Zoet, drinken en extra's</td><td>Sweets (6), Dranken (19), Extra's (4), Cadeaubon (5)</td><td class="c">±12 + naamlijst</td><td>Wat je op het einde toevoegt.</td></tr>
+</table>
+
+<h3>Onderverdeling van K4 Snacks (±70 rijen)</h3>
+<table>
+  <tr><th>Soort</th><th>Voorbeelden</th></tr>
+  <tr><td>Frikandellen en worsten</td><td>frikandel, XXL, mammoetworst, lookworst, paardenlookworst, bockworst, cervela's uit de Kempen</td></tr>
+  <tr><td>Gehakt en vlees</td><td>viandel, mexicano, boulet en bouletten uit de Kempen (incl. Boulet De Ketel), berepoot, ribster, lucifer, vuurvreter</td></tr>
+  <tr><td>Kip</td><td>kipcorn, kipkrokant, chix, nuggets, hotwings, knorkip, kippenboutjes, Belcanto crunch</td></tr>
+  <tr><td>Kroketten</td><td>vleeskroket, kaaskroket, garnaalkroket, goulash, bitterballen, bami, ambachtelijke mini-kroketjes (scampi, gamba, chorizo, beer and chicken)</td></tr>
+  <tr><td>Kaas en veggie</td><td>kaassoufflé, kaasballetjes, mozzarella sticks, kaashartjes, uiringen, vlammetjes, falafel, broccoli nuggets, veggie-versies</td></tr>
+  <tr><td>Vis</td><td>calamares, kibbeling, fish'n cheesio</td></tr>
+  <tr><td>Satés en stokken</td><td>saté, kipsaté, Ardeense saté, sitostick, ketelstok</td></tr>
+</table>
+<p class="note">Op mobiel zijn de soortkoppen binnen K4 de tussenstappen in de inhoud (H3): je springt naar "Kip" zonder door 70 rijen te scrollen.</p>
+
+<h3>Regels die rijen samenvoegen</h3>
+<table>
+  <tr><th>Regel</th><th>Voorbeeld</th><th>Effect</th></tr>
+  <tr><td><b>Maten op één rij</b></td><td>Friet: mini € 3,40 · klein € 4,00 · middel € 4,40 · groot € 5,20</td><td>4 producten → 1 rij</td></tr>
+  <tr><td><b>"Speciaal" als tweede prijs op dezelfde rij</b></td><td>Frikandel € 2,60 · speciaal € 3,60. Uitleg van "speciaal" één keer bovenaan K4.</td><td>±12 paren → 12 rijen</td></tr>
+  <tr><td><b>Halal als eigenschap, niet als kopie</b></td><td>Kipcorn · "ook halal". Als de halal-versie een andere prijs heeft (Nuggets € 4,30, Nuggets H € 4,00), staat die erbij.</td><td>17 kopieën weg</td></tr>
+  <tr><td><b>Dubbels samen</b></td><td>Kaaskroket stond in Kroketten én Veggie snacks; komt één keer, met label "vegetarisch".</td><td>10 dubbels weg <span class="deptag">D6</span> (prijzen verschillen)</td></tr>
+  <tr><td><b>Sauzen als naamlijst per prijs</b></td><td>"€ 1,30: mayonaise, Ketelsaus, joppie, andalouse, …" en "€ 1,20: ketchup, mosterd, bicky". Uitzonderingen apart (tartare € 1,50, pickles € 1,40). Warme sauzen elk op een eigen rij met prijs.</td><td>28 rijen → 3 regels</td></tr>
+  <tr><td><b>Dranken idem</b></td><td>"Blik € 2,50: cola, cola zero, fanta, …" · "€ 3,50: flesje cola, Red Bull, Monster, Nalu"</td><td>19 rijen → 3 regels</td></tr>
+  <tr><td><b>Eenheid in de rij</b></td><td>"Calamares, 6 stuks". "Aardappelkroketje, per stuk".</td><td>geen extra regel</td></tr>
+</table>
+
+<h3>Wat één productrij bevat (in deze volgorde)</h3>
+<ol>
+  <li><b>Naam</b> en <b>prijs</b> (alle prijzen bij varianten). Naam opgekuist (hoofdletters, typfouten) in de indelingstabel, niet in Unipage.</li>
+  <li><b>Wat erin zit</b>: de omschrijving, enkel als ze iets zegt (bij burgerplaten, schotels, specials). Bij een gewone frikandel geen tekst.</li>
+  <li><b>Labels in woorden</b>, maximaal deze vijf: zelf gemaakt · vegetarisch · vegan · halal · pikant. Geen andere labels.</li>
+  <li><b>Allergenen</b> als tekstregel: "Bevat: gluten, ei, melk". Of, als er geen gegevens zijn: "Allergenen niet gekend, vraag het ons". Nooit leeg. Nooit enkel iconen.</li>
+  <li><b>Bestel dit</b>: de hele rij springt naar het product in Unipage (<code>/item/&lt;id&gt;</code>), waar "Voeg toe" klaarstaat. Bij twee kanalen gaat de sprong naar de afhaalwinkel, tenzij de bezoeker in H1 al "leveren" koos.</li>
+</ol>
+<div class="dep-box"><b>Afhankelijkheid D3 en D4.</b> Regel 4 werkt pas eerlijk als de allergenen in Unipage aangevuld zijn. Tot dan toont de kaart bij ±56 etenswaren "niet gekend": dat is lang maar juist. Labels "vegan", "glutenvrij" en "halal" worden pas getoond als het vet en de friteuse bekend zijn (D4); tot dan "zonder gluten als ingrediënt" en "halal vlees".</div>
+
+<h3>Wat open staat en wat dicht</h3>
+<ul>
+  <li><b>Alles staat open in de pagina.</b> Geen uitklappers per rubriek. Waarom: de kaart moet doorzoekbaar zijn (Google, zoeken op naam, zoeken in de browser), en de samenvoegregels maken haar kort genoeg (±175 rijen, waarvan de helft één regel hoog). De inhoud (H3) en de soortkoppen in K4 maken elke plek in 1 tik bereikbaar.</li>
+  <li><b>Wat wel dicht kan:</b> lange omschrijvingen (meer dan 2 regels) worden ingekort tot de eerste zin, met de rest erachter. Allergenen worden nooit verborgen.</li>
+  <li>Te testen: of mensen op mobiel na de inhoud nog verdwalen in K4. Zo ja, dan gaan de soorten in K4 dicht (enkel K4).</li>
+</ul>
+
+<h3>Op de site of enkel in Unipage?</h3>
+<p><b>Op de site, met sprong per product naar Unipage.</b> De site doet het lezen en kiezen; Unipage doet winkelmand, tijdslot en betalen. Redenen: Unipage zet de rubrieken in een willekeurige volgorde, toont dubbels, verstopt allergenen achter een link in het productvenster, en staat op een ander domein (geen SEO voor De Ketel). Unipage nadoen (eigen winkelmand) zou dubbel werk en dubbele fouten zijn.</p>
+<p class="note">Aanvullend, in Unipage zelf (niet in de site): rubrieken in dezelfde volgorde als K1–K9 zetten, dubbels opruimen, allergenen invullen, welkomsttekst met kale URL vervangen. Dan voelt de overstap als dezelfde kaart.</p>
+
+<!-- ============================================================ -->
+<h2 id="flows">9. Vijf taakflows met tikken</h2>
+<p class="note">Tikken tellen op de site, tot de bezoeker in Unipage of aan de telefoon is. Gestreepte stappen gebeuren buiten de site. Vergeleken met de oude site.</p>
+
+<h4>F1 · Vaste klant haalt vanavond af (S1, T1 + T2)</h4>
+<ol class="flow">
+  <li>Google "de ketel lochristi" → site<span class="tap">0 tikken op de site</span></li>
+  <li>G1 en H1: "Afhalen tot 21:00" gelezen<span class="tap">0</span></li>
+  <li>G3 of H1: Bestel om af te halen<span class="tap">1</span></li>
+  <li class="ext">Unipage afhalen: tijdslot, producten, betalen</li>
+</ol>
+<p class="flowsum"><b>1 tik.</b> Oud: ook 1 tik, maar zonder status; wie te laat was, merkte het pas in Unipage.</p>
+
+<h4>F2 · Laten leveren op woensdagavond (S3, T2)</h4>
+<ol class="flow">
+  <li>Site<span class="tap">0</span></li>
+  <li>H1: "Leveren: vanavond vanaf 18:00, vanaf € 25"<span class="tap">0</span></li>
+  <li>H1: Laten leveren (of G3 Bestellen → keuze → Leveren)<span class="tap">1 (of 2)</span></li>
+  <li class="ext">Unipage levering</li>
+</ol>
+<p class="flowsum"><b>1 à 2 tikken.</b> Oud: levering stond nergens. Enkel wie de welkomsttekst in de afhaalwinkel las en de kale URL aantikte, vond ze (3+ tikken, op geluk).</p>
+
+<h4>F3 · Gezin kiest samen uit de kaart en bestelt (S2, T3)</h4>
+<ol class="flow">
+  <li>Link gedeeld in WhatsApp → site<span class="tap">0</span></li>
+  <li>H3: tik "Burgers"<span class="tap">1</span></li>
+  <li>K5: burgerplaten vergeleken, prijzen en wat erin zit zichtbaar<span class="tap">0</span></li>
+  <li>Tik "Ketelburger plaat"<span class="tap">2</span></li>
+  <li class="ext">Unipage: product open, Voeg toe; verder in Unipage</li>
+</ol>
+<p class="flowsum"><b>2 tikken tot het eerste product in de winkelmand klaarstaat.</b> Oud: Bestel online → Unipage → in 21 rubrieken "Burgers" zoeken → product → Voeg toe (4 tikken, geen overzicht vooraf). Beperking: wie daarna nog iets wil, kiest verder in Unipage (één richting). <span class="deptag">D7</span></p>
+
+<h4>F4 · Iemand met coeliakie wil weten of het kan (S4, T4)</h4>
+<ol class="flow">
+  <li>Site<span class="tap">0</span></li>
+  <li>G2: Allergenen<span class="tap">1</span></li>
+  <li>A1: vet en friteuse gelezen<span class="tap">0</span></li>
+  <li>A2: lijst glutenvrij<span class="tap">0</span></li>
+  <li>Bellen om te bevestigen, of product bestellen<span class="tap">2</span></li>
+</ol>
+<p class="flowsum"><b>2 tikken.</b> Oud: niet mogelijk; enkel per product in Unipage via "Bekijk allergenen / info", en nergens info over de friteuse. <span class="deptag">D3</span> <span class="deptag">D4</span></p>
+
+<h4>F5 · Nieuwe klant rijdt erheen (S5, T1 + T6)</h4>
+<ol class="flow">
+  <li>Site<span class="tap">0</span></li>
+  <li>G1: open of dicht<span class="tap">0</span></li>
+  <li>G2: Praktisch<span class="tap">1</span></li>
+  <li>P4: parkeren gelezen; Route in Google Maps<span class="tap">2</span></li>
+  <li class="ext">Google Maps</li>
+</ol>
+<p class="flowsum"><b>2 tikken.</b> Oud: Contact → adres als tekst, geen link, geen parkeerinfo (2 tikken en zelf overtypen).</p>
+
+<p class="note">Bellen (T5) is in elke situatie 1 tik via G3; op leverdagen na 18:00 2 tikken (keuze van nummer), zolang er twee nummers zijn (D2).</p>
+
+<!-- ============================================================ -->
+<h2 id="unipage">10. De overstap naar Unipage</h2>
+<h3>Wat Unipage nu doet (bekeken op 16/12, zonder te bestellen)</h3>
+<table>
+  <tr><th>Onderdeel</th><th>Wat ik zag</th><th>Oordeel</th></tr>
+  <tr><td>Bovenaan</td><td>Status "Nu open", adres, nummer, mailadres (frituurdeketel@gmail.com); actiebanner 3 Bicky's; welkomsttekst met kale URL naar de leverwinkel</td><td>De leverwinkel staat hier verstopt. Mailadres verschilt van de oude site.</td></tr>
+  <tr><td>Rubrieken</td><td>Zoekveld + 21 rubrieken in een rij: Frieten, Snacks, Vers uit de ketel, Sauzen, Dranken, Satés, Burgers, Broodjes, Sweets, Bouletten, Veggie snacks, Salades, Kroketten, Glutenvrij, Extra's, Cadeaubon, Voor bij de borrel, Kip Bucket, Schotels, Warme sauzen, Halal snacks</td><td>Geen logica; dieet achteraan; dubbels.</td></tr>
+  <tr><td>Product</td><td>Venster met foto, prijs, omschrijving, opties (bv. "met satékruiden"), link "Bekijk allergenen / info", aantal, Voeg toe. Eigen URL per product.</td><td>Goed. Allergenen één stap te diep.</td></tr>
+  <tr><td>Afrekenen</td><td>Afhalen · dag (vandaag + 4 dagen) · tijd (per 5 min) · locatie · Plaats bestelling. Servicekost € 0,70. Online betalen kan, is niet verplicht.</td><td>Goed, maar kost en tijdslot zie je pas op het einde. De site zegt het vooraf (P2).</td></tr>
+  <tr><td>Uit</td><td>Groepsbestelling, getrouwheid, ter plaatse eten, fooi</td><td>Niet beloven op de site.</td></tr>
+</table>
+<h3>Wat de site meer doet, en wat minder</h3>
+<div class="two">
+  <div><h4>Meer</h4><ul>
+    <li>Kanaal kiezen (afhalen of leveren) op basis van dag en uur</li>
+    <li>Status voor beide kanalen, vóór de klik</li>
+    <li>Een leesbare kaart met allergenen bij elk product</li>
+    <li>Dieetingang met eerlijke uitleg over vet en friteuse</li>
+    <li>Kosten, tijdslot en betalen uitleggen vóór de overstap</li>
+    <li>Per product rechtstreeks naar dat product in Unipage</li>
+  </ul></div>
+  <div><h4>Minder (laat Unipage doen)</h4><ul>
+    <li>Geen eigen winkelmand, geen eigen bestelformulier</li>
+    <li>Geen eigen prijzen bijhouden (komen uit Unipage)</li>
+    <li>Geen openen in een nieuw tabblad (op gsm breekt dat Terug)</li>
+    <li>Geen herhaling van wat Google al toont (reviews, foto's)</li>
+  </ul></div>
+</div>
+
+<!-- ============================================================ -->
+<h2 id="deps">11. Afhankelijkheden en open vragen</h2>
+<p>Deze bepalen of de structuur klopt. Ze staan bij de blokken als <span class="deptag">D1</span> enz.</p>
+<table>
+  <tr><th>Code</th><th>Wat we van de klant nodig hebben</th><th>Raakt</th><th>Wat zonder antwoord</th></tr>
+  <tr><td>D1</td><td><b>Uren zelf: opgelost</b> (bevestigd 16/12: ma–do 12:00–21:00, vr 13:00–21:00, za–zo dicht). Wat nog moet: dezelfde uren zetten in het Google-bedrijfsprofiel (toont nog ma–di dicht, za–zo open) en in Unipage afhalen (nog do tot 21:15, vr 12:00–21:30), vóór de lancering. Plus vakantiesluitingen doorgeven.</td><td>G1, G3, H1, P1</td><td>De site klopt, maar Google en de bestelmodule spreken haar tegen: bezoekers weten niet wie gelijk heeft, en Unipage laat bestellingen toe op momenten dat de zaak dicht is.</td></tr>
+  <tr><td>D2</td><td>Levering: blijft de leverwinkel, welke uren (nu in Unipage: di 18–19, wo 18–21:30, do 18–20:45; wo loopt langer dan de zaak open is), welke zone, welke kosten, welk nummer (09 336 00 50 of 0477 94 31 16)?</td><td>H1, G3, P3, P5</td><td>Levering weglaten; Bestellen is altijd 1 tik naar afhalen.</td></tr>
+  <tr><td>D3</td><td>Allergenen voor ±56 etenswaren (o.a. alle frieten, de 3 glutenvrije producten, de halal-snacks). Nakijken: Ketel Smash Burger Vegan (ei), Vegan mayonnaise (vis, schaaldieren), vleeskroket (pindanoten), kaaskroket (14 allergenen?).</td><td>K-rijen, A2–A5</td><td>"Allergenen niet gekend, vraag het ons" bij elk van die producten.</td></tr>
+  <tr><td>D4</td><td>Frituurvet (rund of plantaardig) en of er een aparte friteuse is voor glutenvrij of halal.</td><td>A1–A4, labels</td><td>Geen labels "vegan", "glutenvrij", "halal" op friet of gefrituurde producten; A1 zegt eerlijk "bel ons".</td></tr>
+  <tr><td>D5</td><td>Parkeren, terras (ter plaatse eten?), betaalmiddelen (Bancontact, maaltijdcheques?).</td><td>P4, P5</td><td>Regel weglaten.</td></tr>
+  <tr><td>D6</td><td>Prijzen van dubbels: kaassoufflé € 4,60/4,40, kaaskroket € 4,60/4,70, mini loempia's € 4,30/4,10, nuggets € 4,30 / halal € 4,00. Bewust of fout?</td><td>K4</td><td>Beide prijzen tonen met hun naam.</td></tr>
+  <tr><td>D7</td><td>Blijven de productlinks van Unipage (<code>/item/…</code>) stabiel, en onthoudt Unipage de winkelmand als je via een productlink binnenkomt? Testen met een echte bestelling (door de klant).</td><td>K-rijen, F3</td><td>Rijen niet linken; één bestelknop per rubriek naar Unipage.</td></tr>
+</table>
+
+<!-- ============================================================ -->
+<h2 id="weg">12. Wat er bewust niet in zit</h2>
+<table>
+  <tr><th>Weggelaten</th><th>Waarom</th></tr>
+  <tr><td>Fotopagina / fotostrook</td><td>Dient geen top task. Wie sfeer zoekt, kijkt op Google en Facebook. Een echte foto bij een product mag (helpt kiezen), een galerij niet.</td></tr>
+  <tr><td>"Over ons", "Wat we maken", "Huisspecialiteiten"</td><td>Vervangen door één zin (H2), de rubriek K3 en het label "zelf gemaakt". Het verschil zit in de producten, niet in een blok erover.</td></tr>
+  <tr><td>Afsluitend "Honger gekregen?"-blok</td><td>De actiezone G3 is altijd bereikbaar. Een herhaalde knop onderaan voegt niets toe.</td></tr>
+  <tr><td>Aparte FAQ</td><td>Elk antwoord staat bij zijn onderwerp in Praktisch of Allergenen.</td></tr>
+  <tr><td>Contactformulier, WhatsApp</td><td>Een frituur wordt gebeld. WhatsApp-link was leeg; pas toevoegen als de klant het wil beantwoorden.</td></tr>
+  <tr><td>Reviews of citaten</td><td>Reviews worden op Google gelezen; eigen sterren in schema mogen niet. Hoogstens de Google-score als regel in de voet, met link (te beslissen).</td></tr>
+  <tr><td>Pagina's per deelgemeente</td><td>Doorway pages (SEO-onderzoek 2.4). Eén zin in P4.</td></tr>
+</table>
+
+</main>
+</body>
+</html>

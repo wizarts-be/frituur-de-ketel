@@ -1,0 +1,280 @@
+[
+  {
+    "id": "INFO-01",
+    "type": "INFO",
+    "name": "Vestigingskaart met aftelklok",
+    "site": "Tacos Aquí",
+    "url": "https://tacosaquibali.com/locations",
+    "platform": "Awwwards-nominee (geen award)",
+    "award_url": "https://www.awwwards.com/sites/tacos-aqui",
+    "concept": false,
+    "industry": "taqueria",
+    "images": [
+      "img/INFO-01-d.jpg",
+      "img/INFO-01-m.jpg"
+    ],
+    "what_works": [
+      "Live status 'Closing in: 1 H 16 M' naast de uren: de bezoeker ziet meteen hoelang de zaak nog open is",
+      "Kaart in een dun rood kader, foto en tekst wisselen per vestiging van kant (zigzag)",
+      "Alles wat telt in één blok: uren, deal van de dag, reserveerknop, bezorgknop (Gojek), adres, route en WhatsApp",
+      "Op gsm stapelt de foto boven de info en blijft de aftelklok direct onder de naam staan"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "De vraag 'is het nu open?' is de eerste vraag van de Ketel-bezoeker. Een aftelklok beantwoordt die met karakter in plaats van met een tabel.",
+    "adapt": "Eén kaart 'DE KETEL · LOCHRISTI' met foto van de gevel/toog, daaronder 'Nu open · sluit over [x] u [y] m' (of 'De ketel staat nog koud · opent om [uur]'), de weekuren, 'Bestel online' (Unipage) als hoofdknop en 'Route' en 'Bel ons' als tekstlinks.",
+    "watch_out": "Countdown moet in de tijdzone Europe/Brussels rekenen en uitzonderingsdagen (sluitingsdagen, vakantie) kennen, anders liegt hij. Eén vestiging: geen slider of zigzag nodig.",
+    "tags": [
+      "openingsuren",
+      "open-nu",
+      "kaart",
+      "kader",
+      "foto-groot",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "INFO-02",
+    "type": "INFO",
+    "name": "Bezoekinfo met rode tijdlijn",
+    "site": "Dishoom Shoreditch",
+    "url": "https://www.dishoom.com/shoreditch/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "restaurant",
+    "images": [
+      "img/INFO-02-d.jpg",
+      "img/INFO-02-m.jpg"
+    ],
+    "what_works": [
+      "Kaart links, rechts een verticale rode lijn met een duim-icoon als 'ankerpunt': leest als een routebeschrijving",
+      "Rubrieken (Find us, Contact, Opening times, Special opening times, Transport, Facilities) gescheiden door gestippelde 'dot'-lijnen in plaats van kaders",
+      "Aparte rubriek 'Special opening times' voor feestdagen: precies waar mensen naar zoeken",
+      "Op gsm klappen de rubrieken in tot een accordeon met dezelfde rode lijn"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Volledig, rustig en warm. De rubrieken passen 1-op-1 op wat De Ketel moet tonen (adres, bellen, uren, uitzonderingen, parking).",
+    "adapt": "Kaart van Lochristi met stempellogo als pin; rechts een lijn in Ketel-geel met rubrieken: Adres · Bellen · Openingsuren · Uitzonderlijk gesloten · Parkeren · Afhalen via Unipage.",
+    "watch_out": "Veel kleine tekst in kapitalen met grote letterafstand; op een frituursite moet de typografie steviger. Kaart als statische afbeelding houden (geen zware embed).",
+    "tags": [
+      "openingsuren",
+      "adres",
+      "kaart",
+      "tijdlijn",
+      "accordeon-mobiel",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "INFO-03",
+    "type": "INFO",
+    "name": "Woordmerk-footer met stempelkaarten",
+    "site": "Sunbeam Bagels & Coffee",
+    "url": "https://sunbeambagels.com/",
+    "platform": "Awwwards Honorable Mention 2026-07-23",
+    "award_url": "https://www.awwwards.com/sites/sunbeam-bagels-coffee",
+    "concept": false,
+    "industry": "bagelzaak",
+    "images": [
+      "img/INFO-03-d.jpg",
+      "img/INFO-03-m.jpg"
+    ],
+    "what_works": [
+      "Merknaam over de volle breedte in vette serif als afsluiter: de footer wordt een affiche",
+      "Route en uren in twee kaarten met een gestreepte (dashed) rand, als bonnetjes of etiketten",
+      "Ronde paarse sticker 'Click to drop bagels' als speels element naast de info",
+      "Mobiel: kaarten stapelen netjes onder het woordmerk"
+    ],
+    "fit_ketel": 5,
+    "fit_why": "Combineert de twee dingen die De Ketel nodig heeft: groot woordmerk (richting B) en de uren meteen leesbaar onderaan elke pagina.",
+    "adapt": "'DE KETEL' als woordmerk over de breedte in zwart op geel; twee gestreepte kaarten 'ROUTE' (adres + Google Maps) en 'UREN' (vandaag vet), en het ronde stempellogo als sticker die je kan aanklikken.",
+    "watch_out": "Monospace-tekst in de kaarten is klein en zacht van contrast op het verloop; kies hoger contrast. Het kleurverloop zelf niet overnemen.",
+    "tags": [
+      "footer",
+      "woordmerk",
+      "openingsuren",
+      "sticker",
+      "typografisch",
+      "topkeuze"
+    ]
+  },
+  {
+    "id": "INFO-04",
+    "type": "INFO",
+    "name": "Adres als reuzentypografie",
+    "site": "The One. Burger Bcn",
+    "url": "https://www.theoneburgerbcn.com/",
+    "platform": "Awwwards Honorable Mention 2024-03-04",
+    "award_url": "https://www.awwwards.com/sites/the-one-burger-bcn",
+    "concept": false,
+    "industry": "burgerzaak",
+    "images": [
+      "img/INFO-04-d.jpg"
+    ],
+    "what_works": [
+      "Adres, telefoonnummer en Instagram in drie regels enorme tekst op één signaalkleur: niets anders",
+      "Zo groot dat het ook op gsm het eerste is wat je ziet; elke regel is aanklikbaar",
+      "Logo rechtsonder en een handvol juridische links: verder leeg vlak"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "Radicaal simpel: een lokale zaak heeft maar één adres en één nummer. Past bij het affiche-gevoel van richting A.",
+    "adapt": "Geel vlak met '[adres], Lochristi' / '[telefoon]' / 'Bestel online →' in de display-letter, stempel rechtsonder. Telefoonregel als tel:-link.",
+    "watch_out": "Geen uren in dit blok; moet gecombineerd worden met een open-nu-regel. Op smalle schermen moet de tekstgrootte meeschalen zonder afbreken midden in een woord.",
+    "tags": [
+      "footer",
+      "adres",
+      "typografisch",
+      "minimaal",
+      "signaalkleur"
+    ]
+  },
+  {
+    "id": "INFO-05",
+    "type": "INFO",
+    "name": "Gestempelde 'Find our location'",
+    "site": "Banh Mi World",
+    "url": "https://banhmiworld.ca/",
+    "platform": "Awwwards Honorable Mention 2026-05-12",
+    "award_url": "https://www.awwwards.com/sites/banh-mi-world",
+    "concept": false,
+    "industry": "streetfood",
+    "images": [
+      "img/INFO-05-d.jpg"
+    ],
+    "what_works": [
+      "Titel 'FIND our LOCATION' met handgeschreven tussenwoord en een poststempel 'Global flavours' ernaast",
+      "Adres, telefoon en uren op één regel, met puntjes ertussen",
+      "Twee knoppen naast elkaar: 'Order online' (donker) en 'Get directions' (oranje)"
+    ],
+    "fit_ketel": 4,
+    "fit_why": "De poststempel sluit perfect aan op het stempellogo van De Ketel. Compact genoeg voor de homepage.",
+    "adapt": "'VIND de KETEL' met het ronde stempellogo als poststempel; één regel '[adres], Lochristi · [telefoon] · vandaag open tot [uur]'; knoppen 'Bestel online' en 'Route'.",
+    "watch_out": "Eén regel info wordt lang op gsm; breek daar op in drie regels. De krul-pijl is decoratie, niet overnemen als die niets toevoegt.",
+    "tags": [
+      "adres",
+      "stempel",
+      "compact",
+      "knoppen-duo",
+      "typografisch"
+    ]
+  },
+  {
+    "id": "INFO-06",
+    "type": "INFO",
+    "name": "Vestigingen als zwart-wit gevelfoto's",
+    "site": "Tacos Aquí",
+    "url": "https://tacosaquibali.com/",
+    "platform": "Awwwards-nominee (geen award)",
+    "award_url": "https://www.awwwards.com/sites/tacos-aqui",
+    "concept": false,
+    "industry": "taqueria",
+    "images": [
+      "img/INFO-06-d.jpg"
+    ],
+    "what_works": [
+      "Gevelfoto's in zwart-wit met de naam in gele gotische letter erover, in een geel kader",
+      "Onder elke foto 'Learn more · Get directions · Closing in: 1 H 16 M'",
+      "Vette titel links met een korte alinea en één knop, foto's rechts in een kolom"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Zwart-wit gevel + één accentkleur past bij het stempeluniversum. Maar De Ketel heeft één zaak, dus het vestigingsoverzicht valt weg.",
+    "adapt": "Eén grote zwart-witfoto van de Ketel-gevel met 'De Ketel' erover in de display-letter, eronder 'Route · Bel · Sluit over [x] u'.",
+    "watch_out": "Ontworpen voor meerdere vestigingen; met één zaak wordt de rechterkolom leeg. Gotische letter enkel als ze in de huisstijl past.",
+    "tags": [
+      "foto-zwartwit",
+      "open-nu",
+      "gevel",
+      "kader",
+      "asymmetrisch"
+    ]
+  },
+  {
+    "id": "INFO-07",
+    "type": "INFO",
+    "name": "Stedenlint over sfeerfoto",
+    "site": "BAVET",
+    "url": "https://bavet.eu/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "spaghettizaak",
+    "images": [
+      "img/INFO-07-d.jpg"
+    ],
+    "what_works": [
+      "Lopende band met stadsnamen bovenaan de foto, als een perronbord",
+      "Volle sfeerfoto van het interieur met één zin in kapitalen erover",
+      "Eén knop 'See all restaurants'"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Belgische referentie met veel energie. Het lint is bruikbaar, maar De Ketel heeft maar één adres.",
+    "adapt": "Lint met 'LOCHRISTI · [UREN] · GEVAARLIJK LEKKER ·' over een foto van de toog, met één zin over hoe je de zaak vindt en de knop 'Route'.",
+    "watch_out": "Tekst over een drukke foto leest slecht zonder donkere laag. Het lint mag niet de enige plek zijn waar de uren staan.",
+    "tags": [
+      "marquee",
+      "foto-groot",
+      "sfeer",
+      "adres"
+    ]
+  },
+  {
+    "id": "INFO-08",
+    "type": "INFO",
+    "name": "Uren en prijzen in strakke lijsten",
+    "site": "Kunsthal Rotterdam",
+    "url": "https://www.kunsthal.nl/en/plan-your-visit/",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "museum",
+    "images": [
+      "img/INFO-08-d.jpg"
+    ],
+    "what_works": [
+      "Twee kolommen: links uren, sluitingsdagen en adres, rechts een prijslijst met haarlijnen",
+      "Uitzonderingen ('The Kunsthal is open on', 'Adjusted opening hours') als uitklapbare rijen",
+      "Linkjes 'Route and parking' en 'Plan your route' met pijl direct onder het adres"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Niet-voedingsvoorbeeld van hoe je uren, uitzonderingen en prijzen helder en zonder franje toont. Mist karakter, maar de structuur is sterk.",
+    "adapt": "Links 'OPENINGSUREN' met de week, daaronder 'Uitzonderlijk gesloten' als uitklapper en het adres; rechts een korte prijslijst van de klassiekers (friet klein/middel/groot, stoofvlees, kroket).",
+    "watch_out": "Het is museum-neutraal; zonder Ketel-typografie en kleur wordt het saai.",
+    "tags": [
+      "openingsuren",
+      "prijslijst",
+      "tabel",
+      "twee-kolommen",
+      "niet-food"
+    ]
+  },
+  {
+    "id": "INFO-09",
+    "type": "INFO",
+    "name": "Bezoekpagina in Zwitserse stijl",
+    "site": "Stedelijk Museum Amsterdam",
+    "url": "https://www.stedelijk.nl/en/visit",
+    "platform": "Live site (geen award gevonden)",
+    "award_url": null,
+    "concept": false,
+    "industry": "museum",
+    "images": [
+      "img/INFO-09-d.jpg"
+    ],
+    "what_works": [
+      "Grote titel 'VISIT / OPENING HOURS, PRICES & TICKETS' en daaronder een subnav (Address & Route, Accessibility, ...)",
+      "Uren en prijzen als tweekoloms lijst met dunne lijnen, met de uitzondering ('*For a few days...') er direct bij",
+      "Veel wit en één groot beeld van het gebouw: herkenbaarheid van de plek"
+    ],
+    "fit_ketel": 3,
+    "fit_why": "Toont hoe een praktische pagina mooi kan zijn met enkel typografie en lijnen. Voor De Ketel te koel, maar de opbouw is bruikbaar voor een aparte 'Praktisch'-pagina.",
+    "adapt": "Pagina 'PRAKTISCH / UREN, ADRES & BESTELLEN' met subnav (Route · Parkeren · Allergenen · Contact), foto van de gevel, dan uren en de korte prijslijst in dezelfde lijnstijl.",
+    "watch_out": "Koel en museaal. Voeg Ketel-kleur en stempel toe; de foto mag niet boven de uren staan op gsm (eerst de info).",
+    "tags": [
+      "openingsuren",
+      "prijslijst",
+      "typografisch",
+      "subnav",
+      "niet-food"
+    ]
+  }
+]
