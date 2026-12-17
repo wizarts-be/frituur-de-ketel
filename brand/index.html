@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De Ketel, huisstijl en beeldmateriaal</title>
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(img/schibsted-grotesk-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(img/schibsted-grotesk-latin-ext.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
+:root{
+  --antraciet:#1d2024;--wit:#ffffff;--papier:#ffffff;--grijs:#eceef0;--groen:#1f9e5f;--groen-d:#17804c;--mint:#82e8ca;
+  --geel:#e3b502;--eik:#cdb48c;--kraft:#c79f72;
+  --tekst-2:#5b5852;--lijn:rgba(29,32,36,.14);
+  --g:clamp(20px,4vw,64px);--max:1320px;
+  --f:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papier);color:var(--antraciet);font:400 17px/1.55 var(--f);font-feature-settings:"ss01"}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.w{max-width:var(--max);margin:0 auto;padding:0 var(--g)}
+section{padding:clamp(72px,10vw,152px) 0}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;line-height:1.02;margin:0}
+h2{font-size:clamp(40px,6vw,88px)}
+h3{font-size:clamp(22px,2vw,28px);letter-spacing:-.015em;line-height:1.15}
+p{margin:0}
+.lead{font-size:clamp(19px,1.6vw,23px);line-height:1.45;max-width:38ch;margin-top:28px}
+.kop{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end;margin-bottom:clamp(48px,6vw,88px)}
+.kop h2{grid-column:1/8}.kop .lead{grid-column:8/13;margin:0;font-size:19px;color:var(--tekst-2)}
+.donker{background:var(--antraciet);color:var(--wit)}
+.donker .kop .lead,.donker .klein{color:rgba(255,255,255,.66)}
+.klein{font-size:14px;line-height:1.45;color:var(--tekst-2)}
+.oordeel{font-weight:600}
+.o-sterk{color:var(--groen-d)}.o-bruik{color:var(--antraciet)}.o-niet{color:#a33a2a}
+.donker .o-sterk{color:var(--mint)}
+
+/* opening */
+.open{min-height:100svh;display:grid;grid-template-rows:1fr auto;padding:var(--g) 0;background:var(--antraciet);color:var(--wit);position:relative;overflow:hidden}
+.open .merk{align-self:center;display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:center}
+.open > .w{width:100%}
+.open .merk img{grid-column:1/11;filter:invert(1);width:100%}
+.open .onder{display:flex;justify-content:space-between;gap:32px;align-items:end;flex-wrap:wrap}
+.open h1{font-size:clamp(28px,3vw,44px);max-width:22ch;line-height:1.1}
+.open .onder p{max-width:44ch;color:rgba(255,255,255,.7)}
+
+/* logo */
+.logo-raster{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,64px);align-items:start}
+.origineel{background:var(--wit);padding:clamp(24px,4vw,56px);border-radius:2px}
+.origineel img{width:100%;max-width:420px;margin:0 auto;image-rendering:auto}
+.delen{margin-top:28px;display:grid;gap:0}
+.delen div{display:grid;grid-template-columns:11rem 1fr;gap:16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.16)}
+.delen dt{font-weight:600}.delen dd{margin:0;color:rgba(255,255,255,.72)}
+.varianten{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:clamp(56px,7vw,104px)}
+.var{padding:clamp(28px,4vw,56px);display:grid;place-items:center;min-height:240px}
+.var img{width:78%;max-width:420px}
+.var.v1{background:var(--antraciet);outline:1px solid rgba(255,255,255,.14);outline-offset:-1px}.var.v1 img{filter:invert(1)}
+.var.v2{background:var(--wit)}
+.var-uitleg{display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.var-uitleg p{padding:14px 0 0;color:rgba(255,255,255,.66);font-size:14px}
+.inzet{margin-top:clamp(72px,9vw,128px)}
+.inzet h3{margin-bottom:28px;max-width:30ch}
+.inzet-raster{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.inzet-raster figure{margin:0}
+.inzet-raster img{width:100%;aspect-ratio:1;object-fit:cover}
+.inzet-raster figcaption{font-size:14px;margin-top:10px;color:rgba(255,255,255,.72)}
+.inzet-raster b{display:block;color:var(--wit);font-weight:600}
+
+/* kleur */
+.strook{display:flex;height:clamp(220px,30vw,420px)}
+.strook div{display:flex;align-items:flex-end;padding:16px;font-size:14px;font-weight:600}
+.kleuren{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-top:56px}
+.kleur{grid-column:span 4;display:grid;grid-template-columns:64px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--lijn)}
+.kleur i{width:64px;height:64px;border-radius:2px}
+.kleur b{display:block;font-weight:600}
+.kleur code{font:500 14px/1.4 var(--f);font-variant-numeric:tabular-nums;color:var(--tekst-2)}
+.kleur p{font-size:15px;color:var(--tekst-2);margin-top:4px}
+.studio{margin-top:clamp(72px,9vw,120px);display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,64px);align-items:center}
+.studio .vier{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.studio .vier img{aspect-ratio:3/2;object-fit:cover;width:100%}
+
+/* letters en beeld */
+.duo{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,4vw,64px);align-items:start}
+.duo + .duo{margin-top:clamp(72px,9vw,120px)}
+.duo.om{grid-template-columns:5fr 7fr}
+.duo.om .tekst{order:2}
+.duo img{width:100%}
+.tekst h3{margin-bottom:18px}
+.tekst p + p{margin-top:14px}
+.tekst ul{margin:18px 0 0;padding:0;list-style:none}
+.tekst li{padding:12px 0;border-top:1px solid var(--lijn)}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.paar img{aspect-ratio:4/5;object-fit:cover}
+
+/* toon */
+.zinnen{display:grid;gap:0}
+.zin{display:grid;grid-template-columns:7fr 5fr;gap:24px;padding:clamp(24px,3vw,40px) 0;border-top:1px solid rgba(255,255,255,.16);align-items:baseline}
+.zin q{quotes:none;font-size:clamp(34px,5vw,72px);font-weight:600;letter-spacing:-.03em;line-height:1}
+.zin:first-child q{color:var(--mint)}
+.zin p{color:rgba(255,255,255,.72)}
+
+/* foto's */
+.groep{margin-top:clamp(64px,8vw,112px)}
+.groep:first-of-type{margin-top:0}
+.groep > h3{margin-bottom:10px}
+.groep > p{max-width:62ch;color:var(--tekst-2);margin-bottom:32px}
+.fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 20px}
+.fotos figure{margin:0}
+.fotos img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--grijs)}
+.fotos .groot{grid-column:span 2}
+.fotos .groot img{aspect-ratio:auto;max-height:640px;object-fit:cover}
+.fotos figcaption{margin-top:12px;font-size:14px;line-height:1.45}
+.fotos figcaption .bestand{display:block;font-weight:600;color:var(--antraciet);word-break:break-all}
+.fotos figcaption .meta{color:var(--tekst-2);font-variant-numeric:tabular-nums}
+.fotos figcaption .noot{display:block;color:var(--tekst-2);margin-top:4px}
+
+/* ontbreekt */
+.lijst{counter-reset:n;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,64px)}
+.lijst li{counter-increment:n;display:grid;grid-template-columns:3rem 1fr;padding:22px 0;border-top:1px solid var(--lijn)}
+.lijst li::before{content:counter(n);font-weight:600;color:var(--groen-d);font-variant-numeric:tabular-nums}
+.lijst b{display:block;font-weight:600;margin-bottom:4px}
+.lijst span{color:var(--tekst-2)}
+.shoot{margin-top:clamp(64px,8vw,104px);display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,4vw,64px)}
+.shoot ul{margin:0;padding:0;list-style:none;columns:2;column-gap:40px}
+.shoot li{break-inside:avoid;padding:10px 0;border-top:1px solid var(--lijn)}
+
+/* richting */
+.richting{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.richting .regels{grid-column:1/8}
+.richting aside{grid-column:9/13}
+.regels div{padding:28px 0;border-top:1px solid rgba(255,255,255,.16);display:grid;grid-template-columns:12rem 1fr;gap:24px}
+.regels b{font-weight:600;font-size:19px}
+.regels p{color:rgba(255,255,255,.76)}
+.richting aside img{width:100%}
+.richting aside p{margin-top:12px}
+.proef{margin-top:clamp(72px,9vw,120px);display:grid;grid-template-columns:1fr 1fr;min-height:520px}
+.proef .l{background:var(--antraciet);outline:1px solid rgba(255,255,255,.14);outline-offset:-1px;padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.proef .l img{width:62%;filter:invert(1)}
+.proef .l p{font-size:clamp(26px,2.6vw,40px);font-weight:600;letter-spacing:-.02em;line-height:1.1;max-width:16ch}
+.knop{display:inline-block;align-self:flex-start;background:var(--geel);color:var(--antraciet);padding:16px 26px;font-weight:600;border-radius:2px;text-decoration:none}
+.proef .r{background:url(img/uitbaatster-portret-geel.webp) center 25%/cover}
+footer{padding:48px 0;font-size:14px;color:var(--tekst-2)}
+
+@media (max-width:900px){
+  .kop{grid-template-columns:1fr}.kop h2,.kop .lead{grid-column:auto}
+  .open .merk{grid-template-columns:1fr}.open .merk img{grid-column:auto}
+  .logo-raster,.studio,.duo,.duo.om,.shoot,.proef{grid-template-columns:1fr}.duo.om .tekst{order:0}
+  .varianten,.var-uitleg{grid-template-columns:1fr}
+  .inzet-raster{grid-template-columns:repeat(3,1fr)}
+  .kleur{grid-column:span 12}.kleuren{grid-template-columns:1fr}
+  .fotos{grid-template-columns:1fr 1fr}.fotos .groot{grid-column:span 2}
+  .lijst{grid-template-columns:1fr}.shoot ul{columns:1}
+  .richting{grid-template-columns:1fr}.richting .regels,.richting aside{grid-column:auto}
+  .regels div,.zin,.delen div{grid-template-columns:1fr;gap:6px}
+  .proef .r{min-height:420px}
+  .strook div{padding:8px;font-size:12px;writing-mode:vertical-rl;transform:rotate(180deg);align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<header class="open">
+  <div class="w merk">
+    <img src="img/woordmerk.svg" alt="Woordmerk De Ketel">
+  </div>
+  <div class="w onder">
+    <h1>De Ketel, de huisstijl zoals hij vandaag bestaat.</h1>
+    <p>Alles wat er is: logo, kleuren, letters, toon en de 36 foto's die we hebben. Wat sterk is, wat ontbreekt, en wat de nieuwe site ervan meeneemt. Stand 17 december 2026.</p>
+  </div>
+</header>
+
+<section class="donker" id="logo">
+  <div class="w">
+    <div class="kop">
+      <h2>Het logo</h2>
+      <p class="lead">Een handgeschreven naam in een getekende cirkel. Het is het sterkste wat De Ketel heeft, en het hangt al overal: op de gevel, de muur, het stoepbord, de bekers en de servetzakjes.</p>
+    </div>
+
+    <div class="logo-raster">
+      <div>
+        <div class="origineel"><img src="img/logo-512.webp" alt="Het logo van De Ketel zoals het online staat, 512 pixels"></div>
+        <p class="klein" style="margin-top:14px">Dit is alles wat we digitaal hebben: een JPG van 512 bij 512 pixels met een witte achtergrond, en dezelfde op 100 pixels. Wazig aan de randen, geen vector.</p>
+      </div>
+      <dl class="delen">
+        <div><dt>De Ketel</dt><dd>Handschrift, geen lettertype. De grote D met de open lus en de hoge K maken het herkenbaar. Dit is het merk.</dd></div>
+        <div><dt>De cirkel</dt><dd>Met de hand getrokken, loopt niet helemaal dicht. Houdt alles samen als stempel.</dd></div>
+        <div><dt>frituur</dt><dd>Klein handschrift boven de naam. Staat op de gevel, de muur, het stoepbord en de zakjes, maar ontbreekt in de JPG die online staat.</dd></div>
+        <div><dt>Anno 2017</dt><dd>Kleine kapitalen langs de cirkel, links en rechts van frituur.</dd></div>
+        <div><dt>Gevaarlijk lekker</dt><dd>De slogan, in kapitalen onderaan langs de cirkel. Leesbaar vanaf een gemiddelde grootte, op een sticker niet meer.</dd></div>
+        <div><dt>Ketel-sticker</dt><dd>Een tweede vorm: een zwarte schijf met enkel "Ketel" groot en "De Ketel" klein erboven. Op bekers en wikkels.</dd></div>
+      </dl>
+    </div>
+
+    <div class="varianten">
+      <div class="var v1"><img src="img/woordmerk.svg" alt="Woordmerk wit op antraciet"></div>
+      <div class="var v2"><img src="img/woordmerk.svg" alt="Woordmerk antraciet op wit"></div>
+    </div>
+    <div class="var-uitleg">
+      <p>Wit op antraciet, zoals op de muur binnen. Zo werkt het het best.</p>
+      <p>Antraciet op wit, zoals op de zakjes en het origineel. Het woordmerk is een overtrek van de JPG (uit v3), bruikbaar als noodoplossing tot we het origineel hebben.</p>
+    </div>
+
+    <div class="inzet">
+      <h3>Zo hangt het in het echt. Telkens dezelfde vorm, in de kleur van de drager.</h3>
+      <div class="inzet-raster">
+        <figure><img src="img/logo-gevel.webp" alt="Logo in groen op de zwarte gevel"><figcaption><b>Gevel</b>Groen op antraciet, groot</figcaption></figure>
+        <figure><img src="img/logo-interieur.webp" alt="Logo in wit op de zwarte muur binnen"><figcaption><b>Muur binnen</b>Wit op antraciet</figcaption></figure>
+        <figure><img src="img/logo-stoepbord.webp" alt="Logo in mint op een houten stoepbord"><figcaption><b>Stoepbord</b>Mint op steigerhout</figcaption></figure>
+        <figure><img src="img/logo-zakje.webp" alt="Logo op een wit servetzakje"><figcaption><b>Servetzakje</b>Zwart op wit</figcaption></figure>
+        <figure><img src="img/logo-beker.webp" alt="Zwarte Ketel-sticker op een kartonnen beker"><figcaption><b>Beker</b>Sticker op kraft</figcaption></figure>
+        <figure><img src="img/logo-wikkel.webp" alt="Zwarte Ketel-sticker op een burgerwikkel"><figcaption><b>Burgerwikkel</b>Sticker op Bite Me-papier</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kleur">
+  <div class="w">
+    <div class="kop">
+      <h2>Kleur</h2>
+      <p class="lead">Er bestaat geen kleurenpalet op papier. Deze kleuren zijn gemeten op de foto's van de zaak. De verhouding hieronder is hoe ze in de zaak voorkomen.</p>
+    </div>
+  </div>
+  <div class="strook" role="img" aria-label="Verhouding van de kleuren in de zaak: vooral antraciet, dan eik en wit, een beetje groen">
+    <div style="flex:46;background:var(--antraciet);color:#fff">Antraciet</div>
+    <div style="flex:20;background:var(--eik)">Eik</div>
+    <div style="flex:16;background:var(--wit)">Wit</div>
+    <div style="flex:9;background:var(--kraft)">Kraft</div>
+    <div style="flex:6;background:var(--groen);color:#fff">Groen</div>
+    <div style="flex:3;background:var(--mint)"></div>
+  </div>
+  <div class="w">
+    <div class="kleuren">
+      <div class="kleur"><i style="background:var(--antraciet)"></i><div><b>Antraciet</b><code>#1D2024</code><p>Gevelplaten, muren binnen, toogkast, het krijtbord. De grond van de hele zaak.</p></div></div>
+      <div class="kleur"><i style="background:var(--eik);"></i><div><b>Eik</b><code>#CDB48C</code><p>Houten lamellen aan de gevel, de toogbladen, de krukken. Warm tegen het donker.</p></div></div>
+      <div class="kleur"><i style="background:var(--wit);box-shadow:inset 0 0 0 1px var(--lijn)"></i><div><b>Wit</b><code>#FFFFFF</code><p>Het logo binnen, de tekeningen op de muur, de witte wanden en het plafond.</p></div></div>
+      <div class="kleur"><i style="background:var(--groen)"></i><div><b>Ketelgroen</b><code>#1F9E5F</code><p>Het logo op de gevel. De enige echte merkkleur die buiten hangt. Wit erop haalt 3,4:1, dus enkel voor grote tekst. Voor kleine tekst op wit: <code>#17804C</code>.</p></div></div>
+      <div class="kleur"><i style="background:var(--mint)"></i><div><b>Mint</b><code>#82E8CA</code><p>Het logo en de titel op het stoepbord, krijtstift. Een lichtere broer van het groen, mooi op antraciet (11:1).</p></div></div>
+      <div class="kleur"><i style="background:var(--kraft)"></i><div><b>Kraft</b><code>#C79F72</code><p>Bekers, bakjes, zakken en het Bite Me-papier. Komt van de verpakking, niet van een keuze.</p></div></div>
+    </div>
+
+    <div class="studio">
+      <div class="tekst">
+        <h3>De felle kleuren komen uit de fotostudio, niet uit de zaak.</h3>
+        <p>Geel, groen, paars en rood zijn de achtergronden van één fotoreeks. Ze geven punch en maken de burgers herkenbaar, maar ze zijn geen huisstijl. Op de site zijn ze het best op hun plek in de foto's zelf.</p>
+        <p class="klein" style="margin-top:18px">Gemeten: studiogeel <code>#E3B502</code>, studiogroen <code>#34C257</code>, paars <code>#B17DBB</code>, rood <code>#ED040A</code>.</p>
+      </div>
+      <div class="vier">
+        <img src="img/burger-spiegelei-geel.webp" alt="Burger met spiegelei op gele achtergrond">
+        <img src="img/burger-spek-groen.webp" alt="Burger met spek op groene achtergrond">
+        <img src="img/bakje-paars.webp" alt="Ketelbekske op paarse achtergrond">
+        <img src="img/friet-salade-rood.webp" alt="Friet en salade op rode achtergrond">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="letters">
+  <div class="w">
+    <div class="kop">
+      <h2>Letters en beeld</h2>
+      <p class="lead">Geen lettertype, wel een handschrift en een paar sterke beeldelementen die al in de zaak hangen.</p>
+    </div>
+
+    <div class="duo">
+      <img src="img/tekening-zak.webp" alt="Gegraveerde tekening van een zak aardappelen op de zwarte muur">
+      <div class="tekst">
+        <h3>De gegraveerde tekeningen</h3>
+        <p>Een zak aardappelen, losse aardappelen en lampen in zwart-witte graveerstijl, uitgesneden op de zwarte muur. Het is het meest eigen beeld van de zaak na het logo, en het zegt "verse aardappelen" zonder één woord.</p>
+        <p class="klein">We hebben enkel deze foto. De originele bestanden zitten bij de maker van de muurdecoratie.</p>
+      </div>
+    </div>
+
+    <div class="duo om">
+      <div class="paar">
+        <img src="img/bord-krijt.webp" alt="Krijtbord met Proef en geniet en vijf gerechten">
+        <img src="img/lichtbak.webp" alt="Lichtbak met hashtag De Ketel good vibes" style="object-position:30% 50%">
+      </div>
+      <div class="tekst">
+        <h3>Handschrift, krijt en lichtbak</h3>
+        <ul>
+          <li><b>Logo:</b> eigen handschrift, geen font. We namaken het niet met een "handschriftfont".</li>
+          <li><b>Stoepbord:</b> krijtstift, mint voor de titel en wit voor de lijst. Speels, met sterretjes.</li>
+          <li><b>Lichtbak:</b> "#DeKetel good vibes", in letterbordkapitalen.</li>
+          <li><b>Bite Me-papier:</b> een standaardprint van de leverancier ("Bite me", "Delicious food"). Niet van De Ketel, niet gebruiken als merk.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="donker" id="toon">
+  <div class="w">
+    <div class="kop">
+      <h2>Toon</h2>
+      <p class="lead">Kort, warm en een beetje brutaal. Zoals iemand aan de toog praat.</p>
+    </div>
+    <div class="zinnen">
+      <div class="zin"><q>Gevaarlijk lekker.</q><p>In het logo, sinds 2017. De sterkste zin die ze hebben. Hij mag de site dragen.</p></div>
+      <div class="zin"><q>Good vibes.</q><p>Op de lichtbak en bij de teamfoto. De sfeer achter de toog.</p></div>
+      <div class="zin"><q>Proef &amp; geniet.</q><p>Op het stoepbord, boven de suggesties.</p></div>
+      <div class="zin"><q>Ketel-burger, Ketel-plank, Ketelbekske.</q><p>De huisgerechten krijgen de naam van de zaak. Een klein naamsysteem dat we op de kaart kunnen doortrekken.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="fotos">
+  <div class="w">
+    <div class="kop">
+      <h2>De foto's</h2>
+      <p class="lead">36 foto's, bijna allemaal Facebook-exports van 2018 tot 2020. Per foto: hoe groot, en of we hem gebruiken.</p>
+    </div>
+
+    <div class="groep">
+      <h3>Mensen</h3>
+      <p>Twee foto's. Het portret is het beste wat we hebben om de site een gezicht te geven. Mag het van de uitbaatster, dan is het een kandidaat voor de hero.</p>
+      <div class="fotos">
+        <figure class="groot"><img src="img/uitbaatster-portret-geel.webp" alt="Portret van de uitbaatster op gele achtergrond" style="object-position:50% 20%;aspect-ratio:4/5"><figcaption><span class="bestand">uitbaatster-portret-geel</span><span class="meta">1012 × 1424 · </span><span class="oordeel o-sterk">Sterk</span><span class="noot">Studio, op hun eigen geel, warme lach. Toestemming nodig voor naam en foto.</span></figcaption></figure>
+        <figure class="groot"><img src="img/team-goodvibes.webp" alt="Het team achter de toog met een bordje good vibes" style="aspect-ratio:16/9"><figcaption><span class="bestand">team-goodvibes</span><span class="meta">1440 × 810 · </span><span class="oordeel o-bruik">Bruikbaar, met voorbehoud</span><span class="noot">Echte energie aan de toog, maar iedereen draagt promoshirts van een sausmerk (Zeisner) en het team van 2020 is wellicht niet meer het team van nu.</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="groep">
+      <h3>De studioreeks</h3>
+      <p>Scherp, fel en herkenbaar. Het sterkste eten in beeld. Beperking: 1125 pixels breed, dus nooit over de volle breedte van een groot scherm.</p>
+      <div class="fotos">
+        <figure><img src="img/burger-spek-groen.webp" alt=""><figcaption><span class="bestand">burger-spek-groen</span><span class="meta">1125 × 732 · </span><span class="oordeel o-sterk">Sterk</span></figcaption></figure>
+        <figure><img src="img/burger-spek-cheddar-groen.webp" alt=""><figcaption><span class="bestand">burger-spek-cheddar-groen</span><span class="meta">1125 × 732 · </span><span class="oordeel o-sterk">Sterk</span></figcaption></figure>
+        <figure><img src="img/burger-cheddar-groen.webp" alt=""><figcaption><span class="bestand">burger-cheddar-groen</span><span class="meta">1125 × 750 · </span><span class="oordeel o-sterk">Sterk</span></figcaption></figure>
+        <figure><img src="img/burger-spiegelei-geel.webp" alt=""><figcaption><span class="bestand">burger-spiegelei-geel</span><span class="meta">1125 × 732 · </span><span class="oordeel o-sterk">Sterk</span><span class="noot">De Ketelburger.</span></figcaption></figure>
+        <figure><img src="img/burger-mes-geel-groen-bord.webp" alt=""><figcaption><span class="bestand">burger-mes-geel-groen-bord</span><span class="meta">1125 × 732 · </span><span class="oordeel o-sterk">Sterk</span><span class="noot">Het mes past bij "gevaarlijk".</span></figcaption></figure>
+        <figure><img src="img/burger-mes-geel-oranje-bord.webp" alt=""><figcaption><span class="bestand">burger-mes-geel-oranje-bord</span><span class="meta">1125 × 732 · </span><span class="oordeel o-sterk">Sterk</span></figcaption></figure>
+        <figure><img src="img/bakje-paars.webp" alt=""><figcaption><span class="bestand">bakje-paars</span><span class="meta">1125 × 732 · </span><span class="oordeel o-sterk">Sterk</span><span class="noot">Ketelbekske, met de sticker in beeld.</span></figcaption></figure>
+        <figure><img src="img/friet-salade-rood.webp" alt=""><figcaption><span class="bestand">friet-salade-rood</span><span class="meta">1125 × 750 · </span><span class="oordeel o-sterk">Sterk</span></figcaption></figure>
+        <figure><img src="img/salade-rood.webp" alt=""><figcaption><span class="bestand">salade-rood</span><span class="meta">1125 × 732 · </span><span class="oordeel o-bruik">Bruikbaar</span><span class="noot">Uitgestrooid en druk, onduidelijk wat het is.</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="groep">
+      <h3>Gerechten in de zaak</h3>
+      <p>Gsm-foto's op het toogblad of het terras. Goed om te tonen wat er is, niet om indruk te maken. Klein gebruiken.</p>
+      <div class="fotos">
+        <figure><img src="img/burger-spek-zwart-bord.webp" alt=""><figcaption><span class="bestand">burger-spek-zwart-bord</span><span class="meta">1440 × 1439 · </span><span class="oordeel o-bruik">Bruikbaar</span><span class="noot">Beste van de gsm-reeks.</span></figcaption></figure>
+        <figure><img src="img/fish-and-chips.webp" alt=""><figcaption><span class="bestand">fish-and-chips</span><span class="meta">1440 × 1440 · </span><span class="oordeel o-bruik">Bruikbaar</span><span class="noot">Tekst onderaan wegsnijden.</span></figcaption></figure>
+        <figure><img src="img/friet-snacks-doos.webp" alt=""><figcaption><span class="bestand">friet-snacks-doos</span><span class="meta">1440 × 1194 · </span><span class="oordeel o-bruik">Bruikbaar</span><span class="noot">Friet en snacks met verpakking en logo.</span></figcaption></figure>
+        <figure><img src="img/friet-burgers-snacks-terras.webp" alt=""><figcaption><span class="bestand">friet-burgers-snacks-terras</span><span class="meta">960 × 960 · </span><span class="oordeel o-bruik">Bruikbaar</span><span class="noot">Tafel vol, handen in beeld.</span></figcaption></figure>
+        <figure><img src="img/burger-schotel-raam.webp" alt=""><figcaption><span class="bestand">burger-schotel-raam</span><span class="meta">1440 × 1194 · </span><span class="oordeel o-bruik">Bruikbaar</span></figcaption></figure>
+        <figure><img src="img/nachos.webp" alt=""><figcaption><span class="bestand">nachos</span><span class="meta">1440 × 1440 · </span><span class="oordeel o-bruik">Bruikbaar</span></figcaption></figure>
+        <figure><img src="img/salade-bowl.webp" alt=""><figcaption><span class="bestand">salade-bowl</span><span class="meta">1080 × 1079 · </span><span class="oordeel o-bruik">Bruikbaar</span></figcaption></figure>
+        <figure><img src="img/soep-brood-dagmenu.webp" alt=""><figcaption><span class="bestand">soep-brood-dagmenu</span><span class="meta">1440 × 1440 · </span><span class="oordeel o-bruik">Bruikbaar</span></figcaption></figure>
+        <figure><img src="img/soep-goodvibes.webp" alt=""><figcaption><span class="bestand">soep-goodvibes</span><span class="meta">1440 × 1440 · </span><span class="oordeel o-bruik">Bruikbaar</span><span class="noot">Met de lichtbak.</span></figcaption></figure>
+        <figure><img src="img/friet-pulled-pork-cheddar.webp" alt=""><figcaption><span class="bestand">friet-pulled-pork-cheddar</span><span class="meta">960 × 720 · </span><span class="oordeel o-bruik">Bruikbaar, klein</span></figcaption></figure>
+        <figure><img src="img/schotel-calamares-kroket.webp" alt=""><figcaption><span class="bestand">schotel-calamares-kroket</span><span class="meta">720 × 960 · </span><span class="oordeel o-bruik">Bruikbaar, klein</span></figcaption></figure>
+        <figure><img src="img/wafel-fruitbeker.webp" alt=""><figcaption><span class="bestand">wafel-fruitbeker</span><span class="meta">720 × 960 · </span><span class="oordeel o-bruik">Bruikbaar, klein</span></figcaption></figure>
+        <figure><img src="img/burger-spiegelei-plank.webp" alt=""><figcaption><span class="bestand">burger-spiegelei-plank</span><span class="meta">2048 × 1536 · </span><span class="oordeel o-niet">Niet gebruiken</span><span class="noot">Vlak licht, Bite Me-papier domineert.</span></figcaption></figure>
+        <figure><img src="img/beenham-kaas-bakje.webp" alt=""><figcaption><span class="bestand">beenham-kaas-bakje</span><span class="meta">1440 × 1440 · </span><span class="oordeel o-niet">Niet gebruiken</span><span class="noot">Bakje oogt als afhaal uit de supermarkt.</span></figcaption></figure>
+        <figure><img src="img/schotel-vlees-saus.webp" alt=""><figcaption><span class="bestand">schotel-vlees-saus</span><span class="meta">720 × 960 · </span><span class="oordeel o-niet">Niet gebruiken</span><span class="noot">Klein, Bite Me-papier.</span></figcaption></figure>
+        <figure><img src="img/wrap-ijsthee.webp" alt=""><figcaption><span class="bestand">wrap-ijsthee</span><span class="meta">1080 × 1080 · </span><span class="oordeel o-niet">Niet gebruiken</span><span class="noot">Het merk van de ijsthee steelt de foto.</span></figcaption></figure>
+        <figure><img src="img/friet-burgers-met-logo.webp" alt=""><figcaption><span class="bestand">friet-burgers-met-logo</span><span class="meta">960 × 960 · </span><span class="oordeel o-niet">Niet gebruiken</span><span class="noot">Logo met hartje over de foto geplakt.</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="groep">
+      <h3>Zaak en sfeer</h3>
+      <p>Bewijs van de huisstijl, maar als foto meestal te zwak of te oud.</p>
+      <div class="fotos">
+        <figure><img src="img/sausflessen-potjes.webp" alt=""><figcaption><span class="bestand">sausflessen-potjes</span><span class="meta">1440 × 1440 · </span><span class="oordeel o-sterk">Sterk</span><span class="noot">Scherp, ritmisch, vertelt over de sauzen.</span></figcaption></figure>
+        <figure><img src="img/aardappelzak-muur-sauzen.webp" alt=""><figcaption><span class="bestand">aardappelzak-muur-sauzen</span><span class="meta">1440 × 1440 · </span><span class="oordeel o-sterk">Sterk</span><span class="noot">De muurtekening met de verse bijgerechten.</span></figcaption></figure>
+        <figure><img src="img/interieur-toog-cactus.webp" alt="" style="object-position:50% 30%"><figcaption><span class="bestand">interieur-toog-cactus</span><span class="meta">1152 × 2048 · </span><span class="oordeel o-bruik">Bruikbaar</span><span class="noot">Logo op de muur. De rest is leeg.</span></figcaption></figure>
+        <figure><img src="img/saladbar-toog.webp" alt=""><figcaption><span class="bestand">saladbar-toog</span><span class="meta">1440 × 1439 · </span><span class="oordeel o-bruik">Bruikbaar</span><span class="noot">Vers, maar rommelig bovenaan.</span></figcaption></figure>
+        <figure><img src="img/terras-parasols.webp" alt=""><figcaption><span class="bestand">terras-parasols</span><span class="meta">1536 × 2048 · </span><span class="oordeel o-bruik">Bruikbaar</span><span class="noot">Toont dat er een terras is. Parasols van een biermerk.</span></figcaption></figure>
+        <figure><img src="img/gevel-houten-lamellen.webp" alt=""><figcaption><span class="bestand">gevel-houten-lamellen</span><span class="meta">750 × 750 · </span><span class="oordeel o-niet">Niet gebruiken</span><span class="noot">Instagram-repost van een ander account, met filter. Enkel als bewijs van de gevel.</span></figcaption></figure>
+        <figure><img src="img/stoepbord-krijt.webp" alt=""><figcaption><span class="bestand">stoepbord-krijt</span><span class="meta">1536 × 2048 · </span><span class="oordeel o-niet">Niet gebruiken</span><span class="noot">Wel bewijs van de toon en het mint.</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ontbreekt" style="background:var(--grijs)">
+  <div class="w">
+    <div class="kop">
+      <h2>Wat ontbreekt</h2>
+      <p class="lead">Om dit merk op een site even sterk te maken als in de zaak, moet dit van de klant komen.</p>
+    </div>
+    <ol class="lijst">
+      <li><div><b>Het logo in vector</b><span>AI, EPS, SVG of PDF, in alle vormen: met frituur, zonder, en de Ketel-sticker. Wie het logo tekende of de gevel beletterde, heeft het.</span></div></li>
+      <li><div><b>De echte kleurcodes</b><span>Het groen van de gevel en het mint van het stoepbord. Nu gemeten op gsm-foto's.</span></div></li>
+      <li><div><b>De muurtekeningen als bestand</b><span>De aardappelzak, de aardappelen en de lampen. Grootste kans op een eigen beeldtaal.</span></div></li>
+      <li><div><b>Foto's met mensen aan het werk</b><span>Er is één portret en één oude groepsfoto. Geen enkele foto van iemand die friet bakt of over de toog geeft.</span></div></li>
+      <li><div><b>Friet en kroketten in de studio</b><span>Het hoofdproduct van een frituur staat niet in de studioreeks. Enkel burgers en schotels.</span></div></li>
+      <li><div><b>Recente foto's van de zaak</b><span>Gevel overdag en 's avonds, interieur met volk, het terras. De gevelfoto die we hebben is van een ander account.</span></div></li>
+      <li><div><b>Originele bestanden</b><span>Alles wat we hebben is een Facebook-export. De originelen van de studioreeks zijn wellicht twee keer zo groot.</span></div></li>
+      <li><div><b>Toestemming</b><span>Naam en portret van de uitbaatster, en de teamfoto.</span></div></li>
+    </ol>
+
+    <div class="shoot">
+      <div class="tekst">
+        <h3>Voorstel: een halve dag fotograferen</h3>
+        <p>Dat lost punten 4, 5 en 6 in één keer op en is de grootste winst voor de site. Zelfde aanpak als de studioreeks voor het eten, en reportage in de zaak voor de mensen.</p>
+      </div>
+      <ul>
+        <li>De uitbaatster achter de toog, recht in de lens</li>
+        <li>Handen die friet uit de ketel schudden</li>
+        <li>Een volle puntzak over de toog</li>
+        <li>Het team aan het werk, in eigen kledij</li>
+        <li>Friet in de studio, op geel en op groen</li>
+        <li>Kroketten van verse aardappelen, open gesneden</li>
+        <li>De sauzenrij, van dichtbij</li>
+        <li>Gevel bij valavond met licht binnen</li>
+        <li>Klanten aan de toog en op het terras</li>
+        <li>De muurtekening met iemand ervoor</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="donker" id="richting">
+  <div class="w">
+    <div class="kop">
+      <h2>Wat de site meeneemt</h2>
+      <p class="lead">Voorstel. Niet uitvinden, de zaak vertalen: wie binnenstapt en daarna de site opent, moet hetzelfde voelen.</p>
+    </div>
+    <div class="richting">
+      <div class="regels">
+        <div><b>Grond</b><p>Antraciet en wit, zoals de muren binnen. Geen gebroken-wit document meer en geen kleurvlakken over de volle breedte. Het donker geeft karakter, het wit geeft rust.</p></div>
+        <div><b>Merk</b><p>Het handgeschreven logo groot en zelfzeker, in wit op antraciet. Ketelgroen als enige merkkleur, voor het logo en kleine accenten. Mint enkel op donker.</p></div>
+        <div><b>Actie</b><p>Studiogeel enkel voor Bestel online. Op antraciet springt het eruit (8,5:1) en het is overal dezelfde knop.</p></div>
+        <div><b>Letter</b><p>Eén stevige schreefloze letter naast het handschrift. Geen nagemaakt handschrift, geen tweede sierletter.</p></div>
+        <div><b>Beeld</b><p>Mensen eerst: het portret, later de shoot. Dan de studioreeks voor het eten, nooit breder dan 1100 pixels. Gsm-foto's enkel klein of niet.</p></div>
+        <div><b>Grafisch</b><p>De gegraveerde aardappeltekeningen als het enige versierende element, zodra we de bestanden hebben.</p></div>
+        <div><b>Toon</b><p>"Gevaarlijk lekker" als hoofdzin. Kort, Vlaams, een knipoog. Huisgerechten met de Ketel-naam.</p></div>
+      </div>
+      <aside>
+        <img src="img/logo-interieur.webp" alt="Logo wit op de zwarte muur binnen">
+        <p class="klein">De muur binnen is het referentiebeeld voor de hele site.</p>
+      </aside>
+    </div>
+
+    <div class="proef" aria-label="Proef van de richting">
+      <div class="l">
+        <img src="img/woordmerk.svg" alt="De Ketel">
+        <p>Gevaarlijk lekker, sinds 2017 in Lochristi.</p>
+        <a class="knop" href="#richting">Bestel online</a>
+      </div>
+      <div class="r" role="img" aria-label="Portret van de uitbaatster op geel"></div>
+    </div>
+    <p class="klein" style="margin-top:14px">Geen ontwerp, enkel een proef: antraciet, wit logo, één gele knop, een mens op geel. Zo verhouden de bouwstenen zich tot elkaar.</p>
+  </div>
+</section>
+
+<footer><div class="w">Wizarts voor Frituur De Ketel, Dorp-Oost 42, Lochristi. Bronnen: assets/ en de foto's van de oude site.</div></footer>
+</body>
+</html>
