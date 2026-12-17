@@ -28,6 +28,14 @@
     uren.querySelectorAll('li').forEach(li => { if (li.dataset.dagen.split(',').includes(String(dag))) li.classList.add('vandaag'); });
   }
 
+  // nav: transparant zolang de held onder de nav zit
+  const nav = d.querySelector('[data-nav]'), held = d.querySelector('.held');
+  if (nav && held) {
+    nav.classList.add('op-held');
+    new IntersectionObserver(([e]) => nav.classList.toggle('op-held', e.isIntersecting),
+      {rootMargin: `-${nav.offsetHeight + 1}px 0px 0px 0px`}).observe(held);
+  }
+
   // gsm-menu
   const knop = d.querySelector('[data-menuknop]'), gsm = d.querySelector('[data-gsm]');
   if (knop && gsm) {
